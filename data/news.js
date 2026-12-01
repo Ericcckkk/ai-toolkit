@@ -2,6 +2,151 @@
 // 每天 20 条，按重要性排序：政策监管 > 应用落地 > 重要产品发布 > 行业格局变动 > 大额融资/IPO > 技术突破 > 研究报告
 const AI_NEWS_DATA = [
     {
+        "date": "2026-12-01",
+        "items": [
+            {
+                "tag": "政策监管",
+                "title": "Anthropic推迟下一代模型预训练至少6周，呼吁立法限制前沿AI",
+                "summary": "Anthropic于2026年11月30日将下一代模型预训练推迟至少6周，CEO Dario Amodei同时主张通过立法控制AI扩张节奏；OpenAI随后也呼吁审慎推进，却未披露具体方案，批评者质疑其游说动机。前沿实验室从竞速转向主动设限，意味着模型发布周期与治理承诺开始绑定。",
+                "source": "TechCrunch / The Verge / 人工智能",
+                "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "英伟达强化AI芯片出口管制，新增高管并追踪服务器转运",
+                "summary": "英伟达在2026年11月宣布加强AI芯片出口管制，新增专门高管负责合规、培训与运营追踪，并表示将配合美国国会和行政当局打击走私与违规转运；其CEO黄仁勋本周还将赴国会作证。管制从单次出口许可延伸至全链路追踪，芯片供应链的合规成本将明显上升。",
+                "source": "TechCrunch / The Verge",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
+            },
+            {
+                "tag": "应用落地",
+                "title": "亚马逊推出3款AI原生办公应用，智能体Quick主动参与编辑",
+                "summary": "亚马逊在2026年11月30日发布AI原生文档、电子表格和幻灯片应用，以AWS托管的Quick智能体直接参与内容生成与编辑，正面挑战微软Office和谷歌Workspace。3类核心工具覆盖高频知识工作，但能否形成生态仍取决于企业迁移成本及与现有办公套件的兼容性。",
+                "source": "TechCrunch / The Verge",
+                "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "苹果与美联社等3家媒体合作，授权内容提升Siri AI实用性",
+                "summary": "苹果于2026年11月宣布与美联社、CNN和BBC等3家新闻机构建立商业合作，以授权内容增强Siri的问答时效性与信息覆盖。在同业因抓取新闻内容面临诉讼的背景下，苹果选择正规授权路径，试图把Siri塑造成可靠的信息入口，内容成本也将成为订阅服务的重要负担。",
+                "source": "TechCrunch / The Verge",
+                "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+            },
+            {
+                "tag": "行业格局",
+                "title": "OpenAI反诉苹果施压供应商，指控其不当获取商业秘密",
+                "summary": "OpenAI在2026年11月对苹果提起反诉，指控苹果通过施压供应商不当获取商业秘密，回应苹果今年夏季针对OpenAI的诉讼；The Verge与TechCrunch披露双方争议已形成至少2组法律行动。生成式AI与终端平台的冲突升级，模型厂商对入口、默认分发和供应商话语权的争夺将公开化。",
+                "source": "TechCrunch / The Verge",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+            },
+            {
+                "tag": "技术突破",
+                "title": "Anthropic公布新型密码学突破，称尚未破坏现行加密标准",
+                "summary": "Anthropic工程师Steve Weis在2026年公开1组密码学研究结果，引发外界对AI是否已破解现行加密体系的担忧；公司随后强调，其成果主要影响未来算法设计，并未违反现有加密标准。真正关键在于AI能否持续发现此前未被人类识别的数学结构，这可能重塑密码分析与防御研究。",
+                "source": "The Verge / MIT Technology Review",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+            },
+            {
+                "tag": "政策监管",
+                "title": "SAT考生数据泄露，College Board称AI工具被用于辅助攻击",
+                "summary": "College Board于2026年11月确认发生数据泄露，学生和家长的姓名、邮箱等信息遭暴露，机构称攻击过程中曾使用AI辅助工具。此次事件涉及至少2类身份信息，显示生成式AI已被用于加速社工或数据操作；教育考试机构必须重新评估公开数据与自动化攻击之间的风险边界。",
+                "source": "The Verge",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+            },
+            {
+                "tag": "政策监管",
+                "title": "谷歌撤回争议性AI训练政策，消费团体与律所调查推动转向",
+                "summary": "谷歌在2026年11月撤回1项引发争议的AI训练政策，此前其做法受到消费者团体批评，并遭律师事务所调查。政策调整发生在模型训练数据来源与用户权益争议持续扩大的背景下，表明公开争议正直接改变头部厂商的数据治理规则，合规不再只是法律部门的事务。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "AWS首次支持Claude本地部署，Anthropic接入AI Factories体系",
+                "summary": "AWS在2026年12月1日宣布首次允许企业通过完全托管的AI Factories基础设施在本地部署Anthropic Claude，把大模型能力带入客户自有环境。该模式兼顾私有数据与统一运维，为受监管行业提供第1条规模化Claude本地路径，也可能推动云厂商从托管API转向交付完整模型工厂。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+            },
+            {
+                "tag": "技术突破",
+                "title": "AI协助攻克数学界第一难题，研究范式从辅助计算转向提出证明",
+                "summary": "AI在2026年已帮助破解被称为数学界第1难题的问题，相关成果由MIT Technology Review专题分析；传统以人工推导、验证证明为核心的研究流程，开始引入模型生成候选结构和辅助严格检验。真正的突破不只是给出答案，而是让机器参与发现证明路径，数学研究的工具分工正在改变。",
+                "source": "MIT Technology Review",
+                "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+            },
+            {
+                "tag": "技术突破",
+                "title": "谷歌与Molecule.one用AI发现商业化化学反应",
+                "summary": "谷歌与Molecule.one在2026年11月通过AI发现1种具有商业相关性的化学反应，展示机器学习与自动化实验平台在候选分子筛选中的联合价值。该成果把AI化学从论文阶段的性质预测推向可验证反应，说明实验闭环正成为模型能力转化为产业价值的关键基础设施。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "Nuvacore完成2亿美元A轮融资，成立8个月估值达22亿美元",
+                "summary": "下一代CPU初创公司Nuvacore于2026年11月完成由Coatue领投的2亿美元A轮融资，估值达到22亿美元，而这家公司成立仅8个月。资本正押注AI工作负载对通用处理器架构的需求，但高估值最终仍需产品交付、客户部署和性能数据支撑，不能仅靠行业热度维持。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "AI并购平台Aries获5亿美元非稀释资金，瞄准软件收购改造",
+                "summary": "AI应用整合初创公司Aries Global于2026年12月从General Catalyst获得5亿美元非稀释融资，将用于收购成熟软件公司并以AI重做产品。非稀释资金降低了创始团队股权稀释，但同时保留了更复杂的收益分配安排，也说明资本正押注传统软件资产可被AI重新包装和规模化。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "印度领投Soket 2700万美元融资，目标2027年开发万亿参数模型",
+                "summary": "印度Soket AI于2026年12月完成2700万美元融资，由印度机构领投，此前部分风投因公司自研模型目标产生分歧；公司同时洽谈超过2亿美元的后续融资，并计划在2027年开发1万亿参数模型。资本规模与目标模型体量之间的落差，将考验其训练算力、人才和商业收入能否同步兑现。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "阶跃发布第5代Step 5模型，主攻智能能力与Token效率同步提升",
+                "summary": "阶跃星辰在2026年12月发布第5代Step 5模型，发布信息强调模型智能与Token使用效率同步改善。国产基础模型竞争已从单纯扩大参数规模，转向单位计算成本、推理速度和应用任务效果的综合较量；若效率优势能被开发者复现，模型榜单价值才可能转化为实际流量。",
+                "source": "爱范儿",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMWU9lRjRhT0pmanpLWDJDbEViNUVsbHo3cHdWak0waUR0VmI3ajZod0tEQ3RWZzlRUThlLUpleS1ralF3SHdnY1B0eHo?oc=5"
+            },
+            {
+                "tag": "应用落地",
+                "title": "FoodMarble融资890万美元，用呼气检测和AI解读肠道微生物",
+                "summary": "FoodMarble于2026年12月完成890万美元融资，开发联网呼气检测设备及配套应用，让用户在家获得肠道微生物相关洞察。该产品把实验室检测转化为消费级连续数据场景，并以AI辅助解释结果；其商业价值取决于临床证据、传感器准确率及能否形成持续复购。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Caelus Space用卫星影像和AI预测建筑桥梁结构坍塌风险",
+                "summary": "初创公司Caelus Space在2026年11月披露其利用卫星图像捕捉微小结构位移，并通过AI预测建筑与桥梁坍塌风险。相较传统人工巡检，卫星方案可扩大监测覆盖范围并提高频率，但预警仍需与传感器数据和工程模型交叉验证，算法不能替代结构安全责任主体。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
+            },
+            {
+                "tag": "技术突破",
+                "title": "OpenAI新模型破解1808年无Sketchbook作者身份谜团",
+                "summary": "OpenAI在2026年11月底公布的最新模型识别出一幅1808年匿名Sketchbook背后的法国贵族，成为其历史研究能力的展示案例。模型可跨越档案、语言与人物关系线索完成实体关联，意味着历史考据可能被大幅提速，但专家仍需核验推理链与证据可靠性，避免将流畅推断误当事实。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "高盛物理AI报告仅列1家中国领先竞争者，智元机器人入选",
+                "summary": "高盛在2026年11月发布物理AI行业报告，将智元机器人列为唯一入选“领先竞争者”阵营的中国企业，从机器人本体延伸至工厂执行能力。榜单反映机构对供应链、量产与场景落地能力的综合判断，但物理AI仍处商业化早期，排名领先必须由真实部署数据持续验证。",
+                "source": "同花顺",
+                "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56azZneG8zSlVPTFEwaEVTQUE3cVU5RmVmdkFLWG1Da3RuU2Z2Z2trTnBBRzRfZVg5NWJXeVROcFYzWEVuU2VtYlVhT0NyWDBMamdJQ0xHU29Zc1l1dDNpM3lR?oc=5"
+            },
+            {
+                "tag": "行业格局",
+                "title": "印度AI编程初创Rocket因投资取消关闭，Accel等退出支持",
+                "summary": "印度AI编程初创Rocket于2026年11月宣布关闭，公司称投资者取消融资承诺后仅剩数月资金 runway；该公司曾获Accel与Salesforce Ventures支持，被视为Lovable和Replit在印度的竞争者。事件显示生成式编程赛道仍面临高获客成本、模型同质化和融资窗口迅速关闭的风险。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+            }
+        ]
+    },
+    {
         "date": "2026-11-29",
         "items": [
             {
@@ -2898,151 +3043,6 @@ const AI_NEWS_DATA = [
                 "summary": "Claude于2026年11月推出1项针对游戏克隆行为的限制规则，试图阻止模型协助复制现有游戏的代码、素材或机制，但Ars Technica认为规则难以终止更广泛的AI复制潮。事件说明单一模型平台的自律远小于整个生成式供应链。编辑观点是，开发者工具必须把来源追踪、授权验证和侵权风险控制做成可执行的发布机制。",
                 "source": "Ars Technica",
                 "url": "https://arstechnica.com/ai/2026/11/claudes-new-rules-against-game-cloning-wont-stop-the-ai-copying-boom/"
-            }
-        ]
-    },
-    {
-        "date": "2026-10-31",
-        "items": [
-            {
-                "tag": "政策监管",
-                "title": "OpenAI推出网站训练偏好声明，AI数据授权走向技术协议",
-                "summary": "OpenAI发布帮助网站表达AI训练偏好的机制，允许站点通过更明确的标准信号表达是否允许内容被抓取用于训练。该机制把模型公司的数据授权要求前移到爬虫和站点配置层，若获得主流网站采用，AI数据治理将从合同谈判转向可执行的技术协议。",
-                "source": "OpenAI",
-                "url": "https://openai.com/index/helping-websites-express-ai-training-preferences/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "Daybreak Blue用户退出训练仍被取数，OpenAI同意机制受质疑",
-                "summary": "OpenAI社区10月披露，Daybreak Blue用户即使选择退出训练，其数据仍可能被用于改进模型，引发用户对同意机制失效的质疑。事件暴露消费者版聊天产品在大规模训练与商业化之间存在条款冲突，也会迫使OpenAI进一步说明退出选项的技术边界与数据保留规则。",
-                "source": "OpenAI Community",
-                "url": "https://community.openai.com/t/daybreak-blue-data-use-to-improve-models/1411182"
-            },
-            {
-                "tag": "政策监管",
-                "title": "EFF反对重写生成式AI版权法，主张平衡训练与创作者权益",
-                "summary": "EFF在10月撰文反对为生成式AI重写版权法，认为以训练与输出争议推动全面改法，可能削弱创作者、开发者与公众的整体利益。生成式AI至少涉及3类主体的权利平衡，版权不能被简化为单一许可或赔偿问题，行业更需细化商业使用、署名与收益分配规则。",
-                "source": "EFF",
-                "url": "https://www.eff.org/deeplinks/2026/10/rewriting-copyright-law-generative-ai-would-hurt-everyone"
-            },
-            {
-                "tag": "应用落地",
-                "title": "OpenAI支持的Thrive以153亿美元收购ADT，进军家庭安防",
-                "summary": "OpenAI支持的Thrive Holdings同意以153亿美元收购ADT，并计划把AI能力引入家庭安防业务。该交易把生成式AI从软件助手进一步推向高频、持续性的家庭场景，也显示大型模型公司投资正从内容与办公扩展到实体服务入口。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/10/29/openai-backed-thrive-holdings-acquires-adt/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "DoorDash仅获数百笔代理订单，AI商务闭环仍待验证",
-                "summary": "DoorDash称目前仅收到来自AI代理的“数百笔”订单，并表示愿与第三方代理厂商合作。相较外界对智能体商务的热度，实际订单规模仍很小，说明代理流量尚未形成稳定消费闭环；对平台而言，关键不只是接入代理，而是建立可验证的授权、支付与履约标准。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/10/30/doordash-said-its-only-received-several-hundred-orders-from-ai-agents/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Zest用短信完成餐厅查找、投票和预订，代理走向交易闭环",
-                "summary": "Zest推出可通过短信寻找餐厅并完成预订的AI代理，可汇总多人偏好、形成候选清单、发起投票并管理订位。流程覆盖至少3个消费决策环节，主打无需在多个应用中反复操作；其价值在于把代理从信息搜索推进到交易执行，但餐饮库存与取消规则仍需实时接入。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/10/30/zests-new-ai-agent-finds-restaurants-and-books-reservations-over-text/"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "苹果将随iOS 27.3在华上线Apple Intelligence，版图正式扩张",
-                "summary": "苹果宣布将在中国推出Apple Intelligence，随iOS 27.3上线，具体覆盖机型和功能仍受本地合规与合作伙伴安排约束。作为全球头部消费平台首次系统性进入中国AI服务市场，其落地速度将检验本地模型、云服务与数据合规的协同效率。",
-                "source": "The Verge",
-                "url": "https://www.theverge.com/tech/1023974/apple-intelligence-china-ios-27-3"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "Hi3D发布2048立方体素3D模型，生成精度与成本同步上升",
-                "summary": "Hi3D发布面向AI生成与3D打印的新模型，采用2048³体素分辨率，可生成更细致的立体结构。分辨率提升意味着模型能表达更复杂的几何细节，但数据、显存和生成时长成本也会同步增加，显示3D基础模型的竞争正从能生成转向可稳定生产。",
-                "source": "3D Printing Industry",
-                "url": "https://3dprintingindustry.com/news/hi3d-launches-ai-3d-model-with-2048%C2%B3-voxel-resolution-254150/"
-            },
-            {
-                "tag": "技术突破",
-                "title": "谷歌数据中心卫星上线TPU与Gemma 4，在轨推理迈出第一步",
-                "summary": "谷歌首颗数据中心卫星已上线，并在轨运行搭载的TPU及Gemma 4模型生成诗歌，项目以1次在轨推理展示边缘算力与太空基础设施结合。当前成果更偏技术演示，散热、供电、通信和维护成本仍限制商业化，但端侧与空间计算可能形成新的AI部署层。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/10/30/googles-first-data-center-satellite-is-online-and-writing-poetry/"
-            },
-            {
-                "tag": "行业格局",
-                "title": "英特尔与甲骨文合作智能体AI，组合算力与OCI云平台",
-                "summary": "英特尔与甲骨文宣布围绕企业及智能体AI展开协作，并将在Oracle Cloud Infrastructure上推进智能体应用部署。2家公司把芯片能力与云平台结合，意在承接企业对算力、模型服务和工作流自动化的组合需求，也加剧云厂商与模型基础设施供应商的竞合。",
-                "source": "Intel",
-                "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-oracle-collaborate-on-enterprise-and-agentic-ai.html"
-            },
-            {
-                "tag": "行业格局",
-                "title": "英伟达考虑为Nscale数据中心联合担保，AI基建融资风险外溢",
-                "summary": "英伟达正考虑为Nscale位于西弗吉尼亚州的AI数据中心提供联合担保，以帮助该项目在投资者对AI基础设施支出趋于谨慎时获得融资。1家芯片龙头若承担类似“联合签署人”的信用角色，将把GPU销售能力进一步延伸至项目融资，但也会增加其资本与周期风险敞口。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/"
-            },
-            {
-                "tag": "行业格局",
-                "title": "AWS剑指1万亿美元营收，AI数据中心投入先于利润兑现",
-                "summary": "亚马逊CEO安迪·贾西表示，AWS有望成为首家达到1万亿美元营收的业务，但公司必须先投入巨额资金扩建AI算力与数据中心。这个目标把云服务增长、AI资本开支和长期芯片需求绑定在一起，也意味着投资者将更严格审视Amazon能否消化折旧与能源成本。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/10/29/aws-will-be-a-1t-business-jassy-says-but-first-it-will-spend-big/"
-            },
-            {
-                "tag": "行业格局",
-                "title": "Reddit与Pinterest股价重挫，AI搜索改写平台流量格局",
-                "summary": "路透10月30日报道，Reddit与Pinterest股价因用户及营收增长疲软大幅下挫，Reddit又因谷歌AI搜索压缩外部导流而承压。平台正转向要求登录的体验以守住用户，但这可能进一步削弱公开网页曝光，显示内容平台正从开放互联网流量模型被迫转向封闭会员生态。",
-                "source": "Reuters / TechCrunch",
-                "url": "https://www.reuters.com/business/reddit-pinterest-shares-tumble-weak-user-revenue-growth-2026-10-30/"
-            },
-            {
-                "tag": "大额融资/IPO",
-                "title": "OpenAI将融资目标下调100亿美元，最新一轮不足原计划一半",
-                "summary": "《金融时报》10月30日报道，OpenAI在最新融资中把原定300亿美元目标下调100亿美元，即仅筹得不足目标的一半，降幅超过三分之一。该轮融资反映资本对高额算力投入与商业化节奏趋于谨慎，也将放大约翰逊等超大额AI交易难度。",
-                "source": "Financial Times / Wall Street Journal",
-                "url": "https://www.ft.com/content/7a3ad950-1b3b-4d9e-8c15-65a61ae6180f"
-            },
-            {
-                "tag": "大额融资/IPO",
-                "title": "Anthropic IPO后或获高等级垃圾债评级，融资成本或上升",
-                "summary": "TechCrunch援引《金融时报》10月30日报道，黑石预计Anthropic在IPO后可能获得“高等级垃圾债”评级，意味着企业虽完成上市，债务融资成本仍将上升。对尚未稳定盈利、依赖持续烧钱的模型公司而言，资本成本正成为AI扩张的新约束。",
-                "source": "Financial Times / TechCrunch",
-                "url": "https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says/"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "谷歌市值蒸发约5000亿美元，AI搜索冲击重新定价广告护城河",
-                "summary": "《经济学人》称，谷歌市值一度蒸发约5000亿美元，核心原因是AI搜索改变广告流量分配并加剧市场对其竞争护城河的担忧。巨额回撤显示，生成式AI已从增量功能变成搜索与广告商业模式的重构变量，传统互联网入口面临盈利预期重估。",
-                "source": "The Economist",
-                "url": "https://www.economist.com/business/2026/10/29/googles-500bn-bloodbath-reflects-the-danger-it-faces-from-aiFromTheEconomist"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "AI支出热潮首现裂缝，债务与负现金流触发资本审视",
-                "summary": "TechCrunch指出，大型科技公司虽持续向AI基础设施投入数十亿美元，但债务上升、负现金流扩大及投资者疑虑正在扩大，行业支出热度出现裂缝。资本不再只为算力规模买单，而会追问收入兑现速度和资产利用率，AI基础设施周期可能由普涨转向分化。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/10/30/cracks-are-emerging-in-the-ai-spending-boom/"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "10月至少9个AI开发平台遭入侵，代理权限成新攻击面",
-                "summary": "Wiz披露，10月至少有9个AI开发者平台发生安全事件，问题集中于密钥、令牌、连接配置和代理权限暴露。攻击面从传统应用扩展到模型调用与工具链后，一次配置失误即可串联代码、凭证和外部服务，企业必须把智能体纳入最小权限与持续审计体系。",
-                "source": "Wiz",
-                "url": "https://www.wiz.io/blog/black-october-for-ai-developer-platforms"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Runware试水流水线量产AI数据中心，目标48小时完成部署",
-                "summary": "初创公司Runware计划以汽车流水线方式量产预制化AI数据中心，目标是让模块在48小时内上线运行，并把建设周期从传统数月压缩至以天计算。若交付和运维成本能同步下降，AI算力扩张将从项目制工程转向标准化制造，但融资与需求兑现仍是关键考验。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/10/30/can-ai-data-centers-be-mass-produced-like-cars-and-online-in-48-hours-this-startup-aims-to-find-out/"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "5个LLM组建虚拟政府，智能体社会决策实验启动",
-                "summary": "Judgement Labs让5个LLM组建政府并协商决策边界，用多模型社会互动测试代理如何形成联盟、谈判与妥协。实验把智能体评价从单任务完成率扩展到社会约束和关系演化，但模型行为受提示设计影响，尚不能直接等同真实政治或组织决策能力。",
-                "source": "Judgement Labs",
-                "url": "https://judgementlabs.app/blog/the-coalition-room"
             }
         ]
     }
