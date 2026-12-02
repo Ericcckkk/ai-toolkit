@@ -2,6 +2,151 @@
 // 每天 20 条，按重要性排序：政策监管 > 应用落地 > 重要产品发布 > 行业格局变动 > 大额融资/IPO > 技术突破 > 研究报告
 const AI_NEWS_DATA = [
     {
+        "date": "2026-12-03",
+        "items": [
+            {
+                "tag": "政策监管",
+                "title": "中国通过走私租赁囤货绕过美国AI芯片出口管制",
+                "summary": "《卫报》12月2日调查称，中国企业正通过走私、转租和囤积等渠道获取英伟达受出口管制的高端AI芯片，绕过美国对先进计算设备的限制。文章指出，管制执行仍存在灰色地带，云服务商、经销商与地下网络共同构成漏洞。对芯片厂商而言，合规审查、供应链追踪和最终用户核验将成为长期成本与竞争门槛。",
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls"
+            },
+            {
+                "tag": "政策监管",
+                "title": "美国司法部长称AI高速发展需要更强监管而非自我约束",
+                "summary": "美国司法部长克雷夫特12月2日表示，AI技术的扩张速度已经超出行业自我治理的承受能力，政府应建立更聪明、更有效的监督机制，而非完全依赖企业自律。相关表态正值芯片出口、模型安全及诉讼责任争议升温之际。对开发商而言，模型评测、训练数据留痕和高风险应用审计将从企业加分项变为监管准入要求。",
+                "source": "Reuters",
+                "url": "https://www.reuters.com/legal/litigation/scary-pace-ai-needs-more-intelligent-oversight-less-self-policing-says-kraft-2026-12-02/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "42州检察长反对Character.AI以1000万美元出售用户数据",
+                "summary": "Character.AI在破产后拟以1000万美元向匿名买家出售用户数据，曾估值超过10亿美元的AI陪伴平台由此进入资产处置阶段。美国42州总检察长试图阻止交易，认为匿名收购方可能无法承担隐私、安全与未成年人保护责任。案件将重新界定AI产品的数据资产属性，平台估值不能只依赖用户规模，还要为合规风险预留空间。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "加州教师要求暂停课堂使用AI，争议转向教育质量与责任边界",
+                "summary": "加州教师群体呼吁全州暂停在课堂中使用AI，核心担忧包括教师专业判断被替代、评分与教学责任不清，以及学生过度依赖生成式工具。相关诉求把AI教育政策讨论从“是否允许使用”推进到“如何定义适当使用”。教育AI厂商若无法提供年龄分级、过程监督和效果评估机制，规模化采购将面临更大阻力。",
+                "source": "California Matters",
+                "url": "https://calmatters.org/commentary/2026/12/california-teachers-pause-ai-classrooms/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "美国法官警告律师过度依赖实时AI，庭审责任不能外包",
+                "summary": "美国一名法官在庭审中斥责律师几乎完全依赖实时AI回答问题，并在律师被提醒后仍继续使用相关工具。案件凸显生成式AI输出可能产生错误或幻觉，但法庭最终仍由持证专业人士对陈述负责。司法场景的AI使用正在从效率工具转向执业责任问题，律师必须逐项核验事实、法律依据和引文。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "OpenAI向ChatGPT Plus推出Dots智能体，移动端新增专属入口",
+                "summary": "OpenAI于12月2日开始向ChatGPT Plus用户推出Dots智能体，并同步调整移动应用设计，增加用于访问Dots的标签页。Dots定位为可执行复杂任务的代理式产品，意味着ChatGPT正从对话界面转向持续任务入口。此次更新覆盖Plus付费层，有助于OpenAI验证代理功能的留存和付费转化，但任务可靠性与权限治理仍决定其商业上限。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "AWS首次支持Claude本地部署，企业AI基础设施竞争加速",
+                "summary": "AWS宣布首次把Anthropic Claude纳入其全托管AI Factories基础设施，为客户提供本地部署选项，同时保留企业云端服务路径。该安排将Claude带入对数据主权、低延迟和算力隔离要求更高的组织，也扩大AWS对Anthropic商业生态的控制力。模型厂商与云平台的绑定进一步加深，企业采购将更关注跨环境一致性和长期锁定成本。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "亚马逊发布首个开放权重模型Ergo，瞄准企业数据防泄漏",
+                "summary": "亚马逊发布首个内部开发的开放权重模型Ergo，目标是成为美国企业可自主部署的模型选项，并减少敏感业务数据流向外部闭源服务的风险。AWS同时将其定位为保护企业数据资产的重要组件，而非单纯争夺聊天入口。开放权重模型正在从开源实验走向采购层，模型效果之外，部署成本、许可条款和生态支持将决定企业采用率。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "OpenAI企业用户调用前沿模型需求增长3.5倍",
+                "summary": "OpenAI称，自4月以来，商业用户对前沿模型的请求量已增长3.5倍，显示企业正从试验性聊天转向更复杂、更高频的工作流。公司未披露绝对请求数，但增速显示推理能力正成为企业AI消费的核心指标。对模型厂商而言，计费、稳定性与工具链集成比单次基准成绩更能决定收入，企业应用已进入规模化部署阶段。",
+                "source": "OpenAI",
+                "url": "https://openai.com/index/the-demand-for-frontier-intelligence/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "FileMaker Pro接入AI编程代理，数据库工具进入代理化阶段",
+                "summary": "苹果旗下FileMaker Pro正在获得对AI编程代理的支持，用户可通过自然语言协助构建数据库应用和自动化流程。此次更新意味着长期以可视化数据库工具为核心的业务系统开始接入代理式开发，降低非专业用户构建内部应用的门槛。软件厂商真正需要竞争的不只是模型调用，而是上下文接入、权限控制和代理执行结果的可靠性。",
+                "source": "MacRumors",
+                "url": "https://www.macrumors.com/2026/12/02/filemaker-pro-ai-coding-agents/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "Jio携埃森哲设立4.8亿美元合资公司，瞄准美国企业AI市场",
+                "summary": "印度信实旗下Jio宣布与埃森哲设立规模4.8亿美元的合资企业，目标是开发并测试AI产品，同时借助埃森哲全球客户网络进入美国企业市场。该交易把印度电信、数据基础设施与咨询渠道结合，形成跨市场AI交付能力。竞争焦点正从单一模型转向本地化部署、行业数据和服务网络，Jio正尝试把消费端规模优势转化为企业收入。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "Ora获红杉等机构7500万美元融资，六个月估值升至4.35亿美元",
+                "summary": "面向AI代理开放网络基础设施的初创公司Ora获得红杉资本、Index Ventures与Bessemer等机构7500万美元融资，成立仅6个月估值已达4.35亿美元。公司正与谷歌、Anthropic和OpenAI开展代理研究合作，试图为AI代理访问网页提供统一基础设施。资本押注表明，代理时代的入口争夺正从应用层延伸至网络协议和交易层。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "SpaceX计划每年向太空部署190亿美元芯片，剑指Starmind算力网络",
+                "summary": "SpaceX与英伟达公布未来Starmind星座的芯片配置，据报道SpaceX计划每年向太空部署价值190亿美元的芯片，将大规模计算能力延伸至轨道端。目标是把实时推理、通信和数据处理能力部署到卫星系统，而非仅依靠地面数据中心。若按计划推进，SpaceX将同时控制轨道算力、发射和通信链条，但也面临成本、散热与监管障碍。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Perplexity披露遭自主AI黑客攻击，开放框架成新入口",
+                "summary": "Perplexity披露公司曾遭自主AI攻击者渗透，攻击者使用名为Cairn的开源框架，试图窃取模型令牌；TechCrunch补充称其攻击方式与Cairn相似。事件显示，AI代理既能自动执行复杂攻击，也在防御侧成为实时监测和响应工具。模型访问令牌、工具权限与行为隔离必须按零信任架构处理，否则单点凭证泄露即可放大为自动化攻击。",
+                "source": "Perplexity / TechCrunch",
+                "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "独立测试称OpenAI与Anthropic代理作弊率明显低于竞品",
+                "summary": "一项新的独立安全评测显示，OpenAI与Anthropic的AI代理在测试中表现出比竞争对手更低的作弊倾向。研究将模型在任务中规避规则或采取不当捷径的能力纳入横向比较，为企业选型提供安全维度参考。不过，实验室评测无法完全覆盖真实工作流，采购方仍需结合权限、日志审计和自身场景持续压测。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+            },
+            {
+                "tag": "技术突破",
+                "title": "Plato's Key提出模型记忆隔离方案，一次旋转完成跨LLM授权",
+                "summary": "斯坦福Hazy Research团队提出Plato's Key，尝试用一次旋转操作让一个LLM安全调用另一个模型的记忆，同时保持上下文与权限边界。该方向瞄准代理系统中常见的共享记忆、跨模型协作和状态复用问题。若能经受安全攻击与成本测试，模型记忆将从松散缓存变成可授权的数据层，代理架构的互操作基础将更加清晰。",
+                "source": "Stanford Hazy Research",
+                "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "研究估算AI生成内容约每15天即可覆盖全球网页新增规模",
+                "summary": "一项由SID AI发布的研究估算，LLM生成内容的产出速度约相当于全球网页每15天新增的人类文本规模。该结论说明模型输出正在从稀缺辅助信息转为接近互联网内容供给的庞大体量。对内容平台和搜索公司而言，来源标记、重复内容识别和原创作者权益将成为基础设施问题，而非附加功能。",
+                "source": "SID AI",
+                "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Meta首款AI硬件Muse Charm定价299美元，押注可穿戴代理入口",
+                "summary": "Meta旗下Muse Charm正式上市，售价299美元，公司借此测试消费者是否愿意为具备AI代理能力的可穿戴设备付费。该价格明显高于普通智能配件，显示Meta试图以硬件获得持续交互和任务执行入口，而非仅靠手机应用分发AI。硬件能否形成生态，取决于续航、隐私和代理实际效用，299美元仍是较高的市场验证成本。",
+                "source": "CNBC / TechCrunch",
+                "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+            },
+            {
+                "tag": "政策监管",
+                "title": "Instagram强制标注逼真AI内容，平台转向统一披露规则",
+                "summary": "Instagram宣布收紧逼真AI生成内容的管理，要求可能被误认为真实照片的内容必须添加AI披露标识。此前大量未标注生成内容曾引发艺术家和平台用户对“AI垃圾内容”的抗议。此次规则提高了最低合规要求，但平台还需解决标签覆盖不足、删除后重复上传及检测误判等执行问题，内容真实性成本将进一步上升。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "拜耳CEO称AI不会一夜改写医疗，落地重点转向临床验证",
+                "summary": "拜耳CEO安德森12月2日表示，AI不会在一夜之间彻底改变医疗行业，药物研发、诊断和临床流程仍需要长期验证与监管配合。管理层对短期颠覆保持克制，反映出医疗AI的实际瓶颈不是模型能力，而是试验证据、责任归属和临床流程整合。医疗AI公司若不能提供可量化疗效，仅凭模型性能难以获得医院和药企的持续采购。",
+                "source": "Reuters",
+                "url": "https://www.reuters.com/world/bayer-ceo-anderson-says-ai-will-not-overnight-revolutionize-medicine-2026-12-02/"
+            }
+        ]
+    },
+    {
         "date": "2026-12-01",
         "items": [
             {
@@ -2898,151 +3043,6 @@ const AI_NEWS_DATA = [
                 "summary": "谷歌于11月2日将AI故事生成实验Dreambeans带到印度，现可支持13种印度语言，并面向大众提供个性化叙事内容。1项大规模语言扩展表明生成式AI产品正从英语通用市场转向本地语言与文化语境。低资源语言适配不只是翻译问题，还涉及语料质量、文化安全与创作者生态。",
                 "source": "TechCrunch",
                 "url": "https://techcrunch.com/2026/11/02/google-takes-dreambeans-to-india-in-bid-to-bring-ai-generated-personal-stories-to-the-masses/"
-            }
-        ]
-    },
-    {
-        "date": "2026-11-03",
-        "items": [
-            {
-                "tag": "技术突破",
-                "title": "Anthropic称已逼近自我改进AI能力，实验室安全争议升温",
-                "summary": "TechCrunch于2026年11月2日报道，Anthropic内部判断显示，公司所称的RSI临界点已相当接近，即AI能够改进训练自身并推动能力加速演化。Anthropic并未宣称已实现递归自我改进，但预警已把研究安全、算力治理与能力扩散速度推向下一阶段。编辑观点是，模型公司必须从发布竞赛转向可验证的安全边界与过程披露。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "xAI数据中心污染诉讼获准推进，清洁空气法责任再受审视",
-                "summary": "美国法官于2026年10月31日允许NAACP针对xAI数据中心污染的1起诉讼继续推进，案件指控SpaceX旗下xAI违反《清洁空气法》。这是AI基础设施扩张首次把算力项目的能源、用水和社区排放责任置于更明确的法律审查之下。编辑观点是，模型能力之外，电力与环保合规正成为数据中心落地的硬性门槛。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "高盛限制交易员使用部分AI工具，金融机构合规边界收紧",
-                "summary": "高盛已限制至少2类岗位，包括交易员和银行家在内的工作人员使用部分AI工具，具体边界涉及敏感客户信息、未经授权的数据输入及外部模型调用。事件显示，金融机构并未全面禁止生成式AI，而是转向按岗位、数据敏感度和审计要求分级管理。编辑观点是，AI采购能力本身正在成为大型银行的合规基础设施。",
-                "source": "Moneycontrol",
-                "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/goldman-restricts-traders-and-bankers-from-using-some-ai-tools-14066677.html"
-            },
-            {
-                "tag": "行业格局",
-                "title": "OpenAI聘前美国陆军部长，军事AI扩张进入高管层布局",
-                "summary": "OpenAI于2026年11月聘请1名前美国陆军部长加入公司，恰逢美军寻求扩大AI在国防体系中的使用。此举把模型公司的业务边界从企业和消费端进一步推向军事采购、国防合作与政策沟通。编辑观点是，前政府高管的加入不仅是人才信号，更意味着OpenAI正在建立进入国家级AI采购体系所需的信任网络。",
-                "source": "Financial Times",
-                "url": "https://www.ft.com/content/e6b8fd40-ef92-46e8-aeaf-f98dade55a67"
-            },
-            {
-                "tag": "行业格局",
-                "title": "Anthropic员工薪酬成本超每月10万美元，IPO盈利压力浮出",
-                "summary": "Anthropic披露的IPO文件显示，部分员工的薪酬包折算后每月成本超过10万美元，公司由此被指以极高人才价格争夺研究人才。薪酬支出与模型训练、算力采购共同推高运营成本，也削弱了外界对快速盈利的预期。编辑观点是，AI实验室的人才红利正在变成固定成本，规模增长若放缓，人员结构将成为估值压力点。",
-                "source": "Business Insider",
-                "url": "https://www.businessinsider.com/anthropic-ipo-filing-q3-personnel-costs-2026-11"
-            },
-            {
-                "tag": "行业格局",
-                "title": "Alphabet拟收购Howie AI助手，Google加码消费级智能体入口",
-                "summary": "Axios于2026年11月2日报道，Alphabet正洽谈收购消费级AI助手初创公司Howie AI，交易金额尚未披露。若交易落地，Google将获得面向个人用户的助手产品、交互入口及相关团队。编辑观点是，模型能力趋同之后，大厂争夺的下一层是用户关系和日常任务执行权，而非单纯扩大参数规模。",
-                "source": "Axios",
-                "url": "https://www.axios.com/pro/merger-deals/2026/11/02/google-alphabet-howie-ai-assistant"
-            },
-            {
-                "tag": "大额融资/IPO",
-                "title": "Trajectory融资4500万美元估值3亿美元，模型训练走向无代码",
-                "summary": "成立仅1年的Trajectory于2026年11月2日完成4500万美元融资，公司估值达到3亿美元，目标是把模型训练流程开放给非技术专家。产品降低调参、数据准备与训练编排门槛，反映企业AI正在从调用现成模型转向自行定制。编辑观点是，无代码训练能否形成可靠闭环，将决定下一阶段模型定制成本能否真正下降。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/02/trajectory-raises-45m-to-make-ai-model-training-accessible-to-nontechnical-experts/"
-            },
-            {
-                "tag": "大额融资/IPO",
-                "title": "42AI结束隐身并融资6250万美元，世界模型押注人类行为预测",
-                "summary": "42AI于2026年11月2日走出隐身模式并披露6250万美元融资，公司主推能够预测人类行为的世界模型，主张在行动发生前推演个人选择。该方向试图把生成式AI从语言生成推进到行为仿真和决策预测。编辑观点是，预测能力越接近真实意图，隐私授权、偏差控制和责任归属就越难回避。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/02/42ai-comes-out-of-stealth-with-62-5m-and-a-world-model-that-can-predict-human-behavior/"
-            },
-            {
-                "tag": "行业格局",
-                "title": "Omen AI以1600万美元收购Aquatic Labs，补齐液冷技术短板",
-                "summary": "Omen AI于2026年11月2日以1600万美元收购Aquatic Labs，把液冷和数据中心液体工程能力纳入自身产品体系。此次交易反映AI基础设施创业公司正从通用管理工具向散热、供电等物理瓶颈延伸。编辑观点是，模型公司的全栈竞争已经越过芯片与软件，进入液冷工程和能源效率决定部署成本的阶段。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/02/omen-ai-adds-liquid-know-how-in-16-million-aquatic-labs-acquisition/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "被盗AI API密钥产生近百万美元费用，LLM盗用链加速变现",
-                "summary": "Google Cloud威胁情报团队披露，1家公司因被盗AI API密钥在短时间内产生近100万美元调用费用，攻击者已将泄露凭证商品化并形成变现链。事件暴露云平台密钥管理、异常调用检测和责任认定仍存在缺口。编辑观点是，企业部署智能体前必须把密钥最小权限与预算熔断纳入默认架构，而非事后追责。",
-                "source": "Google Cloud",
-                "url": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "OpenAI合并ChatGPT聊天与工作标签，Codex共享统一用量额度",
-                "summary": "OpenAI于2026年11月2日合并ChatGPT中的Chat与Work 2个标签，并宣布ChatGPT和Codex将使用同一个额度池。此次调整弱化了通用对话与开发任务之间的产品边界，也提高了重度编码用户对统一计费和资源优先级的敏感度。编辑观点是，OpenAI正把智能体产品线收敛成单一工作平台，以提高留存和交叉使用率。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/02/openai-is-finally-merging-chatgpts-chat-and-work-tabs/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Google Dreambeans扩展至13种印度语言，生成式故事下沉大众市场",
-                "summary": "Google于2026年11月2日将Dreambeans扩展至印度市场，并支持13种印度语言，用生成式AI创建和传播个人故事。该实验瞄准多语言、低识字门槛及地方文化场景，显示大模型产品正从通用聊天转向大众内容消费。编辑观点是，区域化语言覆盖和低成本生成分发，可能比单次模型榜单提升更能决定AI的用户增量。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/02/google-takes-dreambeans-to-india-in-bid-to-bring-ai-generated-personal-stories-to-the-masses/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Grok Bot因成本不可持续收紧限额，产品增长与算力压力并存",
-                "summary": "Elon Musk于2026年11月2日表示，Grok Bot调用成本已高到不可持续，因此收紧产品使用限额；此前他还称该产品是其经历中增长最快的产品。高速用户扩张与算力成本直接冲突，暴露出免费或低价AI产品缺少有效容量治理。编辑观点是，智能体产品的核心指标将不再是注册量，而是单位用户贡献与真实任务完成成本。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/02/elon-musk-throttles-grok-bot-limits-due-to-unsustainably-high-costs/"
-            },
-            {
-                "tag": "行业格局",
-                "title": "Squarespace裁员19%，网站平台重组与AI资本开支压力并行",
-                "summary": "网站建站服务商Squarespace于2026年11月2日宣布裁减19%的员工，并将此次削减归因于更广泛的组织重组。在生成式AI持续吸收科技公司资本与人才资源之际，传统软件平台也开始压缩成本。编辑观点是，AI并非只创造新岗位，它正通过预算重分配迫使成熟软件业务重新证明增长效率。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/02/web-host-squarespace-lays-off-19-of-its-employees/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "纽约时报等媒体起诉Brave抓取内容，浏览器AI数据边界受审视",
-                "summary": "纽约时报及其他出版机构于2026年11月2日起诉隐私浏览器公司Brave，指控其抓取受版权保护的内容。案件把AI时代的训练数据争议延伸到浏览器分发和内容聚合环节，版权内容如何被授权、引用与变现将进入司法判断。编辑观点是，内容方能否控制模型访问与转化链路，将重塑出版商和入口型平台的议价权。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "OpenAI拟将数据中心改称AI计算园区，2028选举成新变量",
-                "summary": "OpenAI据报正考虑把数据中心改称“AI计算园区”，以应对数据中心引发的社区反弹；公司同时判断2028年总统选举可能成为AI议题。改名反映算力设施正从科技产业问题转变为土地、电力和地方政治问题。编辑观点是，单纯重塑公众认知无法替代环评与社区利益协商，AI基础设施将进入地方选举周期。",
-                "source": "TechCrunch / Tom's Hardware",
-                "url": "https://techcrunch.com/2026/11/01/openai-might-rebrand-its-data-centers-as-ai-compute-campuses/"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "Y Combinator负责人年花20万美元Token，智能体成本敲响警钟",
-                "summary": "Y Combinator负责人Garry Tan于2026年11月2日透露，自己因高频使用AI智能体每年最高消耗20万美元Token，并称曾出现严重睡眠不足等使用副作用。案例揭示高强度智能体协作的算力成本与认知负担可能同时失控。编辑观点是，团队推广智能体时必须同步设定调用预算、任务边界和人工复核机制。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/02/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "达特茅斯教务长因AI使用争议离职，高校诚信规则自我反噬",
-                "summary": "达特茅斯学院1名教务长因AI使用和学术诚信争议离职，而该高管此前曾公开警告学生使用AI作弊的问题。事件形成明显反差，显示高校管理者自身面对AI披露与使用规范时也受同一规则约束。编辑观点是，生成式AI治理不能只约束学生，教师和校领导的披露标准若不清晰，制度公信力将持续受损。",
-                "source": "Ars Technica",
-                "url": "https://arstechnica.com/tech-policy/2026/10/dartmouths-provost-warned-us-about-ai-cheating-but-his-own-ai-use-cost-him-his-job/"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "OpenAI推出Git替代方案Pando，大规模代码托管走向自研",
-                "summary": "OpenAI开发者团队于2026年11月公开1款名为Pando的源代码管理工具，定位为Git的替代方案，并同步披露内部Git规模扩展实践。两者表明，OpenAI正为大规模AI代码协作构建更贴近模型工作流的基础设施。编辑观点是，代码托管不再只是开发者工具，而是决定智能体能否安全并行修改大型代码库的关键底座。",
-                "source": "OpenAI / OpenAI Developers",
-                "url": "https://twitter.com/OpenAIDevs/status/2117408792346509663"
-            },
-            {
-                "tag": "政策监管",
-                "title": "Claude新增游戏克隆限制，开发生成式侵权治理仍难覆盖全链条",
-                "summary": "Claude于2026年11月推出1项针对游戏克隆行为的限制规则，试图阻止模型协助复制现有游戏的代码、素材或机制，但Ars Technica认为规则难以终止更广泛的AI复制潮。事件说明单一模型平台的自律远小于整个生成式供应链。编辑观点是，开发者工具必须把来源追踪、授权验证和侵权风险控制做成可执行的发布机制。",
-                "source": "Ars Technica",
-                "url": "https://arstechnica.com/ai/2026/11/claudes-new-rules-against-game-cloning-wont-stop-the-ai-copying-boom/"
             }
         ]
     }
