@@ -2,6 +2,151 @@
 // 每天 20 条，按重要性排序：政策监管 > 应用落地 > 重要产品发布 > 行业格局变动 > 大额融资/IPO > 技术突破 > 研究报告
 const AI_NEWS_DATA = [
     {
+        "date": "2026-12-04",
+        "items": [
+            {
+                "tag": "政策监管",
+                "title": "DeepSeek收紧开源模型发布规则，全球AI安全担忧升温",
+                "summary": "12月3日，Reuters报道称，DeepSeek开始对开放权重模型设置发布限制，以回应模型被用于高风险场景及全球AI安全担忧。调整将影响开发者获取、部署和二次训练模型的方式，也令中国开源模型在海外市场的合规成本上升，开源生态与安全审查的边界正被重新划定。",
+                "source": "Reuters",
+                "url": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "纽约州禁用AI聊天机器人玩具五年，未成年人保护成为监管焦点",
+                "summary": "纽约州于12月3日出台为期5年的禁令，禁止销售可能被儿童用于规避安全防护的AI聊天机器人玩具。事件源于部分毛绒玩具泄露不当信息，暴露陪伴型产品在内容审核、家长知情权和未成年人场景中的系统性缺口，监管正从一般性原则转向具体产品限制。",
+                "source": "Techdirt",
+                "url": "https://www.techdirt.com/2026/12/03/ny-state-issues-5-year-ban-on-ai-chatbot-toys-after-plushies-dole-out-info-on-gang-rape/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "亚马逊等科技巨头要求更新加密机制，应对AI带来的网络安全风险",
+                "summary": "12月3日，包括亚马逊、Anthropic和谷歌等至少4家科技与AI机构在内的行业力量呼吁更新网络加密机制，以应对AI扩大网络攻击能力带来的风险。相关警告将加密从静态防御工具推向持续适应攻击的动态体系，企业需重新评估密钥管理、协议升级和端到端安全投入。",
+                "source": "The New York Times / WIRED",
+                "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html"
+            },
+            {
+                "tag": "应用落地",
+                "title": "DoorDash披露AI辅助网络攻击，客户数据被访问的警报已拉响",
+                "summary": "DoorDash于12月披露1起由AI辅助实施的网络安全事件，攻击者访问了部分客户个人数据。事件表明，攻击者正利用AI提升侦察、钓鱼和社会工程效率，平台不能只把传统数据安全措施视为防线。规模有限并不代表风险可控，用户信任仍取决于披露速度与后续补救力度。",
+                "source": "CBC",
+                "url": "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Perplexity拦截自主AI黑客，API令牌窃取攻击暴露新安全风险",
+                "summary": "Perplexity披露并拦截了1次由自主AI黑客发起的攻击，攻击者使用开源框架Cairn尝试窃取API令牌。相比依赖固定脚本的旧式攻击，此类代理能够自主规划步骤并动态调整策略，防守方需要把模型异常行为、沙箱逃逸和凭证使用纳入统一检测，而不能继续依赖静态规则。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "Instagram要求标注逼真AI生成内容，未披露生成内容将面临处置",
+                "summary": "Instagram于12月2日宣布实施1项内容披露规则：可能被误认为真实照片的逼真AI生成内容必须标注来源，未按要求披露的内容可能遭到处置。平台由被动标记转向强制披露，意在降低伪造证据和误导公众的空间，也意味着生成工具、发布平台与创作者将承担更清晰的责任链。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "Salesforce停止单独披露AI收入，企业AI商业化透明度受质疑",
+                "summary": "Salesforce停止单独报告AI业务收入，令市场无法直接观察其AI产品的商业化规模，核心产品被并入整体业绩口径后，1项重要经营指标随之消失。此举可能减少披露噪声，也反映成熟软件公司不愿承受过高增长预期，但投资者和采购方失去独立基准后，将更难比较厂商的真实AI变现效率。",
+                "source": "Semafor",
+                "url": "https://www.semafor.com/article/12/03/2026/why-salesforce-stopped-reporting-ai-revenue"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "OpenAI向ChatGPT Plus推出Dots代理，移动端新增专属入口",
+                "summary": "OpenAI于12月2日开始向ChatGPT Plus用户推出1款名为Dots的智能代理，并在移动端应用新增Dots专属标签页。Dots被定位为可执行交互任务的代理入口，意味着ChatGPT正从对话助手向主动工作流延伸。Plus层级率先获得功能，显示OpenAI仍在用订阅分层测试代理能力和商业化边界。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "AWS首次支持本地部署Claude，企业AI基础设施选择进一步扩大",
+                "summary": "AWS于12月2日宣布首次将Anthropic Claude纳入本地部署选项，客户可通过完全托管的AI Factories基础设施运行1款企业级模型。该方案把高敏感数据工作流与云端能力衔接起来，但本地部署也意味着版本更新、模型治理和安全运维责任将更多留在客户侧。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "Mistral将发布汽车碰撞预测模型，生成式AI加速进入安全关键场景",
+                "summary": "Mistral计划发布1款面向汽车行业的碰撞预测模型，将大模型能力引入车辆事故识别与风险评估场景。汽车安全要求模型具备高准确率、可解释性和持续验证，通用语言模型的概率输出不能直接替代工程测试。若方案跑通，Mistral可借此突破纯聊天市场，进入预算更高的工业场景。",
+                "source": "The Wall Street Journal",
+                "url": "https://www.wsj.com/tech/ai/mistral-targets-automotive-sector-with-new-ai-crash-prediction-model-aebf3d84"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "世界经济论坛预计AI到2032年净增8900万岗位，技能重构仍是核心变量",
+                "summary": "世界经济论坛12月发布《未来就业报告2027》，预计到2032年AI将创造2.17亿个岗位，同时淘汰1.28亿个岗位，净增约8900万个岗位。数字背后更重要的变化是同一岗位内的任务重组，企业培训、劳动力再配置和技能认证将决定AI红利能否兑现，单看岗位总量不足以判断就业质量。",
+                "source": "World Economic Forum",
+                "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf"
+            },
+            {
+                "tag": "政策监管",
+                "title": "黄仁勋国会作证12小时，芯片流向中国与公司治理争议同时发酵",
+                "summary": "英伟达CEO黄仁勋在12月3日国会听证中经历约12小时审议，承认公司难以持续追踪部分芯片流向，并就辞职原因否认受董事会逼迫。听证同时触及对华销售、供应链监管与公司行为准则3条主线。事件表明，AI算力出口正从商业问题升级为国家安全与治理问责问题。",
+                "source": "TechCrunch / The Verge",
+                "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "Aikido估值四个月增至40亿美元，欧洲网络安全独角兽格局重排",
+                "summary": "网络安全初创公司Aikido完成新一轮融资，估值升至40亿美元，成为欧洲估值最高的网络安全初创企业。公司收入在10个月内增长400%，达到约1亿美元，增长速度远高于多数SaaS公司。巨额估值反映市场仍愿为AI驱动的自动化安全产品支付溢价，但高基线也放大了后续增长压力。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "Jio携手埃森哲设立4.8亿美元基金，瞄准美国企业AI市场",
+                "summary": "印度信实工业旗下Jio与埃森哲于12月设立规模达4.8亿美元的合资基金，目标拓展美国企业AI市场。新平台将利用Jio旗下业务测试AI产品，并借助埃森哲覆盖全球客户。交易显示电信运营商正从连接入口转向企业智能服务商，但跨市场部署仍面临数据合规与渠道竞争考验。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-us-enterprise-ai-market-in-480m-venture-with-accenture/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "Ora获7500万美元融资，估值半年升至4.35亿美元押注AI代理入口",
+                "summary": "AI代理平台Ora获得红杉、Index和Bessemer等机构支持的7500万美元融资，成立仅6个月估值便达到4.35亿美元，并已与谷歌、Anthropic及OpenAI开展代理研究合作。资本正在押注网页基础设施和交易入口的控制权，对创业者而言，分发渠道可能比模型能力更难复制。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+            },
+            {
+                "tag": "技术突破",
+                "title": "多个大模型出现稳健语义坍塌，Nature研究揭示持续学习脆弱性",
+                "summary": "Nature Machine Intelligence刊发1项关于大模型语义稳定性的研究，在至少2个LLM系统中观察到持续交互或知识更新后的稳健语义坍塌。这意味着模型可能在多轮学习过程中逐渐偏离原有含义，而表面指标未必立即失效。对长期运行的AI产品而言，持续学习能力必须配套漂移检测和可回滚机制。",
+                "source": "Nature Machine Intelligence",
+                "url": "https://www.nature.com/articles/s42256-026-01345-2.epdf?sharing_token=nBFNfCHNvC7ujFXYDMGwX9RgN0jAjWel9jnR3ZoTv0OKzwJk1dWNxGsq65suNfOTSDK1Pf0Z6HfHe05RupAuxvj9TIbcAHkltTpjgp4nqiMMKmJtEQn0PPL3roKgJTHFdwk7Pw1FS_3JvcY017_j5aHtDfsDtfMXT6RdhWoBbuQ%3D"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "Ped-Bench真实工程任务榜首仅得39分，AI代理设计能力仍远未成熟",
+                "summary": "Ped-Bench于12月公布真实工程设计任务评测，当前得分最高的AI代理仅达到39%，明显不足以独立承担复杂工程工作。基准通过更接近实际项目的任务检验模型规划、约束处理与方案质量，暴露演示视频与生产环境之间的差距。工程AI的短期价值更可能来自人机协作，而非无人化交付。",
+                "source": "Ped-Bench",
+                "url": "https://www.pedbench.com"
+            },
+            {
+                "tag": "技术突破",
+                "title": "Cell-LLM在PS3裸机每秒生成150.7词元，速度宣称提升137倍",
+                "summary": "开源项目Cell-LLM尝试在2006年生产的PS3主机裸机上运行C语言大模型推理引擎，项目称速度达到每秒150.7个词元，较llama.cpp快137倍。该结果展示了专用旧硬件承载生成式AI的探索价值，但基准口径、模型规模与真实可用性仍需独立验证，低成本推理值得持续关注。",
+                "source": "GitHub",
+                "url": "https://github.com/veniallc/cell-llm"
+            },
+            {
+                "tag": "行业格局",
+                "title": "Automattic收购WordPress设计工具Miles，AI设计能力加速并入内容平台",
+                "summary": "Automattic在12月重组期间收购AI设计工具Miles，交易金额未披露；这是其继BuddyPress之后再次收购同一创始人的产品。收购将设计能力进一步并入WordPress内容生态，反映大型平台正通过并购补齐AI工作流。对独立工具创业者而言，被平台整合可能换来分发，也会失去独立性。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "AI代理被指支持大规模画像，开源工具正放大人群监控风险",
+                "summary": "1项arXiv预印本研究指出，AI代理能够把公开信息搜集、分类和批量处理串联起来，从而支持对大规模人群进行自动化画像。技术成本下降会同时降低商业获客、欺诈防御和恶意监控的门槛。由于多数代理仅依赖公开数据，监管重点将从数据获取转向画像用途、群体影响与责任归属。",
+                "source": "arXiv",
+                "url": "https://arxiv.org/abs/2612.02638"
+            }
+        ]
+    },
+    {
         "date": "2026-12-03",
         "items": [
             {
@@ -2898,151 +3043,6 @@ const AI_NEWS_DATA = [
                 "summary": "万联证券行业跟踪称，中国人工智能推理数据量首次超过训练数据量，产业需求重心正由模型训练向应用推理延伸。这一结构性拐点意味着算力采购、芯片调度和推理优化将获得更多预算，但报告未披露样本规模，仍需警惕口径差异。",
                 "source": "万联证券 / 新浪财经",
                 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2OE1oTWNSMXZCejU3a2wxYWNaQ3JYb1FXRXViTDhKR3NEZS1saG1COWxiazhDZ0Z3WWJ6S0c3aU1jWTd2X0RtXzFGaDc5VnpjVF9ueWZlcnVJdVA1NTdYSWEzZEJxUV9ScnJiUDNjRW8tanpabG85MGE2OTJJMTA?oc=5"
-            }
-        ]
-    },
-    {
-        "date": "2026-11-04",
-        "items": [
-            {
-                "tag": "政策监管",
-                "title": "苹果收紧AI伴侣与约会应用年龄门槛，18岁以下将被限制使用",
-                "summary": "苹果于11月3日更新App Store规则，要求提供性或浪漫互动功能的约会应用及AI伴侣必须标注18岁以上，未达标产品将被限制分发。1项年龄门槛覆盖生成式陪伴和传统交友两类产品，意味着监管责任正从内容审核前移至产品设计、推荐机制和未成年人保护。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/03/apple-restricts-dating-apps-and-ai-companions-to-users-18-and-up/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "谷歌允许学校关闭AI功能，但搜索服务也将被一并切断",
-                "summary": "谷歌将于11月3日允许学校全面禁用其AI工具，但选择关闭后也将失去Google Search。该安排形成2个直接后果：学生无法继续使用搜索入口，学校则获得更强的AI治理自主权。对谷歌而言，这表明搜索广告与AI功能深度捆绑后，公共教育采购正成为新的合规战场。",
-                "source": "TechCrunch / The Verge",
-                "url": "https://www.theverge.com/tech/1025411/google-turn-off-search-ai-features"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "Anthropic开源FlashProve模型身份验证系统，密码学指纹应对冒名",
-                "summary": "Anthropic于11月3日推出开源系统FlashProve，通过1个密码学指纹验证AI响应是否确由其声称的模型生成，任何用户均可独立检查模型身份。该工具把模型来源证明从平台承诺转为可验证技术，但能否成为行业标准仍取决于供应商是否普遍采用以及验证链路能否抵抗伪造。",
-                "source": "TechCrunch / AIBase",
-                "url": "https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/"
-            },
-            {
-                "tag": "大额融资/IPO",
-                "title": "Fal完成13亿美元融资估值翻倍至160亿美元，推理需求持续升温",
-                "summary": "AI推理初创公司Fal于11月3日完成13亿美元融资，由Bessemer领投，估值从约80亿美元升至160亿美元。公司成立5年便获得翻倍估值，反映生成式AI负载正从模型训练向实时推理迁移。对创业者而言，资本关注点已由训练能力转向延迟、成本和稳定交付。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/"
-            },
-            {
-                "tag": "大额融资/IPO",
-                "title": "Ballistic Ventures拟募资4.9亿美元，押注AI驱动的网络安全热潮",
-                "summary": "Ted Schlein创立的Ballistic Ventures计划募集4.9亿美元，其中3.6亿美元用于旗舰基金、1.3亿美元用于另一支基金。在AI代理加速攻防的场景下，资本正押注身份安全、自动化防御和红队工具等细分赛道。高额目标说明安全创业已从小赛道升级为模型能力外溢后的刚需市场。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/03/ted-schleins-ballistic-ventures-seeks-490m-for-new-funds-amid-ai-driven-cybersecurity-boom/"
-            },
-            {
-                "tag": "大额融资/IPO",
-                "title": "42AI携6250万美元出隐身，预测人类行为的世界模型成核心卖点",
-                "summary": "42AI于11月2日结束隐身并披露6250万美元融资，主打能够预测人类行为的世界模型，目标是在用户作出决定前预测其行动。1家成立不久的新公司以高额融资切入环境建模与行为预测，说明多模态数据闭环正成为模型公司的新估值支点，但预测准确率与商业验证仍是短板。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/02/42ai-comes-out-of-stealth-with-62-5m-and-a-world-model-that-can-predict-human-behavior/"
-            },
-            {
-                "tag": "大额融资/IPO",
-                "title": "Trajectory获4500万美元融资，估值升至3亿美元并降低模型训练门槛",
-                "summary": "Trajectory于11月2日宣布获得4500万美元融资，成立仅1年的公司估值达到3亿美元，主打面向非技术人员的模型训练工具。资本正从训练基础设施向自动化开发平台迁移，企业客户也希望缩短模型实验与迭代周期。训练工具能否从演示走向稳定生产，将决定本轮估值的持续性。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/02/trajectory-raises-45m-to-make-ai-model-training-accessible-to-nontechnical-experts/"
-            },
-            {
-                "tag": "技术突破",
-                "title": "Anthropic称已逼近递归自我改进临界点，AI自我训练风险再受关注",
-                "summary": "Anthropic于11月2日警告，AI已非常接近递归自我改进这一1个能力临界点，即模型能够改进自身训练系统并推动能力加速增长。Anthropic并未宣称已实现该能力，而是强调距离窗口正在缩小。对实验室而言，安全评估、训练算力控制与高风险研发披露必须同步升级。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "苹果向Siri开放第三方应用操作权限，AI代理入口转向系统级执行",
-                "summary": "苹果在iOS 27.3更新中允许Siri AI跨第三方应用执行操作，开放范围将系统助手从问答工具推进至实际任务代理。1次权限升级可能重塑应用分发入口，使开发者从争取搜索曝光转向争取代理调用。苹果若占据入口层，AI应用的核心壁垒将更多取决于权限深度与任务完成率。",
-                "source": "The Verge / TechCrunch",
-                "url": "https://www.theverge.com/tech/1025694/apple-siri-ai-third-party-apps"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Netflix上线AI发现页，按当下情境和情绪生成主题化推荐",
-                "summary": "Netflix于11月3日在电视应用新增1个“AI Discover”标签页，首批实验功能可根据用户当下所看内容、所处状态及观看需求生成主题化推荐。该功能把传统按影片或类型检索升级为自然意图入口，对流媒体意味着推荐逻辑进一步前置。AI能否增加留存，而非仅制造新鲜感，将是上线后的核心检验。",
-                "source": "TechCrunch / The Verge",
-                "url": "https://www.theverge.com/streaming/1025029/netflix-ai-discover-recommendations"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "OpenAI称ChatGPT搜索量正追赶谷歌，AI入口竞争进入份额争夺战",
-                "summary": "OpenAI于11月3日表示，ChatGPT的搜索使用量正在接近谷歌，“Ask Chat”已在部分用户群体中替代“Google it”。这1个入口变化背后是生成式搜索直接分流传统查询流量。对OpenAI而言，增长重点正从聊天产品转向高频任务入口；对谷歌而言，最大威胁是用户绕过原有搜索页面。",
-                "source": "The Verge",
-                "url": "https://www.theverge.com/ai-artificial-intelligence/1025482/openai-says-chatgpt-is-catching-up-to-google-in-search"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "Apple Watch测试回溯与总结对话的AI功能，音频智能进入实机阶段",
-                "summary": "苹果于11月2日启动Apple Watch音频智能测试，新增2类能力：回溯此前谈话内容以及自动总结对话，并通过手表麦克风调用Siri处理。功能把生成式AI从手机屏幕延伸至持续佩戴设备，隐私边界和误听风险同步上升。硬件入口正在形成，但企业部署需重新评估录音授权与数据留存政策。",
-                "source": "TechCrunch / The Verge",
-                "url": "https://www.theverge.com/tech/1025002/apple-watch-audio-intelligence-watchos-beta"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Anthropic算力利润率不升反降，模型成本压力暴露商业化瓶颈",
-                "summary": "TechCrunch于11月3日分析称，Anthropic在模型使用规模扩大后，算力利润率反而继续恶化，与市场预期的规模效应相反。1个反向指标显示推理成本、算力承诺和收入增速仍不匹配。模型能力领先并不等同于商业优势，定价策略与推理基础设施优化将成为竞争核心。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/03/anthropic-is-still-grappling-with-the-economics-of-compute/"
-            },
-            {
-                "tag": "技术突破",
-                "title": "数据中心因电网排队转向旧喷气发动机，算力扩张遭遇能源硬约束",
-                "summary": "美国数据中心运营商因新 turbines 和电网接入等待期长达数年，开始尝试利用退役喷气发动机供电，以缓解AI算力项目的并网压力。1条非常规能源路径反映算力扩张已从芯片采购转向电力系统竞争。对云厂商而言，电力合同和场址资源正成为比GPU更稀缺的长期约束。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/03/data-centers-are-turning-to-old-jet-engines-as-the-wait-for-power-grows/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Palantir美国商业收入首次超过政府收入，增长结构释放预警信号",
-                "summary": "Palantir于11月3日披露的季度业绩中，美国商业收入首次超过美国政府收入，形成1个关键结构性拐点。公司此前高度依赖政府采购，这一变化显示AI平台正加速进入企业场景并降低对公共部门的依赖。商业客户扩张增强增长韧性，但也会带来续约稳定性和利润率波动风险。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/03/hiding-inside-palantirs-skyrocketing-quarter-is-a-foreboding-signal/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "纽约时报等媒体起诉Brave抓取内容，AI训练数据版权战进入司法阶段",
-                "summary": "纽约时报等出版机构于11月2日起诉隐私浏览器公司Brave，指控其抓取受版权保护的内容并用于AI服务。1场集体诉讼将把训练数据争议从模型开发商延伸到搜索和浏览器分发层。对出版商而言，这是提高授权议价权的工具；对平台方而言，内容抓取边界可能面临更严格审查。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "腾讯发布Hyra 2.0研发平台，经历500万亿Token后转向模型供给侧",
-                "summary": "腾讯于11月2日发布Hyra 2.0研发平台，公开叙事显示其已累计处理500万亿Token，并将竞争重心从算力消耗转向模型研发与供给效率。1次平台升级反映大厂正在把内部模型工业化能力开放给企业和开发者。真正决定价值的将是多模型调度、成本控制以及从实验到生产的转化速度。",
-                "source": "DOIT",
-                "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBld3Y1UWF6VWZENXVhN0xIQTFidzYzd1N5YWZ3X1RuRWs0aXB0eGJMcWhfOF8zNWYwTmVMV0NCSlJvQTNkMzFxTk9JWG1RZWY1OVNZQ1FwZVVRbFU?oc=5"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "度小满与港科大发布轩辕4.5金融大模型，金融AI继续垂直化落地",
-                "summary": "度小满与香港科技大学于11月2日联合发布轩辕4.5金融大模型，版本号推进至第4.5代，重点面向金融业务中的知识处理、风险分析和智能交互。1次垂直模型升级说明通用能力正加速转化为行业产品。金融场景容忍度更低，模型必须在准确性、合规审计和可解释性上持续投入。",
-                "source": "香港科技大学",
-                "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaHNOVmJ0NlA3aHVSdlBzOENXejdGTWJCb0hMVFl4UExfcERtN3R4cDNnVW01ZkpGWUxlY19mQ1Jxa1lONW44c2NrMHU1aXFpMjBFRHhERmlJZ2RhcUF2b2lmLV8yNHdaeVh2RkJCbU9nTnhvZDdMLUZPb2xGRXpKUVdzNVRuRlpUU1pBWFNXMmM3cVd1RlFRUEFINWZ2QVNzZUhQSUdQRzFuQ1Jl?oc=5"
-            },
-            {
-                "tag": "技术突破",
-                "title": "全球首款无创光学脑机接口PBM大模型发布，脑机交互迈向模型化",
-                "summary": "全球首款无创光学脑机接口PBM大模型于11月3日发布，尝试通过光学信号建立大脑与模型之间的信息通路。1项全球首款定位显示脑机接口正从电极和硬件实验转向大模型驱动的信号理解。无创方案具有更低部署门槛，但生物信号分辨率、个体差异和临床验证仍是核心瓶颈。",
-                "source": "动脉网",
-                "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE84UFN3SDVLYkVZOU00NVJWNGtSa3JfQVNvVGV0ZlZwNWJuS2daVlFEa1FsdHpoWUsxQ2puSnZ3bXlqb1NOR1d3?oc=5"
-            },
-            {
-                "tag": "应用落地",
-                "title": "谷歌Dreambeans扩展至印度并支持13种语言，生成式内容加速本地化",
-                "summary": "谷歌于11月2日将AI故事生成实验Dreambeans带到印度，现可支持13种印度语言，并面向大众提供个性化叙事内容。1项大规模语言扩展表明生成式AI产品正从英语通用市场转向本地语言与文化语境。低资源语言适配不只是翻译问题，还涉及语料质量、文化安全与创作者生态。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/02/google-takes-dreambeans-to-india-in-bid-to-bring-ai-generated-personal-stories-to-the-masses/"
             }
         ]
     }
