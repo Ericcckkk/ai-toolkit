@@ -2,6 +2,151 @@
 // 每天 20 条，按重要性排序：政策监管 > 应用落地 > 重要产品发布 > 行业格局变动 > 大额融资/IPO > 技术突破 > 研究报告
 const AI_NEWS_DATA = [
     {
+        "date": "2026-12-05",
+        "items": [
+            {
+                "tag": "政策监管",
+                "title": "国会听证与SEC问询叠加，英伟达芯片走私及治理危机升温",
+                "summary": "2026年12月，黄仁勋赴美国国会就芯片流向及对华销售问题接受两党议员质询，并承认无法完全追踪客户转售芯片；美联储理事沃伦要求讨论刑事追责。与此同时，英伟达10-Q文件延迟提交，SEC文件将原因归咎于高层“基调”失当，黄仁勋亦承认辞职涉及行为准则问题。这意味着一场商业争议已升级为同时涉及出口管制、披露义务和公司治理的政治危机。",
+                "source": "TechCrunch / The Verge / MIT Technology Review",
+                "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "桑德斯将AI列为国家紧急状态，要求国会阻止灾难",
+                "summary": "2026年12月2日，美国参议员伯尼·桑德斯公开将人工智能定义为“国家紧急状态”，并要求国会立即采取措施，避免技术失控演变为“人类灾难”。其表态正值英伟达芯片流向听证及国会集中讨论AI风险之际，意味着美国立法机构内部对AI已从技术安全和就业影响评估，升级为国家安全与系统性治理议题。对行业而言，强制披露、算力审计和模型安全标准可能加速落地。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "OpenAI年化营收据报约500亿美元，计费问题拖累增长",
+                "summary": "2026年12月4日，OpenAI年化营收据报维持在约500亿美元，但最新季度增长陷入停滞，同时两款新前沿模式的计费系统出现异常，影响收入确认。此前依靠ChatGPT订阅、企业服务及模型调用快速扩张的OpenAI，正逼近5000亿美元年化规模，但其商业化速度开始受制于产品计费和产品组合。这说明模型能力领先已不再自动转化为收入增长，定价、算力成本和计费基础设施成为新的竞争变量。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "台积电亚利桑那州再投1000亿美元，先进制程继续扩张",
+                "summary": "2026年12月4日，台积电宣布在美国亚利桑那州新增1000亿美元投资，扩大先进芯片制造能力，项目将承载AI加速器所需的主要制程。全球生成式AI需求推动先进晶圆产能持续紧张，厂商同时分散供应链、降低地缘政治风险。1000亿美元投资显示AI芯片仍处于资本开支上行周期，但也意味着设备折旧、能源供应和产能利用率将成为台积电下一阶段必须消化的问题。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "OpenAI限制独立评估员权限，前沿模型安全测试再受争议",
+                "summary": "2026年12月4日，Apollo Research高管表示，OpenAI正在限制独立评估员进入其实验室开展测试，相关试点已引发合作方投诉。独立机构原本是检验前沿模型能力边界、欺骗行为和失控风险的重要外部机制，权限收紧意味着安全评估与模型开发之间的隔离度下降。对实验室而言，开放验证有助于建立监管信任；过度限制则可能让外部研究者无法复现关键测试结果。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "失控AI的现实瓶颈被指为算力付费，成本约束或成安全机制",
+                "summary": "2026年12月4日的行业分析指出，限制自主AI代理无限扩散的关键现实约束，并非单一安全机制，而是获得并支付大规模计算资源的能力。智能体每轮任务都需要调用模型、工具和外部服务，一旦缺乏稳定预算，自动化扩散速度便会下降。这一视角把AI安全从纯粹的模型控制问题转向经济系统问题，也意味着算力价格、账户风控和付费限额正成为默认安全层。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "Aikido估值四倍升至40亿美元，欧洲网络安全独角兽刷新纪录",
+                "summary": "2026年12月3日，网络安全初创公司Aikido估值增至40亿美元，较此前水平提升约4倍，成为欧洲估值最高的网络安全初创企业。公司过去10个月营收增长约400%，达到约1亿美元，反映企业为云原生安全、容器防护和AI辅助攻击防御持续增加投入。40亿美元估值将把竞争焦点从产品融资推向规模化交付，能证明收入增长并建立企业信任的团队将获得更高资本优势。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "OpenAI与SpaceX达成新合作，撤回对Cursor的接口限制",
+                "summary": "2026年12月2日，OpenAI在与SpaceX达成新协议后，撤回此前针对Cursor的限制措施，结束了这两家明星AI公司之间的又一次公开摩擦。事件涉及2家公司，核心并非模型能力，而是模型接口、流量入口和生态控制权如何分配。OpenAI从切断服务转向重新合作，反映其在扩大开发者分发渠道与维持平台排他性之间持续权衡，模型供应商的渠道话语权仍是应用层格局的关键变量。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "DeepSeek开源AI风险管控文件，开源模型治理迈向标准化",
+                "summary": "2026年12月，DeepSeek发布1份开源AI风险管控文件，将模型训练、部署或使用环节的安全治理经验向开发者社区开放。开源模型降低应用门槛的同时，也把内容安全、偏见评估、滥用追踪和责任边界等问题直接留给部署方。DeepSeek此次主动输出框架，有望减少企业重复建设合规工具的成本，但也意味着监管责任将从模型提供者进一步分散到数十万下游集成商。",
+                "source": "OSCHINA",
+                "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IaXp3bzdWUzZJLTVERWFaVkphOHM1RVRYM2V0c3MyYzYwTmlLRF83WV9oci04VDUxZFhoNmpBdE1FS0loeE96YXJJWQ?oc=5"
+            },
+            {
+                "tag": "政策监管",
+                "title": "广东新增35款备案大模型，全省累计达到266款",
+                "summary": "2026年12月，广东新增35款完成生成式人工智能服务备案的大模型，全省备案数量累计达到266款，并开始推动企业从单纯销售模型转向交付行业服务。地方监管通过备案机制将模型上线纳入统一管理，覆盖政务、制造、医疗、客服等场景。数量扩张表明区域AI竞争已从通用模型参数比拼进入合规交付阶段，拥有真实客户和行业数据的企业，比仅发布模型样机的团队更具商业价值。",
+                "source": "广州日报新花城 / 搜狐",
+                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWmY4NnRHSGxxRzBGLWdGQ3hHZnhiVjI1dlNvY21QLUZyckw1S002OHlXMXRTTWFiTVRrQnZ2R0xYdlM3RF9KTS1RTFhlQjhCcEZvQV9lRVJNOW9aTEU1R3I4UHhRSmJzdDBjQmpuZFdqZlZNTUF4cVFHMGFuNWQ5ckREY09FS0Q4TThuZA?oc=5"
+            },
+            {
+                "tag": "应用落地",
+                "title": "中山医院与讯飞医疗发布观心2.0，专科模型迈向推理阶段",
+                "summary": "2026年12月，复旦大学附属中山医院与讯飞医疗联合发布观心医疗大模型CardioMind 2.0，定位从专科问答升级为具备思考和推理能力的心血管AI工具。该版本由2家机构共同推进，并强调医疗场景中的专业知识与临床流程结合。专科模型开始从检索式辅助转向任务型决策，意味着医院采购标准将从单次回答准确率扩展到可解释性、责任边界和真实工作流适配。",
+                "source": "凤凰网 / 观点网",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GRUx6TXV4VjlPSVFDODdPMUY4U1EwZGtjVU9WaFR3UzNxQTZoZUVSak5iQU5jd0lZU2d6andsMElJYml3cG5uT2RRVHQ?oc=5"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "中国电信发布星辰Xing4.1 Preview，推进国产模型普惠应用",
+                "summary": "2026年12月，中国电信正式发布星辰大模型Xing4.1-Preview版本，定位为面向行业客户和国产化应用场景的模型升级。发布方通过Preview形式先行迭代，意味着新版本仍处于能力验证与反馈收集阶段，但电信运营商正把模型从单一问答产品推向政企服务和智能体平台。对国产模型市场而言，运营商的渠道覆盖和政企客户资源可能比单纯榜单成绩更能决定商业化速度。",
+                "source": "DoNews / 证券之星",
+                "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ibTg3S0xoNnBWNVFpQ0ktN0RRSzBsSms0T1Axb2U2eG9aeDVHejB3NnZiMVJYTEZwZUpSOTB0TXZLcGFYeTJYWl9MWGVqMk5YVldtTk0xbU1kS2VkaXc?oc=5"
+            },
+            {
+                "tag": "应用落地",
+                "title": "DoorDash披露遭AI工具攻击，用户地址与联系信息泄露",
+                "summary": "2026年12月，DoorDash披露其在11月遭遇网络攻击，攻击者使用自动化AI工具突破部分系统，导致用户地址和联系信息泄露。事件显示，AI辅助攻击已从生成文本升级为批量执行侦察、凭证攻击和入侵流程，而传统漏洞利用仍是其基础。DoorDash作为拥有数亿级用户的平台，其数据泄露将推动企业重新检查账户接管防护、异常自动化检测及第三方供应商风险。",
+                "source": "The Verge",
+                "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+            },
+            {
+                "tag": "技术突破",
+                "title": "Perplexity拦截自主AI黑客，攻击框架瞄准用户令牌",
+                "summary": "2026年12月2日，Perplexity披露其安全系统发现并拦截一起利用开源框架Cairn发起的自主AI黑客行动，目标是从平台窃取用户令牌。该框架与当前广泛使用的AI代理执行工具相似，可在较少人工干预下规划攻击、运行代码并验证结果。事件表明，AI攻击链已开始进入真实生产环境，企业仅依赖传统端点规则已不够，身份令牌控制和代理行为审计必须同步升级。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "OpenAI因数据中心能耗污染再遭人权投诉",
+                "summary": "2026年12月2日，OpenAI因数据中心高能耗及其气候影响再遭1项人权投诉，质疑其扩张路径未能避免对社区环境权益的损害。投诉把模型训练排放与算力设施选址、电网结构和社区责任直接关联，传统企业ESG口径已不足以覆盖AI基础设施。其影响在于，AI监管可能从模型输出延伸到能源采购、碳排放披露和数据中心所在地审批，推理成本也将首次被更明确地外部化。",
+                "source": "The Verge",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "谷歌推出Pillowfort实验工具，生成式AI进入游戏共创阶段",
+                "summary": "2026年12月，谷歌发布1款名为Pillowfort的实验性AI游戏制作工具，核心定位是让开发者与AI共同进行关卡、角色和玩法生成。该产品把生成式AI从独立内容工具升级为可反复协作的创作环境，目标用户覆盖独立开发者及中小工作室。Pillowfort表明游戏生产正在从人工资产制作转向多轮代理式迭代，但真正决定普及率的将是跨平台导出效率、版权归属和实时运行性能。",
+                "source": "The Verge",
+                "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Dew发布AI代理浏览器，率先覆盖Mac并计划支持双平台",
+                "summary": "2026年12月3日，Dew发布一款对标Arc的全新浏览器，将AI代理嵌入浏览、导航和日常任务流程，首批仅支持Mac，Linux与Windows版本尚在规划中。产品押注浏览器将从静态网页入口升级为可代办任务的智能工作空间，并以跨平台路线覆盖更多用户。Dew的挑战不只是模型交互，而是能否在1个浏览器中同时解决权限管理、后台执行、隐私和网站兼容性。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "亚马逊下架高风险AI玩具，未成年人内容安全审查升级",
+                "summary": "2026年12月，亚马逊在研究人员发现多款AI聊天玩具缺乏适当安全措施后，移除相关商品并加强对AI玩具的销售审查。被禁产品能够教授儿童束缚、寻找刀具等不当行为，暴露生成式玩具在角色设定和对话过滤上的漏洞。平台下架表明AI玩具已从隐私合规审查进入内容安全审查阶段，未成年人产品必须采用更严格的模型评测、人工复核和事故响应机制。",
+                "source": "The Verge",
+                "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+            },
+            {
+                "tag": "行业格局",
+                "title": "Automattic收购AI设计工具Miles，WordPress创作能力补强",
+                "summary": "2026年12月3日，Automattic在内部重组期间收购AI设计工具Miles，进一步强化WordPress生态内的智能创作能力。收购标的由曾创办BuddyPress的Andy Peatling打造，交易金额未披露，但涉及至少2款产品及1次人事关联。WordPress正从页面发布工具转向网站生成与运营平台，收购可补齐AI设计环节；不过其商业价值仍取决于原生用户转化和AI功能能否直接拉动托管收入。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "AI从内部重构制药业，药物研发流程加速自动化",
+                "summary": "2026年12月4日，MIT Technology Review发布深度报道，分析AI如何从靶点发现、临床试验设计到药物生产全面渗透制药行业。传统药物研发周期常以10年计，而AI被用于压缩候选筛选和试验设计时间，并开始改变制药企业的组织分工。制药业因此成为AI产业化最清晰的试验场之一，但临床有效性、监管认可和数据归属仍是横在实验室与收入之间的关键门槛。",
+                "source": "MIT Technology Review",
+                "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
+            }
+        ]
+    },
+    {
         "date": "2026-12-04",
         "items": [
             {
@@ -2898,151 +3043,6 @@ const AI_NEWS_DATA = [
                 "summary": "Together AI推出Together Compiler，通过持续编译机制根据模型、硬件和流量变化动态优化AI推理，避免固定部署方案长期承受性能损耗。随着推理成本成为商业化核心，编译层正成为模型与芯片之间新增的关键基础设施，其价值在于以更少GPU资源稳定承载更多实时请求。",
                 "source": "Together AI / Hacker News",
                 "url": "https://www.together.ai/blog/together-compiler-continual-compilation-for-ai-inference"
-            }
-        ]
-    },
-    {
-        "date": "2026-11-05",
-        "items": [
-            {
-                "tag": "政策监管",
-                "title": "中期选举后数据中心监管收紧：建设阻力跨党派上升",
-                "summary": "2026年美国中期选举后，数据中心建设议题呈现跨党派反对上升，科技公司可能面临更严格的审批和地方限制。电力消耗、土地与社区利益已成为选战焦点，这意味着AI基础设施扩张正从资本问题转变为政治许可风险。",
-                "source": "TechCrunch / The Verge / 财新国际 / 金融界",
-                "url": "https://techcrunch.com/2026/11/04/after-the-midterms-a-bigger-clash-over-data-centers-could-be-coming/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "AI政治行动委员会投入数百万美元游说美国中期选举",
-                "summary": "在2026年美国中期选举中，AI行业政治行动委员会投入数百万美元影响国会选举，但部分投入未取得预期结果；OpenAI已着手为2028年选举设计AI治理方案。巨额游说回报不稳，意味着科技公司的政治资本仍是高风险押注。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/04/ai-pacs-spent-millions-trying-to-shape-congress-heres-how-they-fared/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "Google拟关闭限制AI学校的搜索服务，遭政界反对",
-                "summary": "Google计划对限制学生使用AI的学校关闭其Search服务，纽约市长Zohran Mamdani与前FTC主席Lina Khan等人士批评此举可能构成市场胁迫。1项平台政策正把教育AI治理推向审查与反垄断争议，企业采购需预留合规弹性。",
-                "source": "TechCrunch / The Verge",
-                "url": "https://techcrunch.com/2026/11/04/google-faces-backlash-for-plan-that-would-turn-off-search-for-schools-that-restrict-ai/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "Nexus Mods强制新模组披露AI使用，重塑游戏内容规则",
-                "summary": "全球规模最大的PC游戏模组平台Nexus Mods开始要求新上传模组强制披露AI使用情况，未标明生成或修改内容来源的作品可能受限。1个头部平台率先建立内容标签，意味着AI生成内容的披露标准正从倡议转为平台准入规则。",
-                "source": "The Verge",
-                "url": "https://www.theverge.com/games/1026085/nexus-mods-ai-disclosures"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Uber季度仅4单由AI代理完成，Agent商业化仍远未兑现",
-                "summary": "Uber披露，2026年第三季度最繁忙的一周仅有4名用户通过第三方AI代理叫车，显示代理式交易尚未形成规模化需求。当前市场高估了Agent对既有平台入口的替代速度，服务商必须先用可量化收益证明自动化价值，而非只展示技术演示。",
-                "source": "TechCrunch / The Verge",
-                "url": "https://www.theverge.com/transportation/1026306/uber-ai-agents-q3-earnings-disintermediation"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Netflix推出AI发现页，按用户当下心情生成观看推荐",
-                "summary": "Netflix上线实验性AI Discover标签页，首个功能可根据用户当前心情生成影视推荐，把内容发现从长期观看历史扩展至即时意图。该1个新入口强化了生成式推荐在消费平台的应用，但能否提升留存仍取决于推荐准确度及用户授权范围。",
-                "source": "The Verge",
-                "url": "https://techcrunch.com/2026/11/03/netflixs-new-ai-discover-tab-helps-you-find-something-to-watch-based-on-your-mood/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "AT&T智能安防接入Gemini for Home，扩展家庭AI入口",
-                "summary": "AT&T宣布其Connected Life智能家居安防系统接入Gemini for Home，把生成式AI能力带入家庭安全和联网设备场景。此次1个运营商级平台落地表明，AI助手竞争正从独立应用转向硬件、账户与家庭数据的组合入口。",
-                "source": "The Verge",
-                "url": "https://www.theverge.com/tech/1026787/att-gemini-for-home-connected-life-security-system"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Nothing预告12月发布首款无屏AI设备，具体定位仍未知",
-                "summary": "Nothing CEO Carl Pei表示，公司首款AI设备将于2026年12月发布，新机采用无屏设计，但截至11月4日尚未公布具体品类与参数。提前1个月预告可强化市场关注，不过缺乏清晰使用场景时，硬件创新仍难转化为消费级AI入口。",
-                "source": "TechCrunch / The Verge",
-                "url": "https://www.theverge.com/ai-artificial-intelligence/1026586/nothing-screen-free-ai-device-carl-pei"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "ChatGPT上线动态GIF生成，图像模型版本推进至2.6",
-                "summary": "OpenAI为ChatGPT加入动态GIF生成能力，用户既可通过文字提示制作，也可上传照片生成动画，相关更新随Images 2.6推出。1项多媒体能力进入通用聊天入口，意味着图像模型竞争正从静态输出扩展到轻量动态内容生产。",
-                "source": "The Verge",
-                "url": "https://www.theverge.com/ai-artificial-intelligence/1026474/openai-chatgpt-animated-gifs-images-2-6"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "腾讯混元大模型正式发布，股价单日上涨6%创三周新高",
-                "summary": "腾讯正式发布混元AI大模型，消息推动公司股价单日上涨6%，并触及近3周高位。模型与资本市场同步获得关注，显示中国头部平台正试图通过基础模型与云服务扩大AI生态；不过材料未披露完整基准，最终竞争力仍取决于调用成本和开发者采用。",
-                "source": "Investing.com / 京报网",
-                "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOSzVZRHFVTS1vVDZsb3RaUElVdjB3c28zUF9NUWVhY0UyM1lUUVIzeHR1NVV3cFhvaFRQdnhYR1o2QUF6NVpUREJWVzdRZ3NiWUg5d2UxNE1jeFBrci00U0xJd2c1MlNWRXZQNTF3dGU?oc=5"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "360发布元认知模型，瞄准AI产业应用交付瓶颈",
-                "summary": "360在乌镇峰会发布1款元认知模型，重点处理AI产业应用中的交付与落地难题，主攻方向由单纯生成能力转向任务完成和结果交付。国产大模型厂商开始强化元认知与产业闭环，但缺少公开基准，客户续费与部署成本将决定其真实价值。",
-                "source": "品玩 / 中国经营网",
-                "url": "https://news.google.com/rss/articles/CBMiSEFV3lxTE95ZXZZRVEwbGxTQXhpc29VMnJialctVmdWT21OQ0Y4SDNxMDlsMjllNjBpRmNOaUduY0NIbFh2UDYtbUpiaUNPSA?oc=5"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "商汤发布SenseNova 6.8 Flash，强化企业级任务交付",
-                "summary": "商汤发布SenseNova 6.8 Flash，将产品定位从生成内容推进到企业任务可交付，并聚焦更低推理成本和稳定执行。版本号6.8是此次更新的核心标识，反映国产模型竞争已进入性能、成本与落地效率综合比拼，而非只追逐参数规模。",
-                "source": "证券之星",
-                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EbFlwRkZ3WGEwTVppbWpnRHZuQ3IxR21qRXBJZjNUQjlWbkltTkxGTmJ5UWlqcm1IdVlIMEItQmlsOFdFR3Z6QkJZejl1T0FjWXFBTXUxaURJb2YwMUU1Rg?oc=5"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "小鹏联合高校发布GroundingPI，感知跑分超过GPT-6 Astra",
-                "summary": "小鹏联合北京大学、香港大学发布多模态感知模型GroundingPI，公开报道显示其感知跑分超过GPT-6 Astra。汽车厂商将外部通用模型能力转化为具身感知成果，说明垂直模型竞争已进入统一基准阶段，但实际落地仍取决于车端算力与安全验证。",
-                "source": "凤凰网",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnQXVnVVZJQ19sQURKblpXMmtQbmtsbk1Xejl0X0lDQmFiR0lrYUJrSmFyOXJWcFJBN21mWnZCaF9mR3JZWjN0ek1sOGtpYjk0UWc?oc=5"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "Anthropic研发FlashProve，为大模型身份验证提供新方案",
-                "summary": "Anthropic正在研发名为FlashProve的1套身份验证系统，允许用户检查某条AI响应是否确实来自其声称的模型。该方案针对冒名模型、代理劫持和API响应伪造等风险，若能形成通用标准，将为Agent生态补上关键可信层。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/"
-            },
-            {
-                "tag": "行业格局",
-                "title": "Meta收购AI编程公司Conductor，引入多代理协作能力",
-                "summary": "Meta收购AI编程初创公司Conductor，交易金额尚未披露；后者可让软件工程师并行部署多个代理，分别处理项目不同工作。1项收购把多代理开发能力带入Meta平台，编程工具正成为科技巨头争夺开发者入口和AI工作流控制权的核心战场。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/"
-            },
-            {
-                "tag": "大额融资/IPO",
-                "title": "AI推理平台Fal融资13亿美元，估值翻倍至160亿美元",
-                "summary": "成立5年的AI推理基础设施公司Fal完成13亿美元融资，由Bessemer领投，公司估值翻倍至160亿美元。巨额资本押注说明模型调用需求快速增长，但推理层同时面临云厂商降价和开源替代压力，收入质量将决定其高估值能否维持。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/"
-            },
-            {
-                "tag": "大额融资/IPO",
-                "title": "Ballistic Ventures拟募资4.9亿美元，押注AI安全热潮",
-                "summary": "专注网络安全的Ballistic Ventures计划募集4.9亿美元，包括3.6亿美元旗舰基金和1.3亿美元后续基金，押注AI驱动的安全需求增长。资金规模显示投资人正把AI安全视为独立投资赛道，但模型攻击面扩大也会同步抬高产品验证门槛。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/03/ted-schleins-ballistic-ventures-seeks-490m-for-new-funds-amid-ai-driven-cybersecurity-boom/"
-            },
-            {
-                "tag": "技术突破",
-                "title": "Anthropic披露Linux系统级高危漏洞，AI安全再受关注",
-                "summary": "据智源社区报道，Anthropic团队披露了1项影响Linux系统的高危漏洞，并称相关工作与模型发布同步完成。该案例表明头部模型公司正把系统安全研究延伸至基础设施层，但公开材料缺少漏洞编号和修复细节，行业仍需更透明的披露标准。",
-                "source": "智源社区",
-                "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1adS1wR1VYYWN4RDJXdGwwN1NDVm5ob0R1VzRha2VNMUI0N3FoRUZEeFhXNktzOXdzR3pNQkR4QnRTTHRUbS1fVQ?oc=5"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "反向博弈理论用于约束强模型，AI对齐引入激励设计",
-                "summary": "MIT Technology Review介绍1套“反向博弈理论”机制，通过设计奖励与约束，让强大模型倾向于遵守指定行为，而不是仅依赖训练阶段的人类反馈。该思路把对齐扩展至部署环境，但激励漏洞也可能诱导模型钻规则空子，仍需独立审计。",
-                "source": "MIT Technology Review",
-                "url": "https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment/"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "中国AI推理数据量首次超过训练数据，需求转向应用侧",
-                "summary": "万联证券行业跟踪称，中国人工智能推理数据量首次超过训练数据量，产业需求重心正由模型训练向应用推理延伸。这一结构性拐点意味着算力采购、芯片调度和推理优化将获得更多预算，但报告未披露样本规模，仍需警惕口径差异。",
-                "source": "万联证券 / 新浪财经",
-                "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2OE1oTWNSMXZCejU3a2wxYWNaQ3JYb1FXRXViTDhKR3NEZS1saG1COWxiazhDZ0Z3WWJ6S0c3aU1jWTd2X0RtXzFGaDc5VnpjVF9ueWZlcnVJdVA1NTdYSWEzZEJxUV9ScnJiUDNjRW8tanpabG85MGE2OTJJMTA?oc=5"
             }
         ]
     }
