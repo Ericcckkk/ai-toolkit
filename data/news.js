@@ -2,6 +2,158 @@
 // 每天 20 条，按重要性排序：政策监管 > 应用落地 > 重要产品发布 > 行业格局变动 > 大额融资/IPO > 技术突破 > 研究报告
 const AI_NEWS_DATA = [
     {
+        "date": "2026-12-06",
+        "items": [
+            {
+                "tag": "行业格局",
+                "title": "黄仁勋国会证词遭两党质疑，英伟达芯片走私调查持续扩大",
+                "summary": "12月3日至4日，英伟达CEO黄仁勋在美国参议院就芯片流向、内部调查及辞职原因接受质询，并承认公司无法可靠追踪部分芯片流向。参议员两党共260次要求其确认记忆或表示不知，SEC文件还把延迟披露归因于高层“语气问题”。对从业者而言，AI芯片供应链的可信度与合规留痕已成为同等重要的经营变量。",
+                "source": "TechCrunch / The Verge / MIT Technology Review",
+                "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "英伟达逆风与芯片扩张并行，AI基础设施需求仍推高投资规模",
+                "summary": "12月初，英伟达一边承受国会调查和芯片走私质疑，一边继续扩大AI算力供给；台积电则宣布向亚利桑那州晶圆厂追加1000亿美元投资。相关扩产计划瞄准先进制程与AI加速器需求，显示监管风险尚未改变产业对芯片供给的刚性押注。对创业者而言，上游算力扩张仍快于合规与渠道治理能力建设。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "OpenAI年化收入据报约500亿美元，增长放缓与计费问题同时出现",
+                "summary": "12月4日，OpenAI年化收入被报约500亿美元，但当季收入增长接近停滞，公司还被发现两款前沿模式存在计费问题。500亿美元规模确认OpenAI仍是商业化领先者，但头部平台已进入产品复杂度高于收入增速的阶段。对企业客户而言，稳定性、价格透明度及多模型切换能力将比单纯参数领先更重要。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "YouTube切断全AI音乐订阅分成，生成内容商业化边界收紧",
+                "summary": "12月5日，YouTube表示将停止向完全由AI生成的音乐支付订阅分成，但没有全面下架或取消其商业化资格，平台称采用逐首识别方式处理。此次规则把“零人工参与”的生成内容与辅助型创作区分开，意味着平台不会一刀切封禁。对音乐AI创业者，版权之外的来源透明度和人工创作贡献将成为收益核心。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+            },
+            {
+                "tag": "技术突破",
+                "title": "OpenAI与Anthropic测试未发布模型，发现密码学弱点并启动迁移",
+                "summary": "12月初，OpenAI与Anthropic分别测试未发布模型时发现互联网密码学体系中的部分弱点，两家公司随后发布联合声明，称漏洞暂不构成即时威胁，并计划将相关缓解措施迁移提前至2027年上半年。2家前沿实验室罕见共同披露，说明AI已参与密码分析，攻防责任边界与披露流程仍需进一步明确。",
+                "source": "TechCrunch / The Verge / 大河财立方",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+            },
+            {
+                "tag": "政策监管",
+                "title": "OpenAI限制独立评估员访问实验室，安全评测透明度再受质疑",
+                "summary": "12月4日，Apollo Research高管称，OpenAI正在限制独立评估员访问其实验室，相关试点已引发争议，原因是外部研究者无法充分检查模型测试流程和安全事件处置方式。当模型能力快速提升时，第三方验证是识别失控风险的关键机制；限制访问可能保护机密，也可能削弱可信度，评测透明度正成为新的治理焦点。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "OpenAI因数据中心气候影响遭人权投诉，AI算力外部成本进入司法视野",
+                "summary": "12月初，OpenAI因高耗能AI数据中心及其气候影响被提交人权投诉，指控其未充分预防能源消耗带来的环境与社区伤害。争议将训练和推理产生的电力、用水及排放成本，从企业运营问题推向人权与监管责任。对模型公司而言，能源采购、碳排放披露和社区影响数据将与模型评测同等重要。",
+                "source": "The Verge",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+            },
+            {
+                "tag": "应用落地",
+                "title": "DoorDash披露11月数据泄露，攻击者使用自动化AI工具扩大影响",
+                "summary": "12月初，DoorDash披露11月遭网络攻击，用户地址和联系信息被暴露，公司称攻击者使用了自动化AI工具。AI并未首次进入网络犯罪，但这次事件显示，自动化可显著降低钓鱼、凭证测试和数据窃取门槛。对安全团队而言，防御重点正从单次恶意载荷转向持续、规模化代理式攻击。",
+                "source": "The Verge",
+                "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "Aikido估值 quadrupled至40亿美元，欧洲安全独角兽排名刷新",
+                "summary": "12月3日，网络安全初创公司Aikido完成新一轮融资后估值升至40亿美元，较此前增长4倍，并成为欧洲市值最高的网络安全初创企业；公司过去10个月收入增长400%，达到约1亿美元。高增长与头部估值同步出现，说明AI驱动安全支出正在加速，但对SaaS收入质量、续费和估值持续性的要求也将更高。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "中国电信发布星辰Xing4.1-Preview，8192张昇腾910C完成训练",
+                "summary": "12月初，中国电信发布全自主星辰大模型Xing4.1-Preview，训练使用8192张昇腾910C芯片，面向国产算力生态与行业应用开放。千卡级训练规模显示本土模型正在缩小工程化差距，但真实价值仍需由推理成本、生态兼容性和付费部署验证，而不能仅由参数规模决定。",
+                "source": "CSDN / 凤凰网",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5laGhiSm0xaklPQlVNbXJHSHhUYlhDNU5hRi1qZWhXanYwQWtZdkI1WXhMUFd5LUpGVDh4R3Z4U1dYTlM5SDZNZWpTMWs?oc=5"
+            },
+            {
+                "tag": "政策监管",
+                "title": "广东新增35款大模型完成备案，出海服务进入合规交付阶段",
+                "summary": "12月初，广东新一批35款生成式AI大模型完成备案，重点支持当地企业开发行业应用并面向海外市场提供服务。备案规模扩大为地方模型商业化提供合规入口，也意味着产品必须从通用能力转向场景数据、交付和持续运营。对创业团队而言，备案已从末端手续变成产品设计约束。",
+                "source": "广州日报新传媒 / 花城 / Sohu",
+                "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRldWZ0V0bnBQQXRabVJ0RTRLWFNZZE0zdURaTTBzQW03c01qaHRXSmEtYUNEMjFOdlhtdENpbWJfX0JiQXJfU09uTFFPTVQ4c2REa2ZodUJJQUcyeUt1Rm14NHI2dXlCU0VTdDdtY25lQWt5bVdXNXZabXNkbFgwQzRhTjlBSjZpY3c?oc=5"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "DeepSeek开源AI风险管控文件，开源模型治理进入工程化阶段",
+                "summary": "12月初，DeepSeek发布开源AI风险管控文件，为模型训练、部署及使用环节提供可复用的风险识别和控制框架。开源治理文件能够把安全实践从企业承诺转化为开发者可检查的工程规范，但其有效性仍取决于社区验证、版本维护和真实部署反馈。对开源生态而言，安全能力正在成为模型之外的核心资产。",
+                "source": "OSCHINA",
+                "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IaXp3bzdWUzZJLTVERWFaVkphOHM1RVRYM2V0c3MyYzYwTmlLRF83WV9oci04VDUxZFhoNmpBdE1FS0loeE96YXJJWQ?oc=5"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "谷歌推出Pillowfort实验工具，探索AI与玩家共同生成游戏内容",
+                "summary": "12月初，谷歌发布实验性AI游戏制作工具Pillowfort，主打人与AI“共同创作”，可把自然语言生成引入游戏内容与机制设计。作为第1款面向共创场景的实验产品，它降低了内容原型门槛，但尚缺少成熟度、商业模式和版权边界数据。对游戏创业团队而言，AI更适合加速验证，而非直接替代完整创作链路。",
+                "source": "The Verge",
+                "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+            },
+            {
+                "tag": "行业格局",
+                "title": "Automattic收购WordPress AI设计工具Miles，整合内容生产链条",
+                "summary": "12月3日，Automattic在组织重组期间收购AI设计工具Miles，将其纳入WordPress生态；该工具由前BuddyPress创始人Andy Peatling开发。此次第1笔围绕WordPress设计自动化的并购，显示基础内容平台正从插件集合转向AI工作流整合，对独立开发者而言，生态分发权正在向平台集中。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Dew发布AI代理浏览器，Mac率先支持并计划覆盖双桌面平台",
+                "summary": "12月3日，Dew推出面向macOS的新型AI代理浏览器，定位为Arc浏览器的替代方案，并计划后续支持Linux和Windows。产品把代理任务直接置于浏览入口，试图绕开传统浏览器以标签页为中心的交互；目前先覆盖Mac这一平台限制，意味着其跨设备网络和稳定性仍待验证。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "AI编程平台转向谷歌广告获客，Emergent与Replit加速商业化",
+                "summary": "12月3日，谷歌支持的Emergent与硅谷初创公司Replit开始把谷歌广告接入AI编程平台，以扩大用户获取和付费转化。广告模式能缩短获客周期，却会引入误触、垃圾内容和转化归因失真等问题。对AI产品团队而言，增长工具越强，用户质量和留存数据越需要同步审计。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+            },
+            {
+                "tag": "技术突破",
+                "title": "AI视频重写现实视角，真实性识别难度随生成技术同步上升",
+                "summary": "12月初，AI视频工具已能重构画面视角、人物与空间关系，生成内容从修改像素进一步转向重写现实场景。主流报道通过原场景与生成版本对照展示这一能力，技术进步使伪造证据不再依赖明显瑕疵。对内容平台和取证机构而言，单凭视觉直觉判断真伪正迅速失效。",
+                "source": "The Verge",
+                "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+            },
+            {
+                "tag": "应用落地",
+                "title": "AI从内部改造制药流程，药物研发进入软件自动化阶段",
+                "summary": "12月4日，《MIT Technology Review》深度报道AI正从药物发现外围环节进入药企内部研发流程，影响实验设计、证据整理和决策支持。报道以制药企业自动化应用为核心，指出AI不只是加速候选分子筛选，也在重塑组织分工和数据流程；药企的真正壁垒将逐渐转向临床验证与合规执行。",
+                "source": "MIT Technology Review",
+                "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "MIT探讨AI规模治理，复杂系统治理应避免过度依赖单一中心",
+                "summary": "12月3日，《MIT Technology Review》提出面向大规模AI部署的治理框架，核心观点是复杂技术越成熟，治理机制越应像交通等基础设施一样隐形、稳定并嵌入日常流程，而不是依赖临时人工干预。对政策制定者而言，治理重点正从原则声明转向责任分配、审计频率和失败恢复机制。",
+                "source": "MIT Technology Review",
+                "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "MIT提出AI工作两种互补模式，授权边界应由人类增益决定",
+                "summary": "12月3日，《MIT Technology Review》提出AI部署应区分两类互补工作模式，并以“引入人工是否真正改善结果”决定授予AI的自主权，而非默认完全自动化或完全人工。该方法把治理讨论从模型能力转向任务结构，对企业部署者而言，权限分级、责任追踪和人工否决机制应先于更大模型上线。",
+                "source": "MIT Technology Review",
+                "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "咪咕发布首个国风音乐大模型“咕得”，瞄准传统文化内容生成",
+                "summary": "12月初，咪咕发布其首个国风音乐大模型“咕得”，探索传统乐器、戏曲风格与音乐生成的结合。该模型把国风从单一内容标签扩展为可交互的技术能力，但公开信息尚未披露参数、训练数据规模及商业化指标。对音乐平台而言，差异化价值仍要经过版权合规和用户留存验证。",
+                "source": "DoNews / 四川在线",
+                "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uNzU5Y3NSNnpjWTdXWVJmTHNtM042Q3h2cm1rUllHb0JpNnVodXhINGdQYUk3dzFlaUNfX3hvTmJnb2FYXzJlN3ZUcmNpV2JCaWdKQTZBWWhaRHJhM0E?oc=5"
+            }
+        ]
+    },
+    {
         "date": "2026-12-05",
         "items": [
             {
