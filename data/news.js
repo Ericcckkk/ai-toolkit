@@ -2,6 +2,144 @@
 // 每天 20 条，按重要性排序：政策监管 > 应用落地 > 重要产品发布 > 行业格局变动 > 大额融资/IPO > 技术突破 > 研究报告
 const AI_NEWS_DATA = [
     {
+        "date": "2026-12-07",
+        "items": [
+            {
+                "tag": "政策监管",
+                "title": "美国多州要求裁员企业披露AI是否替代岗位，合规责任加重",
+                "summary": "美国多个州已要求企业在实施裁员时披露AI是否替代相关岗位，新增至少1项雇佣合规义务，避免企业把自动化造成的岗位缩减完全归因于经济周期。规则将AI对就业的直接影响从自愿说明升级为可追溯责任，也增加HR、法务及用工数据留痕成本。",
+                "source": "Newsweek",
+                "url": "https://www.newsweek.com/these-states-require-companies-to-admit-ai-is-taking-your-job-in-layoffs-12791895"
+            },
+            {
+                "tag": "政策监管",
+                "title": "美国上诉法院拒绝重审汤森路透AI训练版权案，边界再受关注",
+                "summary": "美国上诉法院12月2日拒绝重审汤森路透AI训练版权案，驳回1项复审请求，使此前判决继续有效。案件聚焦受版权保护的新闻内容能否被用于模型训练，长期影响训练数据授权、新闻机构补偿及模型开发成本。对大模型公司而言，数据来源的诉讼风险仍未解除。",
+                "source": "Reuters",
+                "url": "https://www.reuters.com/legal/government/us-appeals-court-declines-rehear-thomson-reuters-ai-training-case-2026-12-02/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "FBI公布102个涉AI自动化攻击IP，政府安全警报升级",
+                "summary": "FBI公布102个被认定与AI自动化网络攻击有关的IP地址，相关活动涉及对政府机构的攻击。披露清单表明，攻击者已开始用模型和智能代理规模化扫描、发起攻击，传统依赖人工响应的事件处置流程承压。安全团队需要加快归因、封禁及跨机构情报共享。",
+                "source": "FBI / Unbiased Headlines",
+                "url": "https://unbiasedheadlines.com/article/fbi-publishes-102-ip-addresses-tied-to-ai-automated-cyberattacks-on-government"
+            },
+            {
+                "tag": "政策监管",
+                "title": "OpenAI与Anthropic回应新型密码学漏洞，称暂非紧迫威胁",
+                "summary": "OpenAI与Anthropic两家头部模型公司12月5日联合回应最新密码学漏洞研究，称相关问题目前并不构成迫在眉睫的威胁，但将继续评估潜在风险。研究一度引发美国联邦安全部门警报，事件说明前沿模型能力与密码分析安全的距离正在缩短，漏洞披露和处置机制亟需形成行业标准。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "黄仁勋国会证词遭两党追问，英伟达芯片出口疑云扩大",
+                "summary": "英伟达CEO黄仁勋在国会闭门听证中就芯片走私、出口管制及企业合规问题遭两党议员追问，其回答中出现138次“我不记得”和122次“我不知道”。多篇报道显示，证词未平息争议，反而加深市场对公司追踪能力和管理层可信度的质疑，事件仍可能引发进一步调查。",
+                "source": "TechCrunch（多篇报道）",
+                "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "英伟达SEC文件承认管理层tone问题，延迟季报披露",
+                "summary": "英伟达在1份延迟提交的SEC文件中解释季报未按时公布的原因，并指向公司最高管理层的“tone at the top”问题。文件把内部治理缺陷与黄仁勋面临的调查联系起来，显示事件已从芯片出口争议升级至企业问责。对投资者而言，治理风险正在成为评估英伟达估值的新变量。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "OpenAI年化营收据报约500亿美元，增长进入平台期",
+                "summary": "OpenAI年化营收据报约500亿美元，但本季度增长基本停滞，同时公司针对2个新前沿模式出现计费问题。规模虽已进入科技巨头量级，增速放缓却开始显现，意味着模型能力领先不再自动转化为持续增长，推理成本、产品定价和企业采购预算将成为下一阶段关键。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "台积电追加1000亿美元扩建亚利桑那工厂，芯片竞赛升温",
+                "summary": "台积电计划向亚利桑那芯片工厂追加1000亿美元投资，显著扩大其在美国的先进制程产能。此举既回应地缘政治与供应链多元化需求，也直接受益于AI训练及推理芯片的持续需求。巨额资本开支说明算力基础设施建设正在由单一GPU采购升级为长期的晶圆制造战略。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "AI应用构建器Anything关闭，1亿美元估值仅维持1年",
+                "summary": "AI应用构建器Anything在达到1亿美元估值仅1年后宣布关闭，并建议现有客户迁移至竞争平台Replit。其退出说明仅靠自然语言生成应用的入口层竞争已高度饱和，模型厂商和成熟开发平台正在向下整合。对创业者而言，缺少分发渠道或差异化工作流的工具很难独立生存。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "OpenAI限制独立评估员权限，实验室开放试点引发争议",
+                "summary": "OpenAI正在收紧独立评估员进入实验室的权限，其允许外部研究者开展1项隔离评估的试点已引发投诉。限制可降低模型权重、运行数据及安全能力泄露风险，但也削弱外界验证系统安全的透明度。实验室与审查方之间的权限边界，将成为前沿模型可信度的核心制度问题。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "YouTube切断全AI曲目订阅分成，但未全面下架生成音乐",
+                "summary": "YouTube宣布切断“完全由AI生成”曲目的订阅收入分成，同时没有全面移除或彻底取消这类音乐的变现能力。政策把AI内容与传统创作、辅助创作进一步区分，试图降低低质量批量上传对创作者生态的挤压。平台仍保留生成工具，监管重点已从是否允许转向如何分配收益。",
+                "source": "YouTube Blog / TechCrunch",
+                "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "AI重塑招聘与职场结构，2类变化先于岗位大规模消失",
+                "summary": "CNBC于12月5日发布AI劳动力市场调查报道，重点跟踪招聘需求与职场结构2类变化。结论显示，AI正在改变企业筛选人才、分配任务及组织工作的方式，但暂未导致岗位整体大规模消失。劳动力影响更像任务重组和技能溢价变化，而非简单的自动化替代。",
+                "source": "CNBC",
+                "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
+            },
+            {
+                "tag": "行业格局",
+                "title": "AI编程平台转向Google广告获客，2家厂商卷入垃圾风险",
+                "summary": "Google支持的Emergent与Replit等2家AI编程平台开始接入Google广告，以此降低获客成本并扩大用户规模。模式转换可能提升工具普及率，却也可能吸引批量生成低质应用和关键词垃圾内容。平台需要在广告变现增长与代码仓库、应用市场的基础质量之间建立更严格的审核机制。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "GPU租赁价格保持稳定，成为观察AI需求冷热的核心指标",
+                "summary": "12月3日发布的算力市场指标显示，GPU租赁价格仍保持稳定，没有出现供过于求导致的价格骤降。该价格被广泛视为判断AI资本开支和真实需求的重要先行信号。当前读数说明市场至少未进入全面收缩阶段，但稳定价格并不等于高利用率，投资仍需观察长期订单和云厂商采购。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+            },
+            {
+                "tag": "技术突破",
+                "title": "2026具身智能技能挑战开放，覆盖人形机器人2类真实任务",
+                "summary": "2026年真实世界技能挑战于12月5日开放，评测对象覆盖人形机器人与具身AI系统2类平台，重点考察它们在真实环境中的任务执行能力，而非只比拼实验室演示。赛事将推动行业建立可复现的实机评测标准，对机器人基础模型、感知规划和安全泛化具有风向标意义。",
+                "source": "新华社",
+                "url": "https://english.news.cn/20261205/16a17701f13a47fea833e7a8809e192d/c.html"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "哈佛研究拆解AI订阅留存，揭示用户流失的关键变量",
+                "summary": "哈佛的一项AI订阅用户留存研究于12月6日受到关注，分析用户采用付费AI产品后继续订阅的关键影响因素。市场竞争已从获取首次付费转向维持长期使用价值，模型效果、跨场景整合及使用成本可能共同决定留存。创业公司不能只依赖发布会声量，必须验证可持续的日常使用需求。",
+                "source": "Fortune",
+                "url": "https://fortune.com/2026/12/06/ai-subscription-retention-harvard-study/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "比特币跌至近3年低位，AI威胁加密技术拖累市场",
+                "summary": "比特币在12月7日徘徊于近3年来的低位，Reuters将市场压力部分归因于AI提升密码分析与破解能力的担忧。AI目前并未取代现有密码学体系，但相关能力会放大长期安全风险，进而影响数字资产的信任溢价。若安全焦虑持续扩散，AI能力提升可能从科技市场外溢至更广泛的金融定价。",
+                "source": "Reuters",
+                "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "Linux 7.4-RC6发布，集中修复多项AI相关缺陷",
+                "summary": "Linux 7.4-RC6于12月发布，该候选版本继续集中修复多项与AI工作负载相关的内核问题，为训练、推理及开发环境提供更稳定的底层支持。AI基础设施的瓶颈已不只在GPU，驱动、内存管理和调度效率同样影响集群利用率。操作系统正从通用计算底座转向AI工程栈的关键组成。",
+                "source": "Phoronix",
+                "url": "https://www.phoronix.com/news/Linux-7.4-rc6"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "本地AI应用Moose发布1.0版，强化GNOME桌面集成",
+                "summary": "面向GNOME桌面环境的本地AI应用Moose于12月发布1.0正式版，强化模型运行与桌面工作流之间的集成。版本达到1.0意味着项目开始从实验性工具转向稳定产品，为离线处理、隐私敏感任务及桌面自动化提供更轻量的入口。本地AI的竞争焦点正由单纯模型能力转向系统级体验。",
+                "source": "Phoronix",
+                "url": "https://www.phoronix.com/news/GNOME-Moose-1.0"
+            }
+        ]
+    },
+    {
         "date": "2026-12-06",
         "items": [
             {
@@ -3043,158 +3181,6 @@ const AI_NEWS_DATA = [
                 "summary": "行业分析指出，物理AI虽持续升温，但至少3类瓶颈仍未解决，包括高质量真实世界数据、仿真到现实迁移，以及规模化部署成本，产业整体处于早期爬坡阶段。机器人厂商的竞争重点正从原型演示转向数据闭环和单位任务经济性，短期估值预期可能快于商业化兑现。",
                 "source": "澎湃新闻 / Google News",
                 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0clJhT25BRlVlVWtMaDU4VGpIQnFFNXNsOGFpWDNVUlM3cUEyVWV5Z3ZhLTBvREhmRzFoR2UyZERnSGp0VXBPT2tTT1lMdHlSSHdPVXNJQWJsTUtEdOUNDSg?oc=5"
-            }
-        ]
-    },
-    {
-        "date": "2026-11-07",
-        "items": [
-            {
-                "tag": "政策监管",
-                "title": "欧洲央行考虑审查银行数据中心贷款：AI基础设施风险进入审慎监管视野",
-                "summary": "欧洲央行正考虑评估银行向AI数据中心提供的信贷风险，原因在于算力建设项目投资规模庞大、建设周期长且客户集中度较高。若审查落地，银行可能需要提高相关贷款拨备并强化压力测试。对行业而言，AI算力扩张的融资约束将从市场周期风险上升为系统性金融风险。",
-                "source": "Bloomberg",
-                "url": "https://www.bloomberg.com/news/articles/2026-11-06/ecb-considers-review-of-banks-data-center-lending-as-fears-rise"
-            },
-            {
-                "tag": "政策监管",
-                "title": "美国中期选举后AI监管预期生变：民主党历史性胜选将重塑科技政策",
-                "summary": "美国民主党在2026年中期选举中取得历史性胜利，AI版权、数据中心能耗、算法劳工权益及联邦监管框架可能面临更严格的政策审视，Meta等企业已警告数据中心扩张正遭遇地方反弹。选举结果尚未直接改变现行规则，但企业未来两年在美国部署AI基础设施和产品的合规成本可能上升。",
-                "source": "TechCrunch AI（播客） / TechCrunch AI（视频）",
-                "url": "https://techcrunch.com/podcast/how-a-blue-wave-midterm-might-reshape-the-ai-industry/"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "企业AI支出增速开始放缓：价格下降与成本控制拖累Anthropic上市窗口",
-                "summary": "Ramp最新数据显示，企业AI使用量仍在持续上升，但整体支出已出现停滞，降幅超过使用量增长；头部客户通过降价、模型切换和预算控制抵消了更多调用需求。该趋势恰逢Anthropic接近IPO，说明市场正从“调用量增长即收入增长”的旧逻辑转向审视单位经济性，AI公司估值将面临重新定价。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo/"
-            },
-            {
-                "tag": "大额融资/IPO",
-                "title": "OpenAI据报再融资110亿美元：投后估值达到1.25万亿美元",
-                "summary": "OpenAI正在完成一轮额外约110亿美元融资，报道给出的估值达到1.25万亿美元；交易尚未正式交割，预计将在本轮资金到账后完成。巨额资本将支撑模型训练、数据中心和商业化扩张，但这一估值也显著抬高了收入增长预期，AI基础设施成本与利润兑现周期将成为下一阶段核心检验。",
-                "source": "TechCrunch AI / Epyhia",
-                "url": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/"
-            },
-            {
-                "tag": "大额融资/IPO",
-                "title": "OpenAI总裁称公司最快2027年具备上市条件，资本路径进一步透明化",
-                "summary": "OpenAI总裁Greg Brockman在11月4日举行的《华尔街日报》科技会议上表示，公司可能在2027年达到IPO准备状态，并称业务规模与增长势头持续改善。表态把公司上市时间表首次明确推向2027年，但监管审查、巨额算力承诺及盈利能力仍是三大障碍，上市不等于估值风险消失。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/05/openai-president-greg-brockman-says-company-could-be-ipo-ready-in-2027/"
-            },
-            {
-                "tag": "行业格局",
-                "title": "微软终止甲骨文云容量租约：自建算力与多云采购策略重新占上风",
-                "summary": "微软正在结束此前与甲骨文达成的AI云容量租赁安排，转向更可控的算力供应组合，反映超大规模云厂商对外部GPU云依赖的谨慎。此举涉及至少2项核心战略：保障高端芯片供给并降低单位推理成本，同时减少单一供应商风险；AI算力供应链的主导权将更集中到有资本实力自建集群的头部平台。",
-                "source": "Bloomberg",
-                "url": "https://www.bloomberg.com/news/articles/2026-11-06/microsoft-is-winding-down-oracle-deal-to-rent-ai-cloud-capacity"
-            },
-            {
-                "tag": "行业格局",
-                "title": "谷歌接手Crusoe怀俄明数据中心项目，暴露超大AI园区开发风险",
-                "summary": "谷歌将收购Crusoe旗下陷入困境的怀俄明数据中心项目，项目规模达到数百MW级，反映超大规模AI园区在电力接入、融资和建设周期上的巨大风险。交易让谷歌获得现成基础设施资产，也表明AI数据中心并非“有钱就能建成”，资本实力之外，电网和地方审批已成为同等重要的产业壁垒。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/"
-            },
-            {
-                "tag": "行业格局",
-                "title": "Palo Alto拟以5亿美元收购AI智能体安全公司Clutch",
-                "summary": "Palo Alto Networks正洽谈以约5亿美元收购AI智能体安全初创公司Clutch，后者由Lightspeed与SignalFire投资，上一轮估值仅约8500万美元。约5.9倍的收购估值溢价显示，企业安全市场正在把智能体身份、权限和行为监控视为新增关键边界，网络安全巨头也将借此切入Agent安全平台。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/05/palo-alto-networks-in-talks-to-buy-ai-agent-security-startup-clutch-for-500m/"
-            },
-            {
-                "tag": "行业格局",
-                "title": "Dropbox以3.5亿美元收购Tigris Data，补齐AI智能体云存储能力",
-                "summary": "Dropbox同意以约3.5亿美元收购Tigris Data，并计划将其技术用于开发面向智能体开发者的DBX Agent Cloud存储平台。传统文件与协作厂商正把数据治理、上下文管理和智能体工作流作为下一轮竞争重点，这笔交易说明AI基础设施的价值已从模型本身延伸到底层数据与运行时。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/05/dropbox-acquires-tigris-data-for-350m-to-bolster-its-ai-iinfrastructure/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Airbnb确认2027年上半年推出AI旅行智能体，覆盖规划预订全流程",
-                "summary": "Airbnb宣布将在2027年上半年推出AI旅行智能体，帮助用户规划行程、比较选项、管理预订并获得实时协助。该产品把AI从搜索问答推进到跨平台执行环节，核心挑战将是打通库存、支付、客服与用户偏好；对OTA而言，智能体可能重塑流量分配和客服成本结构。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/05/airbnb-says-its-launching-an-ai-travel-agent-in-the-first-half-of-2027/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "亚马逊向Alexa开放短信购物：功能将逐步覆盖数百万用户",
-                "summary": "亚马逊在屏蔽Meta Muse后，转而让用户通过短信向Alexa寻求购物帮助，相关功能预计将在未来数周向数百万用户开放。购物对话入口正从独立应用转向即时通讯，能够降低用户操作成本并提高交易转化率，但短信中的推荐合规、身份确认和错误购买责任仍需平台承担。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/06/after-blocking-muse-amazon-now-lets-users-text-alexa-to-help-them-shop/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Meta Muse升级为视频通话头像，美国用户可实时与AI代理互动",
-                "summary": "Meta已向美国用户开放Muse AI头像视频通话功能，用户可通过可定制动画形象与智能体交流，为后续类似电子宠物的可穿戴设备铺路。实时语音、视觉和持久记忆开始组成更完整的交互形态，也意味着AI代理正从文本工具进入陪伴型消费场景，其留存表现将成为社交平台的新增长指标。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/05/meta-says-us-users-can-now-video-chat-with-their-muse-ai-avatar/"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "Meta推出Spaces协作空间，让用户围绕Muse智能体组织共享工作流",
-                "summary": "Meta发布Spaces，为用户提供围绕Muse AI代理开展协作的新方式，把智能体从个人助手扩展到多人共享的任务空间，并继续叠加功能与生态集成。该产品试图解决多用户上下文、权限和任务分配等核心难题，AI产品的竞争焦点正由单次回答质量转向团队级代理协作效率。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Meta警告数据中心反弹或拖累AI扩张，能耗与地方审批成扩张瓶颈",
-                "summary": "Meta表示，数据中心所在社区日益增强的反对情绪可能使AI基础设施扩张更加困难，相关阻力通常围绕电力消耗、水资源和环境成本展开。美国AI数据中心仍需推进数千MW级项目，地方政治风险已成为与芯片供应并列的约束，企业选址与能源采购将更依赖长期社区协议。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/05/meta-warns-that-election-backlash-against-data-centers-could-make-ai-expansion-harder/"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "OpenAI发布1款网络安全专用模型，实验室防护能力接受审视",
-                "summary": "OpenAI推出1款新的网络安全模型，专门面向数字基础设施防护任务，恰逢外界持续追问模型实验室在识别漏洞、响应攻击和披露风险方面的责任。专用模型可以提升攻防自动化水平，但也会扩大攻击与防守两端的能力差距；真正影响行业信任的将是漏洞披露机制、评测透明度及实际拦截效果。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/05/openai-released-a-new-cybersecurity-model-is-that-enough/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Claude上线个人财务分析工具，通过Plaid连接银行与信用卡账户",
-                "summary": "Claude新增Personal Finance工具，可通过Plaid接入用户的银行和信用卡账户，并基于交易数据回答支出与预算问题。金融级个人数据接入把通用助手推向高价值场景，同时也引入敏感授权、错误归因和数据出售等风险；能否获得用户长期信任，取决于数据隔离与回答可追溯性。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/05/claude-can-now-analyze-your-spending-with-its-new-personal-finance-tool/"
-            },
-            {
-                "tag": "技术突破",
-                "title": "Axiom Math用形式化验证遏制AI数学垃圾，代理正式校验研究成果",
-                "summary": "面对AI生成的大量未经核验数学证明，Axiom Math让多个AI代理对研究成果进行形式化验证，并把验证环节纳入正式流程。该方案试图用机器可检验证明替代对模型自信度的依赖，若能覆盖更多数学分支，数学AI的评价标准将从“答案像不像真的”转向“能否通过证明器”。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/05/axiom-math-wants-to-keep-ai-slop-out-of-mathematics/"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "Underdog展示32MB语音模型：小体积同时生成语音与音乐",
-                "summary": "Underdog在最新演示中展示了一款仅32MB的语音模型，可在保持较小体积的同时生成语音和音乐。相较主流数GB级音频模型，其部署优势在于端侧运行、低延迟和低成本，但生成质量与复杂场景稳定性仍需公开评测。对应用开发者而言，音频能力正在从云端专属走向设备内置。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/06/underdog-shows-off-a-32mb-speech-model-in-new-demo/"
-            },
-            {
-                "tag": "技术突破",
-                "title": "Valen推出AbMaze基准：用蛋白适应度地形检验前沿智能体能力",
-                "summary": "Valen Labs发布AbMaze评测，通过构建蛋白质适应度地形，测试前沿AI代理在复杂优化环境中的推理与实验设计能力。传统静态基准难以衡量模型能否提出有效实验并迭代改进，该测试将更接近药物与蛋白工程中的真实任务，但结果能否外推仍取决于样本规模和任务分布。",
-                "source": "Valen Labs / Hacker News",
-                "url": "https://valenlabs.com/blog/abmaze"
-            },
-            {
-                "tag": "应用落地",
-                "title": "数百台Artex渗透测试服务器暴露公网，AI黑客工具面临双重风险",
-                "summary": "安全研究人员发现数百台公网可访问的服务器正在托管AI渗透测试工具Artex，任何发现者都可能直接调用其执行攻击扫描。暴露规模达到数百台，说明AI自动化黑客工具已开始出现真实部署和供应链管理缺口；企业必须同时审查工具访问权限和自身攻击面，不能只依赖传统终端防护。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "Together AI发布持续编译推理方案，动态适配模型与硬件负载",
-                "summary": "Together AI推出Together Compiler，通过持续编译机制根据模型、硬件和流量变化动态优化AI推理，避免固定部署方案长期承受性能损耗。随着推理成本成为商业化核心，编译层正成为模型与芯片之间新增的关键基础设施，其价值在于以更少GPU资源稳定承载更多实时请求。",
-                "source": "Together AI / Hacker News",
-                "url": "https://www.together.ai/blog/together-compiler-continual-compilation-for-ai-inference"
             }
         ]
     }
