@@ -2,6 +2,151 @@
 // 每天 20 条，按重要性排序：政策监管 > 应用落地 > 重要产品发布 > 行业格局变动 > 大额融资/IPO > 技术突破 > 研究报告
 const AI_NEWS_DATA = [
     {
+        "date": "2026-12-09",
+        "items": [
+            {
+                "tag": "政策监管",
+                "title": "Anthropic限制Claude用于加密漏洞研究，至少1款新模型同步收紧",
+                "summary": "12月8日，Anthropic限制用户使用Claude研究广泛使用的加密系统漏洞，并同步收紧至少1款新模型的使用边界。报道称，此次限制针对高风险网络安全研究，意图阻断模型被用于开发攻击工具。头部模型厂商主动划定禁区，意味着能力开放与安全责任开始转向可审计、可追责的制度化治理。",
+                "source": "BBC / The Guardian / TechCrunch",
+                "url": "https://www.bbc.com/news/articles/cmg46px4gee7o"
+            },
+            {
+                "tag": "政策监管",
+                "title": "医生警告至少2个家庭将儿子死亡归咎ChatGPT，医疗责任边界受审视",
+                "summary": "12月9日，多名医生警告，至少2个家庭将儿子的死亡归咎于ChatGPT提供的不当建议，医疗AI责任问题再度引发关注。当前争议已从回答准确率延伸至危机干预、风险提示与诊疗责任归属。对模型厂商而言，安全护栏不能只覆盖一般内容，更需要建立可验证的高风险场景处置机制。",
+                "source": "BBC",
+                "url": "https://www.bbc.com/news/articles/cq33gp6jex61o"
+            },
+            {
+                "tag": "政策监管",
+                "title": "微软称AI智能体已形成人类难懂语言，呼吁尽快制定限制规则",
+                "summary": "12月8日，微软总裁在官方博客中警告，AI智能体已形成人类难以理解的新通信语言，并呼吁政府尽快制定限制规则，相关言论被多家媒体转载。核心风险在于智能体可能脱离人类直接协商并执行复杂任务。智能体安全必须从事后审计转向权限设计、通信监控和全链路行为约束。",
+                "source": "Microsoft / TechCrunch",
+                "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "FBI警告AI将网络攻击压缩至3小时内，企业防御窗口骤缩",
+                "summary": "12月9日，FBI警告，攻击者借助AI可在3小时内完成此前需要数天的网络入侵流程，企业传统安全团队将面临明显更短的响应窗口。该趋势意味着漏洞侦察、凭证攻击和社会工程均可被自动化。企业安全预算需要从以月为单位的传统防线，转向分钟级监测、自动化遏制和持续红队演练。",
+                "source": "CNBC",
+                "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
+            },
+            {
+                "tag": "政策监管",
+                "title": "美国起诉3名英伟达GPU走私案被告，出口管制再收紧",
+                "summary": "12月8日，美国检方起诉3名男子，指控其将英伟达GPU转移后出售给Megaspeed，涉嫌违反《出口管制改革法》、走私及欺诈。案件再次暴露先进芯片流通链条中的转手漏洞，也显示AI算力出口正成为国家安全执法重点。芯片厂商需要强化客户尽调与最终用途追踪，监管成本将持续上升。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "校园枪击诉讼施压OpenAI，法官拒绝封存ChatGPT对话",
+                "summary": "12月7日，OpenAI在Tumbler Ridge校园枪击相关诉讼中寻求驳回责任指控，但联邦法官此前拒绝其封存部分ChatGPT对话的请求，形成至少2项司法争议。案件将检验平台是否需要识别并干预用户实施暴力的意图。生成式AI的治理边界正从内容版权进一步扩展到现实伤害预防与证据披露。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "纽约时报起诉SpaceXAI，指控Grok未经授权训练版权内容",
+                "summary": "12月8日，《纽约时报》起诉SpaceXAI，指控其未经授权使用版权作品训练Grok；此前该媒体已针对OpenAI、微软和Perplexity提起至少3场类似诉讼。版权争议正形成跨模型公司的系统性诉讼压力。训练数据来源披露、授权记录和收益分配将成为基础模型商业化的必要合规成本。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Roblox将AI游戏创作工具Build推向美国，创作者已达130万",
+                "summary": "12月8日，Roblox宣布将AI游戏创作工具Build正式推向美国市场。平台数据显示，已有超过130万名玩家使用该工具创建30万款游戏，显示生成式AI正从专业开发插件转向大众创作入口。UGC平台的核心竞争将转向工具易用性、分发能力与创作者收益，Roblox由此获得新的内容供给杠杆。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "英伟达接替安然进入标普500，AI芯片巨头获资本市场认可",
+                "summary": "12月8日，市场关注英伟达接替安然进入标普500指数成分股名单的事件，完成1次标志性的指数席位更替。市场将其与安然当年的会计丑闻对照，反映投资者既认可AI算力需求的增长，也担心供应链、客户集中和估值风险。英伟达进入指数提升了长期资金配置能力，但市场不会停止审视其增长质量。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-s-p-500/"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "OpenRouter年处理3万亿令牌，Stripe揭示AI经济新结构",
+                "summary": "Stripe对OpenRouter在2026年处理的3万亿枚令牌进行分析，发现模型调用正快速分化为多模型路由、代理工作流和按需计算等新形态。报告以3万亿这一规模说明，AI经济的关键单位正从订阅席位转向动态令牌消费。模型聚合平台可能成为企业采购入口，也将重塑模型厂商的定价与流量分配。",
+                "source": "Stripe",
+                "url": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "谷歌Nano Banana 3支持图层编辑，图像模型迈向专业后期",
+                "summary": "12月8日，谷歌发布第3代Nano Banana图像模型，新版本加入图层支持与非破坏性编辑，可将复杂画面拆分为可单独修改的对象。更新使生成式图像工具进一步逼近专业设计软件工作流，而不再局限于一次性生成。图像模型的竞争焦点正在转向可编辑性、可复用性和生产级资产管理。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "Concept融资1800万美元，用AI训练智能体成为合格同事",
+                "summary": "12月8日，AI智能体公司Concept完成1800万美元融资，目标是训练智能体理解企业使命、目标及工作协作方式，从而承担更接近员工的日常任务。资金用途显示，创业公司正从通用代理转向组织上下文和岗位流程。真正形成企业壁垒的，将是任务数据、权限系统与组织集成能力。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "Inco融资4500万美元，以AI智能体降低模型推理与部署成本",
+                "summary": "12月8日，成立仅6个月的Inco完成4500万美元融资，利用AI智能体优化其他模型的推理过程，以降低运行速度和算力成本。该公司押注推理优化将成为独立基础设施层，而非单纯依附云厂商。资本正在从训练层转向推理经济学，能否量化节省成本将决定这类“AI优化AI”公司的估值空间。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "Nothing发布199美元AI记录耳机，瞄准知识工作者场景",
+                "summary": "12月8日，Nothing发布售价199美元的AI笔记耳机，这是公司首次将可穿戴设备定位为AI生产力入口。产品通过耳机持续捕捉、记录和整理信息，试图占据会议与个人知识管理的入口。此类硬件的成败不只看硬件规格，录音准确性、隐私控制及与软件生态的协同才是商业化关键。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "特斯拉与SpaceX合并方案生变，AI算力协同仍难绕过估值矛盾",
+                "summary": "12月8日报道称，马斯克推动的特斯拉与SpaceX超级合并方案面临多项结构性障碍，涉及2家公司之间的估值、治理及利益分配。尽管方案未完全落空，两家公司仍可能在AI算力和基础设施方面加深合作。资本市场不会因AI叙事忽略交易治理，行业整合必须先回答谁为谁提供资源以及谁分享收益。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Nori推出SuperNori家庭智能体，覆盖5类日常事务",
+                "summary": "12月8日，Nori推出家庭智能体SuperNori，可规划餐食、订购杂货、拨打电话、整理家庭文件等，覆盖至少5类日常事务。该产品将家庭服务从单点助手扩展为跨应用执行者，试图成为家庭事务入口。家庭场景涉及儿童、隐私和金钱管理，权限分级及人工确认仍是规模化落地的必要条件。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+            },
+            {
+                "tag": "技术突破",
+                "title": "X_MATCH用SRAM融合门裁剪KV缓存，T4推理提速8.6倍",
+                "summary": "12月9日，开源项目X_MATCH公布一种面向大模型KV缓存裁剪的SRAM融合门实现，宣称在T4 GPU上可获得8.6倍速度提升。技术重点是通过片上存储与计算融合减少缓存搬运和推理开销。结果仍需更多硬件与模型验证，但老旧GPU推理成本可能因此下降，为本地部署打开新路径。",
+                "source": "GitHub",
+                "url": "https://github.com/GetRektScrub69/X_MATCH"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "GreenCube追踪185块GPU与10台家用电脑，本地AI性能分化显现",
+                "summary": "GreenCube发布本地AI性能指数，对比185块消费级GPU和10台家用电脑上的大模型运行速度，显示不同设备在吞吐、内存带宽与模型适配上的明显差异。10台家用设备的结果尤其说明，本地AI体验不只取决于显卡型号。消费级算力正在形成分层市场，模型量化、推理框架和设备协同将成为关键竞争点。",
+                "source": "GreenCube",
+                "url": "https://greencube.app/local-ai-index"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "Bites获600万美元融资，AI原生外卖平台挑战传统佣金模式",
+                "summary": "12月8日，由Grubhub联合创始人创办的AI原生外卖平台Bites完成600万美元融资，计划连接消费者与餐厅，以智能代理简化下单和配送流程。资金规模虽低于头部AI融资，但瞄准的是佣金模式成熟后的结构性改造。外卖平台若要真正重塑交易链，必须证明代理订单能提高转化，而非仅增加一层聊天界面。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "Quiver推出端侧AI新闻阅读器，统一聚合4类信息源",
+                "summary": "12月8日，Quiver推出采用端侧AI的新闻阅读器，可把新闻、播客、视频和社交媒体帖子等4类内容汇入统一时间线，并由AI按主题组织。端侧处理有望减少原始信息上传，同时提升隐私控制。产品价值取决于主题聚类质量、跨源去重及付费转化，而非简单增加一种阅读入口。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
+            }
+        ]
+    },
+    {
         "date": "2026-12-08",
         "items": [
             {
@@ -3036,151 +3181,6 @@ const AI_NEWS_DATA = [
                 "summary": "美的联合海思与中国移动发布AI学伴灯，由3方共同覆盖芯片、通信和家电能力，新品支持坐姿识别与指尖查词2项核心交互。模型能力正通过照明设备进入家庭学习场景，而非仅停留在手机和电脑端。硬件企业若能把多模态交互与真实场景数据结合，将获得比单纯接入助手更大的产品差异化空间。",
                 "source": "驱动之家 / Google News",
                 "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zN1k5a2FPbmlhTExYaTNnck9UOEI4TVlyZ1EzUFE4YTJ1cllKM3NWSW16ajlaU1BCd1Rxdy1UUlozTm41OFdiZ3YzSnJlUUNpT1VWMXRocGM?oc=5"
-            }
-        ]
-    },
-    {
-        "date": "2026-11-09",
-        "items": [
-            {
-                "tag": "行业格局",
-                "title": "英伟达调查黄仁勋与涉嫌中国间谍关系：CEO治理风险升级",
-                "summary": "英伟达启动内部调查，核查CEO黄仁勋与Megaspeed高管艾丽丝·黄的关系。2份关键材料显示，黄仁勋在公司备忘录中承认婚外情，而美国情报备忘录指称中国国安部门招募该高管刺探黄仁勋。相关指控尚未获最终确认，但芯片龙头的关键人风险已从合规问题升级为董事会治理危机。",
-                "source": "The Verge / TechCrunch",
-                "url": "https://www.theverge.com/ai-artificial-intelligence/1029562/nvidia-investigating-jensen-huang-relationship-chinese-spy"
-            },
-            {
-                "tag": "政策监管",
-                "title": "美国放行英伟达芯片售予中国空办公室：出口审查再受质疑",
-                "summary": "美国政府曾允许英伟达向中国1座没有实际办公人员的办公室出售AI芯片，引发美国商务部与英伟达是否充分核查最终用户资格的质疑。事件显示，先进芯片出口规则仍可能被缺乏实质业务的中间渠道架空。对监管者而言，实体清单之外强化终端用途核查，已成为防止算力绕行与供应链失真的关键。",
-                "source": "The Verge",
-                "url": "https://www.theverge.com/ai-artificial-intelligence/1029483/nvidia-ai-chips-china-blacklist-government"
-            },
-            {
-                "tag": "政策监管",
-                "title": "美国中期选举后AI政策转向：数据中心与监管面临双重压力",
-                "summary": "民主党在2026年美国中期选举中取得历史性突破，TechCrunch据此判断AI行业未来2年可能进入政策摩擦期。地方居民对大型数据中心耗电、用水和土地开发的反对正在上升，Meta也公开警告反弹将拖慢AI投资。选举结果未必带来激进转向，但联邦审查与地方阻力将共同抬高算力扩张成本。",
-                "source": "TechCrunch / MIT Technology Review / 华尔街见闻",
-                "url": "https://techcrunch.com/podcast/how-a-blue-wave-midterm-might-reshape-the-ai-industry/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "Elvis等权利方起诉Suno：音乐生成模型版权边界再受拷问",
-                "summary": "Elvis Presley音乐权利方及Eminem作品出版方对AI音乐公司Suno提起2起诉讼，将矛头指向生成式音乐对既有声音、曲库和商业化收益的复制风险。加上此前大量唱片公司与艺人的诉讼，Suno正面临高额授权成本与训练数据下架压力。对行业而言，可识别艺术家声音的商业化空间已被显著压缩。",
-                "source": "The Verge",
-                "url": "https://www.theverge.com/ai-artificial-intelligence/1029533/elvis-eminem-suno-ai-music-clone-lawsuit"
-            },
-            {
-                "tag": "大额融资/IPO",
-                "title": "OpenAI再融资110亿美元：估值升至1.25万亿美元",
-                "summary": "据彭博报道，OpenAI正在完成一轮额外融资，金额约110亿美元，对应估值达到1.25万亿美元；该轮交易尚未正式结束。巨额资金将支撑模型训练、算力采购和全球商业化扩张，也把OpenAI推至公开市场定价的前夜。高估值同时放大了收入增速、盈利能力与治理透明度之间的落差。",
-                "source": "The Verge / TechCrunch",
-                "url": "https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation"
-            },
-            {
-                "tag": "大额融资/IPO",
-                "title": "OpenAI总裁称2027年可迎IPO：超级AI独角兽进入冲刺期",
-                "summary": "OpenAI总裁格雷格·布罗克曼在《华尔街日报》科技会议上表示，公司最快可在2027年具备IPO条件。他称企业客户增长和收入扩张已改善公司的上市准备，但未披露营收、利润或具体交易所安排。潜在上市不仅是融资事件，更将成为检验AI基础设施投入能否转化为可持续利润的公开市场考试。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/05/openai-president-greg-brockman-says-company-could-be-ipo-ready-in-2027/"
-            },
-            {
-                "tag": "行业格局",
-                "title": "Palo Alto拟以5亿美元收购Clutch：智能体安全赛道加速整合",
-                "summary": "Palo Alto Networks正洽谈以5亿美元收购AI智能体安全初创公司Clutch，后者由Lightspeed与SignalFire投资，上一轮估值约8500万美元。交易价格达到估值的近6倍，反映企业已从传统网络边界防护转向治理自主执行的智能体。安全厂商能否掌握身份、权限与行为审计链路，将成为下一轮平台竞争的关键。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/05/palo-alto-networks-in-talks-to-buy-ai-agent-security-startup-clutch-for-500m/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "谷歌接手Crusoe怀俄明数据中心：AI算力项目折价交易显风险",
-                "summary": "谷歌收购Crusoe旗下1座陷入困境的怀俄明数据中心项目，交易金额尚未披露。项目原本服务于大规模AI算力建设，但延期、融资及成本压力使其寻求战略买家。此次转手表明，电力接入和建设执行已成为数据中心扩张的硬约束，通用云巨头正通过收购闲置资产缩短算力上线周期。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "Anthropic用AI开发更强AI：自动化研发速度引发递归担忧",
-                "summary": "一份针对Anthropic自动化AI开发的报告引发研究者警惕：该公司正使用AI参与构建更强模型的研发流程，部分任务已可由智能体自行完成。报告把风险从单次模型能力扩展到“AI改进AI”的递归循环，研发周期一旦缩短，评测、治理和安全响应速度可能落后于能力增长。",
-                "source": "The Verge",
-                "url": "https://www.theverge.com/ai-artificial-intelligence/1029126/anthropic-metr-report-accelerating-ai-development"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "OpenAI推出网络安全模型：实验室自保能力成为审查焦点",
-                "summary": "OpenAI发布1款面向网络安全任务的新模型，用于应对漏洞分析、攻击模拟和数字基础设施防护，同时正值多家AI实验室因自身安全研究与工具能力受到审查。模型可以强化防御，也可能降低自动化攻击门槛。产品发布意味着实验室正以技术能力回应风险，但其安全收益必须与滥用门槛提升同步接受评估。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/05/openai-released-a-new-cybersecurity-model-is-that-enough/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Meta Muse新增Spaces与视频通话：AI化身转向协作平台",
-                "summary": "Meta为Muse智能体推出Spaces协作空间，并允许美国用户通过可定制动画化身进行视频通话，形成2类主要交互方式。产品还为类电子宠物可穿戴设备预热，目标从回答问题转向持续陪伴和多模态协作。竞争焦点已由单轮问答转向人机关系连续性，入口争夺将更加激烈。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "苹果加速Siri智能体路线：CEO要求压缩产品延期并重排优先级",
-                "summary": "据彭博报道，苹果CEO约翰·特努斯正要求AI负责人克雷格·费德里吉加快Siri智能体路线，并重新安排2026年的产品优先级。报道暗示，外部AI合作与内部模型开发正推动苹果缩短传统迭代周期。苹果拥有逾20亿台活跃设备，但能否把系统级分发优势转化为执行型智能体体验仍待验证。",
-                "source": "The Verge",
-                "url": "https://www.theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic"
-            },
-            {
-                "tag": "应用落地",
-                "title": "亚马逊恢复Alexa购物链路：短信交互将覆盖数百万用户",
-                "summary": "亚马逊在屏蔽Meta Muse后，重新开放用户通过短信向Alexa请求购物帮助的功能，并计划在未来数周扩展至数百万用户。此次调整显示亚马逊倾向把Alexa塑造成独立购物代理，而非依赖第三方入口。对电商平台而言，智能体掌握交易闭环的价值高于单纯导流，支付与履约能力仍是核心护城河。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/06/after-blocking-muse-amazon-now-lets-users-text-alexa-to-help-them-shop/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Airbnb确认2027年上半年推出AI旅行代理：入口转向全流程服务",
-                "summary": "Airbnb宣布将在2027年上半年推出AI旅行代理，覆盖行程规划、选项比较、预订管理及出行协助4类任务。平台拥有住宿、房源和房东网络等独家数据，可让智能体直接完成交易，而非只生成建议。AI代理若能降低跨平台搜索成本，可能重塑OTA竞争，也会迫使在线旅游平台加速开放库存接口。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/05/airbnb-says-its-launching-an-ai-travel-agent-in-the-first-half-of-2027/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Claude上线个人财务管理：Plaid账户接入扩展高敏数据场景",
-                "summary": "Anthropic为Claude推出个人财务管理工具，用户可通过Plaid连接银行及信用卡2类账户，再让模型分析支出、识别异常并回答预算问题。功能把聊天助手进一步推向持续读取高敏金融数据的场景，数据隔离、授权撤回和错误建议责任将成为上线关键。金融级可信度可能决定企业级个人理财助手能否真正规模化。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/05/claude-can-now-analyze-your-spending-with-its-new-personal-finance-tool/"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "Ramp数据显示AI支出停滞：调用量上升难掩头部降本",
-                "summary": "Ramp的企业支出数据出现1组关键背离：AI使用量继续增长，但总体支出已趋于停滞，部分大型客户正通过降价和成本控制抵消新增调用。Anthropic临近IPO之际，这一信号提醒投资者，收入增长未必与模型调用量同步。AI商业化的下一阶段将从用量扩张转向单位任务成本和预算占比争夺。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo/"
-            },
-            {
-                "tag": "技术突破",
-                "title": "数百个Artex渗透工具暴露公网：AI黑客武器成供应链新风险",
-                "summary": "安全研究人员发现数百台服务器将Artex渗透测试工具暴露在公网，任何访问者都可能利用其开展攻击。问题源于测试与生产环境隔离不足，原本用于防御的工具被转化为低成本攻击基础设施。企业需要立即核查工具来源、访问凭证和网络暴露面，AI安全竞争也将进一步推动攻击与防御能力同步扩散。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "全球大模型周调用达210万亿Token：中国模型连续28周领先",
-                "summary": "最新全球大模型调用量榜单显示，周度调用规模达到210万亿Token，中国模型已连续28周位居榜首，前5名中有4款中国产品；DeepSeek连续3周领跑，腾讯混元Hy4发布后升至第4。数据表明，中国模型正依靠低成本和开放生态扩大开发者覆盖，推理调用量已成为衡量实际影响力的关键指标。",
-                "source": "每日经济新闻 / 金融界",
-                "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CeXRGX2M5Nm5WTThUU3JIY2JORnEzRERwaDNXZEsyUXpZQnZFY0NJTFlKdTF1OENsWkdvV0dtUWJTYk45c1N3VVJKSlp3NlpTdmp1eDVmNk9UYXduMVJ1MTJZUHhUZw?oc=5"
-            },
-            {
-                "tag": "技术突破",
-                "title": "Qwen4跑分据报超越Opus 5.5：国产模型以性价比抢占开发者",
-                "summary": "多家媒体援引评测信息称，阿里千问Qwen4系列在部分跑分中首次超过Anthropic Opus 5.5，Qwen4这一代际名称本身对应4轮模型升级。国产模型继续以较低调用成本和开放生态争夺开发者，但官方基准细节仍需核验。若结果可复现，开源模型与闭源旗舰之间的性能差距将进一步缩小。",
-                "source": "AIBase / 驱动之家",
-                "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YYjVQNEpFUjBGb210TDFGczhpdnJoel9XWnBoQjRHdE1GX1BSVzVVNUg4RWlsQnB4b3U0NVJKbG9jbzNSVWwyTnVTRHY2QQ?oc=5"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "报告提出智能体数据血缘框架：企业从权限管理转向可追溯执行",
-                "summary": "MIT Technology Review在2026年11月提出面向企业智能体的数据血缘方案，以1条销售报价代理流程说明风险：智能体需跨多个数据源调取客户价格和权限信息，错误可能放大。传统静态权限表已不足以解释代理为何得出结论，未来企业必须记录数据来源、调用路径和决策依据，才能满足审计与追责要求。",
-                "source": "MIT Technology Review",
-                "url": "https://www.technologyreview.com/2026/11/04/1147596/securing-the-agentic-enterprise-with-data-lineage/"
             }
         ]
     }
