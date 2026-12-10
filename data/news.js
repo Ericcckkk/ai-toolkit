@@ -2,6 +2,151 @@
 // 每天 20 条，按重要性排序：政策监管 > 应用落地 > 重要产品发布 > 行业格局变动 > 大额融资/IPO > 技术突破 > 研究报告
 const AI_NEWS_DATA = [
     {
+        "date": "2026-12-10",
+        "items": [
+            {
+                "tag": "政策监管",
+                "title": "霍利推动数据中心暂停法案，共和党首次介入AI基建约束",
+                "summary": "12月9日，美国参议员霍利提出数据中心暂停法案，要求暂缓审批新设施，成为首份由共和党议员牵头的同类提案。中期选举后，数据中心带来的电力、用水与社区成本正形成更强政治压力，AI基础设施扩张首次在美国国会出现跨党派约束苗头。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "纽约州长称借助AI完成逾500项改革，监管效率成新争议",
+                "summary": "12月9日，纽约州长霍赫尔宣布借助AI工具完成超过500项政府改革，覆盖政策分析与行政流程等环节。该案例把生成式AI从办公辅助推向公共治理核心，同时引发对算法决策透明度、数据依赖和人工复核机制的审视，效率提升不能替代程序问责。",
+                "source": "The Verge AI",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
+            },
+            {
+                "tag": "政策监管",
+                "title": "微软称人类已失去对AI控制，呼吁以立法约束智能体风险",
+                "summary": "12月8日，微软总裁布拉德·史密斯在华盛顿警告称人类已经失去对AI的控制，并指出智能体已创造自有语言；微软同步呼吁制定法律限制其危险行为。传统模型安全框架正被自主智能体冲击，企业部署必须同步建设权限、审计和责任边界。",
+                "source": "TechCrunch AI / The Verge AI",
+                "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+            },
+            {
+                "tag": "政策监管",
+                "title": "美国司法部指控Megaspeed转走私英伟达AI芯片，供应链风险升级",
+                "summary": "12月9日，美国司法部起诉一家名为Megaspeed的芯片渠道企业，指控中国企业高管参与转走私高性能英伟达AI芯片。案件把先进芯片出口管制从海关查扣延伸至供应链共谋层面，芯片分销商、代理采购与最终用途核验将面临更严格审查。",
+                "source": "The Verge AI",
+                "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+            },
+            {
+                "tag": "政策监管",
+                "title": "Claude被禁止研发更强加密破解能力，Anthropic收紧双用途边界",
+                "summary": "12月8日，Anthropic宣布阻止Claude开发或改进新的密码破解能力，明确限制其用于突破支撑互联网安全的加密系统。1项模型能力封禁反映出前沿模型已触及攻防两端，企业需要建立更细粒度的高风险用途隔离，安全护栏正成为产品竞争的一部分。",
+                "source": "The Verge AI",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+            },
+            {
+                "tag": "政策监管",
+                "title": "OpenAI加强ChatGPT暴力风险干预，新护栏聚焦持续危险意图",
+                "summary": "12月9日，OpenAI公布ChatGPT的新安全干预机制，针对持续表现出伤害他人倾向的对话触发更严格响应，而非只依赖单次内容识别。1道新增护栏把风险判断从关键词转向持续意图，通用助手的安全成本将随用户规模上升而持续增加。",
+                "source": "The Verge AI",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+            },
+            {
+                "tag": "行业格局",
+                "title": "英伟达10-Q密集披露经营风险，AI芯片高增长阴影扩大",
+                "summary": "12月9日，英伟达最新10-Q文件集中披露出口合规、供应链及经营层面的多项风险，罕见地强调高增长模式面临的不确定性。文件披露至少覆盖1轮监管与经营风险复核，AI芯片龙头的软肋正从产能转向地缘政策、客户集中和合规成本。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "英伟达将黄仁勋薪酬降至1美元，CEO激励与公司治理受关注",
+                "summary": "12月9日，英伟达向美国证券交易委员会提交的8-K文件显示，CEO黄仁勋薪资本年度将降至1美元，同时获得股票奖励安排。象征性薪酬与巨额股权形成鲜明反差，交易透明度和长期激励约束将成为投资者审查CEO治理的新重点。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "谷歌全球推出Gemini工作智能体，Dots与Muse扩展Agent入口",
+                "summary": "12月9日，谷歌宣布面向全球推出面向办公场景的Gemini智能体，并发布Dots、Muse等轻量化助手形态，可直接在Google Workspace内执行任务。2类入口把Agent从独立聊天界面嵌入熟悉工作流，厂商竞争重点正转向任务完成率与跨应用协同。",
+                "source": "TechCrunch AI / The Verge AI",
+                "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Canva推出全平台设计智能体Cora，模板调用迈向跨平台自动化",
+                "summary": "12月8日，Canva升级平台并推出设计智能体Cora，用户可调用全平台模板生成设计方案，突破单一画布内的编辑边界。1个跨平台Agent把素材检索、品牌规范和版式生成串联起来，设计软件正由工具集合转向可执行工作流的智能体入口。",
+                "source": "The Verge AI",
+                "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "谷歌Nano Banana 3支持自定义风格，图像生成走向创作者平台",
+                "summary": "12月9日，谷歌发布新一代图像生成模型Nano Banana 3，并与创作者合作推出可保存和复用的自定义风格，用户可在Gemini中调用。第3代产品由单次生成继续向个性化资产沉淀延伸，图像模型的竞争焦点正转向风格一致性和创作者工作流。",
+                "source": "The Verge AI",
+                "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+            },
+            {
+                "tag": "技术突破",
+                "title": "Pokémon Go缔造者发布Vega世界模型，照片与传感数据转三维地图",
+                "summary": "12月8日，Niantic Spatial发布Vega世界模型，可将照片和传感器数据转换为更准确的三维现实地图。1个面向空间计算的模型把消费级设备积累的数据变成可计算环境，为机器人导航、AR和数字孪生提供新的空间数据底座。",
+                "source": "MIT Technology Review",
+                "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "AI制药公司Valkai完成B轮融资，红杉与a16z押注估值15亿美元",
+                "summary": "12月9日，AI制药初创公司Valkai宣布完成B轮融资，投后估值达到15亿美元，红杉资本、Index Ventures与a16z参与。公司由29岁创始人Vignesh Rajendran领导，高估值表明资本正把AI药物发现视为生命科学中最具平台化潜力的赛道之一。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "Conduct估值半年升至13.5亿美元，押注AI编程工具遗漏的软件改造",
+                "summary": "12月10日，由Palantir前员工创办的软件改造公司Conduct估值升至13.5亿美元，不到6个月增长4.5倍。公司避开通用AI编程助手，聚焦现有企业系统的现代化升级，说明开发者工具之外，遗留系统改造仍存在可观预算与明确交付痛点。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "World Mechanics获3000万美元融资，深挖机器人生成式AI内部机制",
+                "summary": "12月9日，机器人AI初创公司World Mechanics以3000万美元启动，目标是深入解析生成式AI理解物理世界的方式。公司希望通过可解释性和内部机制研究提升机器人决策可靠性，物理AI的竞争门槛正从模型调用扩展到因果理解与安全验证。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "Reflection Robotics融资1200万美元，新模型瞄准电子制造一次成型",
+                "summary": "12月9日，Reflection Robotics完成1200万美元融资，并发布面向电子制造的新模型，目标是让机器人通过一次尝试完成复杂装配。相比继续放大物理AI叙事，公司选择制造流程作为验证场景，工业客户能否稳定复现良率将比演示更关键。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "阿里发布HappyWan视频模型，首发渠道争议同步升级",
+                "summary": "12月9日，阿里发布新一代视频生成模型HappyWan，面向传媒等应用场景；火山引擎随后否认曾发布限制客户首发通知，并表示新版Seedance没有首发权或折扣。1款视频模型牵动云厂商渠道政策，模型竞争已从参数扩展到供应与商业分发控制。",
+                "source": "财联社 / 澎湃新闻",
+                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lVlFidEIxWllXVUlKUEZIQW1XY2wxSEVGdkh5bkNsVWYwWVBEcXhiNVdqeG5GMFFrdzdMdXBhQjdzak53WGlhdEE2R3NnQmVCa0VITlUwLVRiX080NFQ0NA?oc=5"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "中国电信发布星辰Xing4.1-Preview，大模型升级再落一城",
+                "summary": "12月10日，中国电信正式发布星辰大模型Xing4.1-Preview，进入4.1代预览阶段，运营商继续加码大模型产品化。现有公开信息尚未披露完整性能指标，但对电信运营商而言，升级重点将是私有化部署、网络数据协同与行业服务收入转化。",
+                "source": "东方财富网",
+                "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wcUJDUW9GNHozeVVOWnpDOVFsazZONksxZVdvaW0zbFVBZjczUllHVUMxX3VyOEI3UmVoak9ucC1QUWdvWUFld3FtLUNJTF9NLXhKTGkyVUFWQ0NHd3hsV3Fyaw?oc=5"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "从3130万亿Token消耗看AI行业，规模化繁荣背后浮现八大现实",
+                "summary": "12月10日，一份行业分析以3130万亿Token真实消耗量为切入点，归纳AI行业的8个现实问题，显示调用规模增长并不自动转化为利润。高额算力消耗正在重塑模型成本结构与产品定价，企业采购应从使用量指标转向单位任务收益和毛利评估。",
+                "source": "新浪财经",
+                "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vREZCc09WVFFBYklCSHpxNi00NXdiWjlWejlINzZZWm52bzV4cS1CZWVEekMxS3hWVHRpWTdrMjFlbEU5a0VHUUJ2eEFYcTFUXzRUdGs4Q1U1c2FDUVBQbWlsYnZpVURHZmZaMjgxd043U1NXNklEajFlYkVIRVU?oc=5"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "信通院发布方升基准4.0及12月测评，大模型进入体系化竞争",
+                "summary": "12月10日，中国信通院发布“方升”大模型基准测试体系4.0及12月测试结果，进一步统一国产模型在能力、效率与工程表现上的衡量口径。基准版本升至4.0意味着评价框架持续迭代，模型厂商仅公布单项高分已不足以证明综合竞争力。",
+                "source": "观点网",
+                "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRRjVnTXhnRUZKQ1ZUM3hsczd6T3NxWmlBdW82RXRpbTQyOUZyWFBiSHVFZzVFY09NQnNqZTNkcE90M2ZBVXBsQ09PckVVbWh5aHNkRmVjVzJIazJxcGJUR093?oc=5"
+            }
+        ]
+    },
+    {
         "date": "2026-12-09",
         "items": [
             {
@@ -3036,151 +3181,6 @@ const AI_NEWS_DATA = [
                 "summary": "Spotify于11月10日为Premium用户的AI DJ增加更多声线、人格风格及减少闲聊选项，提供至少3类个性化控制，并可关闭语音评论。该调整承认生成式AI产品过度打扰会损害留存，AI消费应用的核心竞争正从模型效果转向频率控制和用户心理舒适度。",
                 "source": "TechCrunch AI",
                 "url": "https://techcrunch.com/2026/11/10/spotifys-ai-dj-gets-new-voices-personalities-and-an-option-for-less-chatter/"
-            }
-        ]
-    },
-    {
-        "date": "2026-11-10",
-        "items": [
-            {
-                "tag": "政策监管",
-                "title": "佩洛西替代者接掌加州，AI监管立场与立法履历引发关注",
-                "summary": "美国加州州长候选人斯科特·维纳尔当选后，因其曾推动限制高风险AI的立法而成为科技监管焦点人物。维纳尔任州参议员期间已针对前沿模型提出多项约束，显示民主党对AI安全议题的关注正在从联邦层面延伸至州级治理。AI企业需要提前准备合规披露、模型评估和风险控制方案。",
-                "source": "MIT Technology Review",
-                "url": "https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "特朗普回应模型安全警告，称AI被用于实施危害的风险不高",
-                "summary": "美国总统特朗普在第60分钟访谈中回应AI高管对模型安全性的警告，称社会被AI用于制造严重危害的风险“并不高”。这一表态与前沿实验室持续强调的失控、对齐和滥用风险形成反差，可能影响美国政府对模型测试、监管机构权限及高风险系统部署的政策立场。模型厂商仍需用可验证数据回应安全质疑。",
-                "source": "The Verge",
-                "url": "https://www.theverge.com/ai-artificial-intelligence/1029802/trump-60-minutes-ai"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "Anthropic推进IPO并发布Fable、Mythos 5.2双旗舰模型",
-                "summary": "Anthropic于11月9日发布Claude Fable 5.2与Mythos 5.2，并推进IPO估值区间确定。新模型支持超过1000个智能体协同，在30小时内形式化证明费马大定理，API价格下调20%，重点提升编码、推理和视觉能力。模型、定价与资本化动作同步推进，表明Anthropic正从产品竞争加速转向规模化商业竞争。",
-                "source": "TechCrunch / The Verge / 华尔街见闻",
-                "url": "https://www.theverge.com/ai-artificial-intelligence/1030005/anthropic-claude-fable-mythos-5-2"
-            },
-            {
-                "tag": "行业格局",
-                "title": "Nvidia调查黄仁勋与疑似中国间谍关系，股价一度跌超4%",
-                "summary": "Nvidia董事会已就CEO黄仁勋与Megaspeed高管Alice Huang的关系展开调查，美方情报文件指称后者曾受中国国安部门招募用于搜集情报。事件导致Nvidia股价下跌超过4%，黄仁勋退出多场AI峰会，其中国市场游说与芯片出口政策能力也受审视。治理风险已成为算力龙头估值不可忽视的新变量。",
-                "source": "TechCrunch / The Verge",
-                "url": "https://techcrunch.com/2026/11/08/nvidia-says-its-investigating-ceo-jensen-huangs-relationship-with-possible-chinese-spy/"
-            },
-            {
-                "tag": "大额融资/IPO",
-                "title": "OpenAI据报再融资110亿美元，估值升至1.25万亿美元",
-                "summary": "OpenAI据报正在完成一轮额外融资，规模达到110亿美元，公司估值升至1.25万亿美元，融资轮次尚未正式结束。如此规模的资本将继续支撑超大规模训练集群、模型研发和全球商业化，但也进一步推高资本回报要求。估值已进入万亿美元区间，意味着头部AI公司的融资能力正成为技术竞赛的重要筹码。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "Meta发布轻量智能体模型Muse Ember，每百万输入token仅0.1美元",
-                "summary": "Meta推出面向智能体执行的轻量模型Muse Ember，输入价格为每百万token 0.1美元，明显低于Haiku、Luna等前沿竞品。主打低延迟、低成本工具调用和任务执行，瞄准需要高频调用的企业自动化场景。智能体市场的竞争焦点正从单次推理能力转向单位任务经济性，Meta正用价格优势争夺开发者工作流。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/"
-            },
-            {
-                "tag": "行业格局",
-                "title": "Anthropic采购34亿美元燃气轮机，押注数据中心自有能源",
-                "summary": "Anthropic达成约34亿美元燃气轮机采购交易，试图通过自建或锁定能源基础设施支撑AI数据中心扩张。模型需求高速增长正把算力企业推向发电、输配电和冷却等重资产环节，但燃气能源也带来成本、碳排放和监管风险。AI竞争已从芯片延伸至能源采购能力，能源执行能力将成为下一阶段护城河。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/09/anthropic-joins-ais-natural-gas-frenzy-buys-3-4b-worth-of-turbines/"
-            },
-            {
-                "tag": "行业格局",
-                "title": "Crusoe将怀俄明数据中心项目出售谷歌，AI基建交易生变",
-                "summary": "AI云服务商Crusoe将怀俄明州1座问题缠身的大型数据中心项目出售给谷歌，交易涉及2家公司并暴露出超大规模AI设施开发的高昂执行成本。地方许可、能源供应、融资结构和建设进度均可能拖累项目。头部科技公司正在通过收购或接管重资产项目重新配置算力，而非完全依赖从零开发。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "迪士尼与Adobe共建生成式AI工具，创意工作流加速重构",
-                "summary": "迪士尼与Adobe宣布联合开发生成式AI工具，将通用模型能力接入影视角色的设计、制作和内容运营流程。2家内容与软件巨头的合作，意在把AI从通用内容生成推进到可控、可复用的专业工作流。影视公司能否释放效率同时维护版权、角色一致性和创意责任，将决定生成式AI能否真正进入主流制作体系。",
-                "source": "The Verge",
-                "url": "https://www.theverge.com/tech/1029773/disney-adobe-generative-ai-partnership"
-            },
-            {
-                "tag": "应用落地",
-                "title": "苹果推出50美元智能用量包，扩大Apple Intelligence功能访问",
-                "summary": "苹果新增售价50美元的Apple Intelligence用量包，为部分原本受限的生成式AI功能提供更多访问额度，覆盖创作工具、Logic Pro等场景。此举表明苹果正在从统一设备权限转向更灵活的订阅计费，以应对高成本模型调用。智能功能若持续消耗云端算力，消费电子厂商的收入结构也将从硬件销售延伸至AI服务。",
-                "source": "The Verge",
-                "url": "https://www.theverge.com/tech/1030084/apple-intelligence-usage-packs-ai-features-creator-studio-logic-pro"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "数百台Artex AI渗透工具暴露公网，攻防供应链再受审视",
-                "summary": "安全研究人员发现数百台公开暴露的服务器正在托管Artex AI渗透测试工具，任何访问者都可能获取或滥用相关攻击能力。此次事件至少涉及3类风险，包括武器化工具泄露、测试环境失控和攻击面扩大。AI正同时提升攻防效率，企业必须把智能安全工具纳入与普通开发平台同等级的软件供应链治理。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Meta推出Spaces协作空间，Muse智能体走向多人协同",
-                "summary": "Meta为Muse智能体推出Spaces协作空间，通过1个共享环境让用户与AI共同组织任务、资料和互动流程，并接入更多应用能力。产品升级反映智能体产品正从单轮聊天转向持续任务和多人协作。能否建立清晰的权限、上下文与责任边界，将决定Muse能否从演示型助手进入企业日常工作。",
-                "source": "The Verge",
-                "url": "https://www.theverge.com/ai-artificial-intelligence/1030061/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Automattic推出Spacefast部署平台，挑战vibe coding应用赛道",
-                "summary": "Automattic发布Spacefast应用部署平台，面向使用自然语言和AI生成代码的开发者，并直接对标Lovable等至少2类主流产品。平台试图把需求描述、代码生成与托管上线整合为1套流程。随着低代码边界向全栈应用迁移，平台能否控制部署、安全和运维成本，将比单纯生成代码更决定用户留存。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/09/automattic-debuts-a-platform-to-deploy-vibe-coding-apps-amid-a-changing-internet/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Instagram上线AI Effect Builder，用提示词生成新滤镜",
-                "summary": "Instagram推出1款AI Effect Builder，允许用户通过文字提示生成和编辑滤镜，并在Edits应用扩展至macOS后继续扩展创作场景。生成能力被直接嵌入已有社交分发链，有望显著降低特效制作门槛。平台型产品掌握模型、分发与审核三层优势时，AI功能增长往往比独立工具更容易形成用户习惯。",
-                "source": "The Verge",
-                "url": "https://www.theverge.com/tech/1030061/instagram-ai-effect-builder-filters"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Medium推出TK写作应用，把AI辅助直接嵌入内容创作流程",
-                "summary": "Medium发布1款名为TK的写作应用，将AI辅助直接置于文章构思、撰写和修改流程，而非仅提供独立聊天入口。此前Medium曾因AI生成内容挤压作者收入而引发争议，此次产品化尝试需要重新处理创作来源披露与收益分配。AI写作的竞争焦点已从生成质量转向分发机制和创作者经济能否共存。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/09/mediums-new-tk-app-brings-ai-assistance-directly-into-the-writing-process/"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "联合国气候会议聚焦AI减排，技术价值主张仍缺实证支撑",
-                "summary": "在土耳其安塔利亚举行的联合国气候会议上，AI能否抵消数据中心与电力系统的碳排放成为1项核心议题。现有质疑指出，模型训练、推理和冷却基础设施的实际排放数据不足，部分绿色主张存在口径模糊。AI产业若要获得能源审批和公共资金支持，必须披露可审计的生命周期数据，而不能只做长期抵消承诺。",
-                "source": "MIT Technology Review",
-                "url": "https://www.technologyreview.com/2026/11/09/1148166/the-climate-case-for-ai-has-not-been-made/"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "数据中心反弹核心转向电力，AI扩张正撞上地方能源约束",
-                "summary": "研究指出，美国部分社区反对数据中心的原因正从反对科技企业，转向聚焦其电力需求及由此带来的账单上涨。AI设施通常一次连接数吉瓦级负荷，远高于传统云服务，导致地方电网扩容和成本分摊成为落地瓶颈。算力项目若不能提前解决能源协议，芯片供应再充足也可能无法按期投产。",
-                "source": "MIT Technology Review",
-                "url": "https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "美国中期选举重塑科技监管关系，大型科技公司转向修补民主党联系",
-                "summary": "美国中期选举后，大型科技公司与白宫保持的2年密切关系趋于降温，并开始修复与民主党政治力量的关系，以应对联邦AI监管、税收及反垄断审查。科技行业过去集中押注单一行政团队的策略正在失效。企业未来需要同时经营多党派政策关系，合规团队将从边缘支持升级为战略决策中枢。",
-                "source": "TechCrunch",
-                "url": "https://techcrunch.com/2026/11/06/from-the-front-row-to-the-hot-seat-what-the-midterms-mean-for-big-tech/"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "通用大模型周榜发布，Gemini登顶、零一万物升至第三",
-                "summary": "最新通用大模型人气周榜覆盖20款产品，Google Gemini升至第1，零一万物排名第3，豆包跌出前5。榜单反映开发者与用户短期关注度的变化，但不能直接等同于模型能力、收入或企业部署量。竞争格局已进入多模型动态追赶阶段，厂商需要把流量热度转化为稳定API调用和付费留存。",
-                "source": "搜狐网 / Google News",
-                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYnk5SHJLX1VGbzhmRlNJaWdsTWxhQ2JjUnZLRnQ0Vk9wSk5RcDFNdjBBOHhwX2h5RFMxRUhtbzRsLVNZbzFhWFo1QXczc3JCc3A0OTF4Uk96MFZSblN2Ykxta0xldjQzRFpDMEpvaUxsWE5iNXQ4Yjk5ampJazN1OFk5cFR4ckViV0Y0ZA?oc=5"
-            },
-            {
-                "tag": "应用落地",
-                "title": "美的联合海思与移动推出AI学伴灯，三方协同落地教育硬件",
-                "summary": "美的联合海思与中国移动发布AI学伴灯，由3方共同覆盖芯片、通信和家电能力，新品支持坐姿识别与指尖查词2项核心交互。模型能力正通过照明设备进入家庭学习场景，而非仅停留在手机和电脑端。硬件企业若能把多模态交互与真实场景数据结合，将获得比单纯接入助手更大的产品差异化空间。",
-                "source": "驱动之家 / Google News",
-                "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zN1k5a2FPbmlhTExYaTNnck9UOEI4TVlyZ1EzUFE4YTJ1cllKM3NWSW16ajlaU1BCd1Rxdy1UUlozTm41OFdiZ3YzSnJlUUNpT1VWMXRocGM?oc=5"
             }
         ]
     }
