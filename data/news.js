@@ -2,6 +2,151 @@
 // 每天 20 条，按重要性排序：政策监管 > 应用落地 > 重要产品发布 > 行业格局变动 > 大额融资/IPO > 技术突破 > 研究报告
 const AI_NEWS_DATA = [
     {
+        "date": "2026-12-11",
+        "items": [
+            {
+                "tag": "政策监管",
+                "title": "沃伦主张对将公众置于风险的AI高管处以监禁：责任边界前移",
+                "summary": "12月9日，美国参议员伊丽莎白·沃伦公开表示，应对将公众置于风险中的AI公司高管处以监禁，而不是仅依赖罚款或民事责任。她把个人刑事责任与模型安全治理直接挂钩，释放出监管将向上追责的信号。对AI创业者而言，仅靠合规声明和董事会程序已不足以覆盖执行风险。",
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time"
+            },
+            {
+                "tag": "政策监管",
+                "title": "霍利提出首部共和党数据中心暂停法案：算力扩张面临审查",
+                "summary": "12月9日，共和党参议员Josh Hawley提出数据中心暂停法案，这是首部由共和党议员推动的同类联邦提案，意在约束数据中心扩张及其电力、用水和地方审批。此前AI基础设施扩张主要遭遇地方政府阻力，如今阻力开始进入联邦立法层，选址、融资和并网周期将被迫拉长。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "英国防务科技主管警告AI攻击可在7分钟内令系统瘫痪",
+                "summary": "12月11日，英国国防科技主管警告，遭遇AI攻击后，从发现异常到系统陷入瘫痪可能只需要7分钟。该判断把AI安全从模型评测拉回真实军事与关键基础设施响应链路，并指出数分钟的决策窗口可能不足以完成人工接管。对企业而言，AI代理必须按秒级失效模式设计，而非只依赖事后灾备。",
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks"
+            },
+            {
+                "tag": "行业格局",
+                "title": "Character.ai拟以1000万美元出售用户数据：估值逾10亿美元公司破产",
+                "summary": "据TechCrunch 12月1日报道，巅峰估值超过10亿美元的Character.ai已进入破产程序，拟以1000万美元向匿名买家出售用户数据。交易把AI陪伴产品的商业困境推向极致：用户关系和交互记录本身成为最后可变现资产。对行业而言，这不仅是一次资产出售，也暴露了高补贴获客模式在算力和留存上的脆弱性。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "阿里Qwen 4将570亿参数模型压至普通硬件：20B参数可卸载至内存或SSD",
+                "summary": "阿里最新Qwen 4通过N-gram查找表，把模型中的20B参数卸载至SSD或RAM，使总计57B参数的模型可在相对有限的消费级硬件上运行。该设计降低了本地部署门槛，也把长上下文推理瓶颈部分转化为存储与内存访问问题。对开源模型用户而言，模型能力与硬件成本之间的边界正在被重新计算。",
+                "source": "Tom’s Hardware",
+                "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Gemini进入Chrome自动调用已存技能：浏览器代理从问答走向执行",
+                "summary": "12月10日，Google宣布Gemini in Chrome可自动应用用户保存的AI技能，同时允许用户通过对话创建技能，并加入参考文件。浏览器内的AI能力由3项关键机制串成“创建—存储—执行”闭环。重点不再只是生成答案，而是跨网页执行持续任务，Chrome正借此把Gemini从助手升级为默认浏览器代理。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Instinct在WhatsApp撤场前推出独立应用并登陆Google消息：双渠道扩张",
+                "summary": "12月10日报道称，AI代理Instinct在WhatsApp移除相关服务前推出独立应用，并通过与Google合作登陆支持RCS的Messages服务。独立应用与Google消息构成2个用户入口，降低对单一平台政策的依赖。Instinct、Twin等创业公司同步寻找替代渠道，说明AI代理分发权正成为继模型能力之后的新竞争焦点。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Muse接入Adobe与HubSpot等平台：企业应用集成从数十个继续扩张",
+                "summary": "12月10日，企业AI平台Muse新增对Adobe、HubSpot等至少2个主流商业平台的连接，其既有集成已覆盖Shopify、Slack等数十款常用工具。此次扩张表明，企业代理的价值越来越取决于能否读取业务系统并直接执行营销、销售和内容流程，而非单轮对话质量。竞争门槛正从模型层转向权限管理与系统连接能力。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Anthropic上线Claude探索页：同事作品与公开Artifact均可检索",
+                "summary": "12月9日，Anthropic为Claude推出Explore页面，用户可发现同事创建的Artifact，同时平台增加了公开Artifact的精选入口。新页面把2类内容纳入统一发现体系，试图解决企业团队内部作品分散、难以复用的问题。对Claude而言，这是从个人对话工具走向组织级内容网络的重要一步，但权限隔离仍是落地前提。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Google推出AI代理minis并由Meta Muse进入Messenger：双平台争夺入口",
+                "summary": "12月9日，Google推出面向具体任务的AI代理“minis”，Meta则把Muse带入Messenger，把2家公司的代理产品同时推向大众通信入口。Google强调专用代理体系，Meta依靠既有社交网络扩大触达。AI助手竞争已从聊天应用内部功能升级为平台级入口之争，谁掌握默认分发与身份体系，谁就更可能控制用户代理关系。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "谷歌工程师因AI开发节奏辞职：14年任期后公开反对公司路线",
+                "summary": "12月10日报道称，谷歌工程师Jeff Klingner在Google任职14年后公开辞职，原因之一是公司以“鲁莽的速度”推进AI开发，并与其对Gemini建设方向的立场发生冲突。这不是普通人才流动，而是技术骨干对安全、节奏和公司治理的公开背书。高管之外的一线工程师也开始用离职表达抗议，将影响雇主吸引顶尖人才的品牌成本。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "Conduct获投后估值13.5亿美元：半年增长4.5倍押注遗留系统改造",
+                "summary": "由Palantir前员工创办的Conduct在新一轮融资后达到13.5亿美元估值，半年内估值增长4.5倍。公司聚焦AI驱动的企业软件现代化，瞄准现有编码工具未覆盖的遗留系统改造。资本仍在追逐AI编程的商业化外溢价值，但4.5倍涨幅也显著抬高交付预期，能否证明深度集成收入将决定后续融资空间。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "Valkai完成B轮融资估值15亿美元：AI制药获红杉与a16z加注",
+                "summary": "12月9日，AI药物发现初创公司Valkai宣布完成B轮融资，投后估值达到15亿美元，投资方包括红杉、Index和a16z，公司创始人Vignesh Rajendran年仅29岁。15亿美元估值显示头部资本仍愿意为AI制药的高失败率支付溢价，但项目周期长、验证成本高，资金能力之外还必须建立扎实的临床数据壁垒。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "World Mechanics获3000万美元种子轮：切入机器人生成模型可解释性",
+                "summary": "12月9日，AI研究实验室World Mechanics以3000万美元启动，目标是深入分析生成式模型如何理解物理世界，并为机器人系统提供可解释性工具。该方向试图补足机器人模型在空间、物理规律和行动后果上的验证缺口。3000万美元种子轮显示资本开始押注具身智能的基础工具层，而非仅投资通用模型与机器人本体。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "Sunflower获420万美元种子轮：用AI整理邮件并辅助回复",
+                "summary": "12月10日报道称，AI邮件应用Sunflower完成420万美元种子轮融资，产品定位是通过个性化信息整理减少收件箱噪音，并辅助用户撰写回复。420万美元虽低于头部模型公司融资规模，却反映AI应用融资正从通用助手转向邮件这一高频工作流。产品能否证明节省时间而非增加阅读负担，将决定用户留存和付费意愿。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Nscale暂停Anthropic数据中心建设：英伟达收缩成本冲击算力项目",
+                "summary": "12月10日报道称，Nscale暂停1座为Anthropic建设的数据中心，背景是英伟达进入更严格的成本控制阶段，项目建设节奏受到影响。该事件显示芯片供给紧张并未自动转化为所有算力运营商的确定收益，设备成本、电力合同和客户承诺之间的错配开始暴露。云厂商的扩张计划也将更依赖预订单质量。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "英伟达股价回吐黄仁勋获欢迎后全部涨幅：不到3周抹去利好",
+                "summary": "12月10日报道称，英伟达股价已几乎回吐黄仁勋于11月23日获得高规格欢迎后带来的全部涨幅，用时不到3周。市场从个人声望带来的短期提振，迅速转向审视芯片出口限制、供应分配和AI基础设施回报。英伟达仍掌握算力平台优势，但其估值已越来越依赖持续兑现，而非单一高管叙事。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "黄仁勋第三次赴国会作证：提出遏制AI芯片转移与走私方案",
+                "summary": "12月10日报道称，英伟达CEO黄仁勋在当月第3次赴国会作证，并提出防止AI芯片转移和走私的方案。频繁听证表明美国对高端芯片流向的关注已从单一出口限制，扩展到转售、租赁和第三方云算力渠道。芯片厂商若无法建立可追踪的交易与部署链，未来监管成本将继续上升，并可能限制商业模式。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "英伟达10-Q连发风险警告：出口合规与业务放缓冲击增长预期",
+                "summary": "英伟达最新10-Q文件集中披露多项业务风险，涉及出口合规、客户集中、供应链调整及AI需求变化等至少4类问题，并承认部分增长预期面临压力。10-Q中的风险清单显示，芯片性能领先已不足以覆盖政策与资本开支周期。对供应商和客户而言，交付承诺与地理合规必须成为采购模型中的硬约束。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "英伟达将黄仁勋年度薪酬降至1美元：治理象征转向业绩约束",
+                "summary": "12月9日，英伟达在收盘后提交的8-K文件中披露，CEO黄仁勋的年度薪酬将降至1美元，同时继续以股权等长期机制与公司价值绑定。1美元薪酬具有强烈治理象征意义，但在大型科技公司中更多是投资者沟通工具。真正的考验仍在于收入、利润和资本回报能否支撑其长期激励价值。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+            }
+        ]
+    },
+    {
         "date": "2026-12-10",
         "items": [
             {
@@ -3036,151 +3181,6 @@ const AI_NEWS_DATA = [
                 "summary": "多篇报道指出，AI数据中心建设正同时面临3类现实阻力：地方社区反对、审批许可延迟以及电网供电压力，部分项目甚至可能无法按计划落地。算力需求仍高速增长，但建设周期已不只取决于GPU供应。对云厂商和芯片公司而言，获得电力、地方政府支持和快速许可，正成为比芯片交付更稀缺的能力。",
                 "source": "MIT Technology Review / TechCrunch",
                 "url": "https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/"
-            }
-        ]
-    },
-    {
-        "date": "2026-11-11",
-        "items": [
-            {
-                "tag": "大额融资/IPO",
-                "title": "Anthropic IPO定价70至78美元，估值最高1.404万亿美元",
-                "summary": "Anthropic于11月10日将IPO发行价区间设为每股70至78美元，按上限计算估值达1.404万亿美元；若7位联合创始人各自套现约2.5亿美元，这可能成为史上规模最大的IPO之一。超常规估值既强化模型公司的融资能力，也将进一步抬高市场对收入增速和利润兑现的要求。",
-                "source": "TechCrunch AI / The Verge AI",
-                "url": "https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "纽约AI安全法生效，OpenAI与Anthropic进入新监管期",
-                "summary": "纽约州AI安全法于11月10日进入执行阶段，OpenAI、Anthropic等2家头部模型开发商将面对覆盖模型开发、部署与风险披露的新要求，监管重点由训练原则延伸至实际运营。对前沿模型公司而言，合规能力将与算力、融资和模型效果同等重要，行业不能再把安全治理留到发布后补做。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "佩洛西接班人推进AI监管，联邦规则进入关键博弈",
-                "summary": "据11月9日报道，佩洛西议席的继任者、加州州参议员Scott Wiener准备推动联邦AI监管，其此前已围绕先进模型风险提出限制性立法。人事变化意味着AI安全议题可能从州级试点进入国会博弈，但跨党派共识、联邦机构权限和企业合规成本仍将是三大变量。",
-                "source": "MIT Technology Review",
-                "url": "https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "澳大利亚将实施强制AI安全措施，谷歌警告监管过度",
-                "summary": "澳大利亚将自本周起实施强制AI安全措施，要求高风险系统强化治理、测试和事故信息报告，谷歌等企业则担忧网络监管边界过度扩张。制度将高风险模型的安全责任从自愿承诺变成法律义务，也为其他国家制定分级监管框架提供样本，但执行成本可能向中小企业传导。",
-                "source": "联合早报",
-                "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HN3ZtTTk5R25IMHhQZWJGMDJQek91Sk5WUUxwTzBZV3VuUTIzbmFTVklXbC1feG8tMVFKVFpEOGdRaGVub1ZlOGpVbUFaMVUwV2RSZXFObHgtdlU1aXhEZGMzMTIwZzJidFE?oc=5"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "谷歌发布Gemini 4 Carbon，智能体集群扩大公众开放",
-                "summary": "谷歌在11月10日前后向部分用户及公众开放Gemini 4 Carbon，新模型加入可协同执行任务的智能体“集群”能力，并非所有账户都能立即使用。第四代主力模型由封闭测试走向规模分发，显示竞争正从单次问答转向多智能体协作，开发者获取模型红利的同时也要重新评估工作流成本。",
-                "source": "The Verge AI / 爱范儿",
-                "url": "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Anthropic推出Claude会议与办公套件，会议直接转任务",
-                "summary": "Anthropic于11月10日推出Claude Meetings，可实时记录讨论、生成计划和时间线，并把会议内容直接转化为任务；其办公套件进一步覆盖团队协作场景。此次更新把Claude从独立聊天工具嵌入企业工作流，争夺的不只是模型使用时长，而是项目执行入口和任务闭环。",
-                "source": "TechCrunch AI / The Verge AI",
-                "url": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "OpenAI上线Business Agents，ChatGPT转向品牌服务入口",
-                "summary": "OpenAI于11月10日推出经过验证的Business Agents及新版商业档案，让用户可在ChatGPT中与代表品牌的智能体沟通，完成咨询、比较和服务衔接等任务。ChatGPT正进一步复制Google的发现与转化模式，品牌身份验证将成为信任关键，智能体渠道也可能重塑数字广告与客服入口。",
-                "source": "TechCrunch AI / The Verge AI",
-                "url": "https://techcrunch.com/2026/11/10/openai-rolls-out-new-business-profiles-making-chatgpt-just-a-little-bit-more-like-google/"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "Adobe在三款创意软件引入AI智能体，并推出MCP服务",
-                "summary": "Adobe在11月10日宣布为Photoshop、Premiere和Firefly加入多款AI智能体及创作工具，并推出支持外部智能体连接原型的MCP服务，覆盖抠除、编辑、生成和协作等流程。其战略正从AI功能插件转向智能体操作层，能否守住专业工作流和生态标准将比单项生成效果更重要。",
-                "source": "TechCrunch AI / The Verge AI",
-                "url": "https://techcrunch.com/2026/11/10/adobe-adds-more-ai-to-its-products-and-launches-an-mcp/"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "谷歌新增两款专用AI芯片，训练与机密计算加速",
-                "summary": "谷歌于11月10日扩充TPU产品线，发布2款面向机密模型训练等场景的新型专用芯片，以覆盖更复杂的AI基础设施需求。自研芯片数量增加表明谷歌正降低对通用GPU的单一依赖，云厂商的竞争已从模型能力延伸到算力成本、隐私计算和供应链控制。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/10/google-broadens-its-ai-hardware-portfolio-with-two-new-specialized-chips/"
-            },
-            {
-                "tag": "行业格局",
-                "title": "Oura斥资6.25亿美元收购Counsel Health，押注AI初级医疗",
-                "summary": "可穿戴设备公司Oura同意以6.25亿美元收购AI原生初级医疗公司Counsel Health，交易发生在其最高22亿美元IPO计划被无限期推迟数周之后。此次并购把睡眠与健康数据、连续监测设备和AI诊疗连接起来，但医疗责任与数据合规仍是规模化落地的硬约束。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/10/oura-to-acquire-ai-native-primary-care-startup-counsel-health-for-625m/"
-            },
-            {
-                "tag": "行业格局",
-                "title": "黄仁勋被曝与疑似中国间谍往来，AI芯片地缘风险升级",
-                "summary": "围绕英伟达CEO黄仁勋与一名疑似中国间谍的关系，多篇报道披露相关商业往来至少可追溯至6个月前，黄仁勋据称在2025年10月事件曝光后聘请公关机构处理。争议尚不等同于违法结论，但把个人关系与先进芯片、算力出口管制绑定，可能放大美国监管和供应链审查风险。",
-                "source": "TechCrunch AI / The Verge AI",
-                "url": "https://techcrunch.com/2026/11/10/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Ring发布家庭安防无人机与企业机器人，亚马逊扩张机器人版图",
-                "summary": "亚马逊旗下Ring于11月10日发布1款室内安防无人机和1款面向企业巡逻的轮式机器人，将AI视觉识别延伸至家庭及商业空间。两类设备补齐固定摄像头之外的移动监测能力，但飞行安全、隐私告知和误报责任将决定其能否从高端试点进入大规模家庭市场。",
-                "source": "TechCrunch AI / The Verge AI",
-                "url": "https://techcrunch.com/2026/11/10/ring-known-for-its-doorbell-cameras-launches-a-home-security-drone-and-an-enterprise-security-robot/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Meta AI智能体Muse登陆两大智能手表系统",
-                "summary": "Meta于11月10日将AI智能体Muse扩展至Apple Watch和Android Wear OS，用户可通过语音通话、短信或听写与其互动，覆盖2类主流可穿戴系统。智能手表借此从通知显示终端转向持续AI交互入口，但电池、隐私和跨平台体验仍限制其作为独立代理入口的潜力。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/10/metas-ai-agent-muse-lands-on-apple-watch-and-wear-os/"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "PSI用未发布模型攻克量子计算问题，AI科研商业化提速",
-                "summary": "科研机构Parallax Scientific Intelligence于11月10日披露，其曾使用1款尚未发布的Anthropic模型回答量子计算领域的基础问题，并尝试把AI驱动科学发现转化为商业服务。前沿模型进入闭门科研可缩短验证周期，但成果复现、实验成本和模型供应稳定性决定其商业价值。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/10/psi-is-trying-to-make-a-business-out-of-ai-driven-scientific-discovery/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "eBay封锁第三方AI智能体，代理购物遭遇平台反弹",
-                "summary": "eBay近期屏蔽包括Meta Muse在内的第三方AI智能体访问平台，阻止其自动浏览和执行购物任务，成为代理式电商落地过程中的1个明显阻力。平台既担心流量、转化和责任归属被重新分配，也不愿让外部智能体绕过广告与风控体系，代理购物需要新的授权标准。",
-                "source": "The Verge AI",
-                "url": "https://www.theverge.com/tech/1030838/ebay-ai-agents-meta-muse-agentic-shopping"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "Hugging Face警告网络攻击收紧开源模型生态安全边界",
-                "summary": "Hugging Face高管Irene Solaiman于11月10日警告，针对开放AI平台的网络攻击持续增加，可能迫使平台加强模型仓库、供应链和开发者账户安全，开放生态因此面临3类治理收紧。安全措施能降低恶意模型与凭证泄露风险，但若缺少稳定标准，也可能削弱开源模型的分发效率和创业门槛优势。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/10/cyberattacks-threaten-to-make-open-source-ai-a-little-less-open-hugging-face-exec-warns/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Otter AI新增27种语言，跨语言会议跟进覆盖30余种",
-                "summary": "Otter AI于11月9日新增27种语言支持，并预告可在会议参与者切换语言时持续追踪内容，使整体覆盖达到30余种语言。实时转写产品正由单一语言记录工具升级为多语种协作基础设施，企业采用价值提升的同时，术语准确率和跨境数据合规将决定续费率。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/09/otter-ai-can-now-follow-conversations-across-30-languages/"
-            },
-            {
-                "tag": "行业格局",
-                "title": "OpenAI收购旅行创业公司Odessia，搜索入口争夺延伸至出行",
-                "summary": "OpenAI于11月10日收购由Sonder创始人Francis Davidson创办的旅行创业公司Odessia，交易金额尚未披露，具体整合方案也未公布。收购表明ChatGPT正从通用问答向旅行规划与预订入口推进，但实时价格、库存和责任归属仍是其商业化必须跨越的3道门槛。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/10/openai-acquires-odessia-travel-startup-created-by-sonder-founder/"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "数据中心反弹核心指向电力，AI扩张成本与社区冲突加剧",
-                "summary": "MIT Technology Review在11月9日的分析指出，围绕AI数据中心的反对情绪主要源于电力供应、电网升级和社区成本，而非单一技术问题，冲突至少涉及企业、电网与居民3方。AI算力扩张已从芯片采购变成基础设施政治，项目选址、长期电力合同和成本分担将成为开发者的新能力。",
-                "source": "MIT Technology Review",
-                "url": "https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Spotify AI DJ新增声线人格与少聊天选项，重做消费入口",
-                "summary": "Spotify于11月10日为Premium用户的AI DJ增加更多声线、人格风格及减少闲聊选项，提供至少3类个性化控制，并可关闭语音评论。该调整承认生成式AI产品过度打扰会损害留存，AI消费应用的核心竞争正从模型效果转向频率控制和用户心理舒适度。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/10/spotifys-ai-dj-gets-new-voices-personalities-and-an-option-for-less-chatter/"
             }
         ]
     }
