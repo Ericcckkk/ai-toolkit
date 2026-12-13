@@ -2,6 +2,151 @@
 // 每天 20 条，按重要性排序：政策监管 > 应用落地 > 重要产品发布 > 行业格局变动 > 大额融资/IPO > 技术突破 > 研究报告
 const AI_NEWS_DATA = [
     {
+        "date": "2026-12-13",
+        "items": [
+            {
+                "tag": "政策监管",
+                "title": "OpenAI与Anthropic安全旧将游说立法，前沿模型开发或迎约束",
+                "summary": "12月12日，据TechCrunch报道，两家实验室的离职安全人员正在推动美国立法，以放缓前沿AI研发，并以安全风险为由游说约束昔日雇主。消息涉及OpenAI和Anthropic共2家公司，显示内部批评正转化为外部政策压力。对企业而言，安全承诺将首次接受立法者而非仅由实验室自证。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "OpenAI营收增长明显降速，11月多数收入目标未完成",
+                "summary": "OpenAI据报在11月大幅落后收入目标，未完成当月多数营收指标，显示高速扩张阶段正遭遇商业化阻力。尽管公司仍掌握领先的消费者与企业AI入口，但收入兑现速度已成为投资者判断下一轮融资及估值的关键变量。对从业者而言，模型能力领先并不自动转化为收入，付费场景和留存数据才是护城河。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "Google疑似暂停与Mercor合作，标注业务涉华争议再受审视",
+                "summary": "12月12日，据TechCrunch报道，Google可能已暂停与数据标注初创公司Mercor的工作，该决定与Mercor被指在中国开展业务的争议无明显关联。暂停合作形成2条并行线索：一家科技巨头收紧AI供应链，另一家标注平台面临跨境合规压力。数据标注虽处于模型链条末端，却已成为决定训练效率与监管风险的关键节点。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "谷歌工程师任职14年后辞职，公开质疑AI开发节奏",
+                "summary": "12月10日，据TechCrunch报道，谷歌工程师Jeff Klingner在Google工作14年后公开辞职，原因之一是公司以“ reckless pace”推进AI开发，并与其对AI构建方式的立场存在冲突。离职将第15年employees的个体选择转化为对前沿研发速度的公开质疑。对从业者而言，AI人才争夺正从薪资激励扩展到价值观认同与治理理念。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "彭博专题剖析AI实验室崛起，企业权力正逼近政府与教会",
+                "summary": "12月11日，彭博发布专题，将AI实验室日益集中的资源与权力，同政府和教会等传统机构进行比较。报道覆盖至少2类权力来源，指出模型、算力、数据和分发渠道正加速向少数平台集中。若这种趋势持续，AI企业将不只是技术供应商，而可能成为设定公共议程的新型规则制定者，其治理边界值得持续追踪。",
+                "source": "彭博",
+                "url": "https://www.bloomberg.com/news/articles/2026-12-11/how-ai-labs-are-amassing-power-once-held-by-governments"
+            },
+            {
+                "tag": "政策监管",
+                "title": "Meta拟封禁第三方AI代理，Instinct与Twin被迫另寻入口",
+                "summary": "12月10日至12月，Meta被曝将禁止第三方AI代理接入WhatsApp，Instinct因此提前推出独立应用，另有AI代理创业公司Twin也面临相同限制。至少2家初创公司被迫调整分发渠道，说明超级应用掌握用户关系后，AI代理入口将面临平台级治理。对创业者而言，依赖单一社交平台已从增长捷径变成结构性风险。",
+                "source": "MediaPost / TechCrunch",
+                "url": "https://www.techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+            },
+            {
+                "tag": "技术突破",
+                "title": "OpenAI反驳Anthropic证明主张，数学推理可信度再陷争论",
+                "summary": "《科学美国人》12月报道，OpenAI公开质疑Anthropic有关数学证明的主张，引发两家头部实验室之间的1场方法论冲突。争议焦点不只是单一答案，而是AI系统在复杂推理任务上的验证、归因与可复现性。数学能力被视为通往可靠科研智能的试金石，若评测标准不能统一，模型在专业领域的排行榜可信度将持续下降。",
+                "source": "Scientific American",
+                "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/"
+            },
+            {
+                "tag": "技术突破",
+                "title": "哈佛高阶数学课程新增难题，主流AI模型仍无法求解",
+                "summary": "《华尔街日报》12日报道，哈佛大学一门高阶数学课程新增1道当前AI无法解决的证明题，将模型能力与顶尖数学教育标准直接对照。题目并非简单扩大计算规模，而是要求模型完成此前未被可靠解决的新推理，这暴露了当前系统在开放问题上的短板。对实验室而言，下一阶段竞争将从刷题数量转向证明新结论与建立可信验证链。",
+                "source": "The Wall Street Journal",
+                "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Gemini进入Chrome技能系统，可自动调用已保存AI工作流",
+                "summary": "12月10日，据TechCrunch报道，谷歌为Chrome中的Gemini增加技能保存与自动执行能力。用户现在可让浏览器自动应用既有技能，通过对话创建新技能，并为技能附加参考文件，形成至少3类核心操作。此次升级把Gemini从问答入口推进至流程执行层，浏览器工作流有望成为AI代理争夺用户时长的新主战场。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "数据中心热泵公司Karman融资3.2亿美元，10兆瓦机组替代5台冷机",
+                "summary": "12月11日，据TechCrunch报道，受SpaceX工程实践启发的数据中心热泵公司Karman完成3.2亿美元融资。其HPU系统可搬运10兆瓦热量，并宣称能替代5台传统冷机，为高密度AI算力设施降温。随着机柜功率持续上升，冷却正由配套工程变成算力扩张瓶颈，液冷与余热利用赛道将继续吸金。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "Conduct估值半年升至13.5亿美元，押注AI编码工具遗漏层",
+                "summary": "12月10日，据TechCrunch报道，由Palantir前员工创办的Conduct估值达到13.5亿美元，不到6个月增长4.5倍，资本押注的是AI编码工具尚未覆盖的软件现代化需求。高速估值变化表明投资逻辑正从通用代码生成转向遗留系统迁移、验证及行业流程。对创业者而言，避开基础编程红海、服务高价值遗留资产更具资本吸引力。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "最多3.03亿股Anthropic股票将上市流通，资本关注估值兑现",
+                "summary": "12月，Runtime Wire报道，最多3.03亿股Anthropic股份将于周二进入市场流通。该规模可能显著扩大早期投资者及员工持股的二级市场供给，并对股价、估值锚和投资者结构形成压力。对行业而言，AI实验室首次进入公开市场定价阶段后，增长预期与流动性波动将共同成为公司治理变量。",
+                "source": "Runtime Wire",
+                "url": "https://runtimewire.com/article/up-to-303-million-anthropic-shares-can-hit-the-market-tuesday"
+            },
+            {
+                "tag": "政策监管",
+                "title": "美国探索“软国有化”AI，3类个人风险阻碍公共化路径",
+                "summary": "12月11日，据TechCrunch报道，美国官员正探索AI领域的“软国有化”，但外国公民身份、药物使用及非常规生活方式等至少3类个人风险，可能妨碍公共机构采用相关人才或资产。此举折射政府希望获得战略算力主导权，又担忧私营实验室掌握关键资源。AI国有化不会只取决于技术所有权，还取决于人才治理与安全审查机制。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "英伟达10-Q暴露出口与业务风险，黄仁勋三度赴国会作证",
+                "summary": "12月9日至10日，英伟达最新10-Q文件集中披露出口合规及多项经营风险，股价也基本回吐黄仁勋11月23日国会获欢迎后的全部涨幅；黄仁勋本月第3次赴国会作证，核心议题是阻止高端芯片被转移销售。监管与市场压力同步上升，说明算力龙头的增长风险正从供给端转向政策端和渠道治理。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Nscale暂停一座Anthropic数据中心建设，英伟达降本周期外溢",
+                "summary": "12月10日，据TechCrunch报道，Nscale暂停1座为Anthropic建设的数据中心，原因指向英伟达新阶段的成本约束与预算紧缩。大型模型公司原定的高耗能算力扩张因此出现项目级调整，说明芯片供应并非唯一瓶颈，电力、融资和设备效率同样影响部署节奏。对AI基础设施公司而言，订单增长与可盈利交付正在分离。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "22款美军审核软件被发现含中国代码，空军收紧平台依赖",
+                "summary": "12月，据IBTimes报道，一项审查发现22款经过安全审核的美国军事软件包含中国代码，空军已因此限制Platform One平台使用。问题表明，即便软件经过军方认证，供应链依赖仍可能在审核后被重新写入。AI驱动的软件更新提高开发效率的同时，也放大了来源追踪、代码溯源和持续审计的重要性。",
+                "source": "IBTimes",
+                "url": "https://www.ibtimes.com/air-force-restricts-platform-one-over-code-dependencies-3810786"
+            },
+            {
+                "tag": "技术突破",
+                "title": "AI代理破解HDMI 2.x加密，影响范围覆盖最多303款设备",
+                "summary": "12月，Tom’s Hardware报道，一个AI代理从显示器固件中提取私钥，破解HDMI 2.x视频加密，并截获、解密4K Netflix视频密钥；漏洞可能影响最多303款设备。事件显示自主代理已能串联固件逆向、密钥提取与视频解密。对安全团队而言，AI既能加速漏洞发现，也会同步降低硬件内容保护的实施成本。",
+                "source": "Tom’s Hardware",
+                "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Muse接入Adobe与HubSpot，企业AI集成扩展至数十个平台",
+                "summary": "12月10日，据TechCrunch报道，企业AI平台Muse新增Adobe、HubSpot等至少2个主流业务平台连接，并已覆盖包括Shopify、Slack在内的数十款常用应用。此次扩展把Muse从独立内容工具推向跨系统工作流入口，核心竞争点转向能否安全调用企业数据。模型能力趋于同质后，连接器覆盖与权限治理将成为企业AI产品的主要壁垒。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Instinct携RCS进入Google Messages，AI代理再拓双渠道分发",
+                "summary": "12月10日，据TechCrunch报道，Instinct与Google达成合作，通过支持RCS的Google Messages提供AI助手服务；此前该公司已推出独立应用，形成2条主要分发渠道。跨平台部署可降低WhatsApp封禁第三方代理造成的冲击，也反映AI代理正在从独立应用转向系统级通信入口。获客成本下降的同时，平台依赖风险仍未消失。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Sunflower获420万美元种子轮，以AI重构邮件收件箱管理",
+                "summary": "12月10日，据TechCrunch报道，AI邮件应用Sunflower完成420万美元种子轮融资，产品定位是通过个性化排序、减少信息噪音并辅助回复，让收件箱更安静。该轮规模虽小，却瞄准高频通信入口和明确的付费痛点。对创业者而言，AI应用不必争夺通用助手市场，聚焦单一日常流程也可能建立稳定的订阅收入。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+            }
+        ]
+    },
+    {
         "date": "2026-12-12",
         "items": [
             {
