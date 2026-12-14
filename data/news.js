@@ -2,6 +2,151 @@
 // 每天 20 条，按重要性排序：政策监管 > 应用落地 > 重要产品发布 > 行业格局变动 > 大额融资/IPO > 技术突破 > 研究报告
 const AI_NEWS_DATA = [
     {
+        "date": "2026-12-14",
+        "items": [
+            {
+                "tag": "政策监管",
+                "title": "沃伦将任参议院银行委员会主席，拟借新职位收紧AI监管",
+                "summary": "美国参议员伊丽莎白·沃伦即将出任参议院银行委员会主席，并准备动用该席位加强对AI产业的监管，重点审视金融风险、算力基础设施及大型科技公司。凭借1个关键委员会职位，她将把AI议题从技术伦理推向资本监管，意味着模型开发商将面对更具体的国会审查。",
+                "source": "The Verge",
+                "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+            },
+            {
+                "tag": "政策监管",
+                "title": "前OpenAI与Anthropic安全员工转向游说立法，呼吁减缓前沿模型研发",
+                "summary": "来自OpenAI和Anthropic的2名前安全员工正转向立法机构游说，要求通过新法规减缓前沿AI模型开发，担忧企业以商业竞争为由忽视安全评估。内部安全人员转化为政策推动者，显示出行业顶级人才流动正在改变监管联盟，也让前沿训练规模面临更直接的公共约束。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "闲鱼规范AI商品与服务交易，六类主体被列为重点治理对象",
+                "summary": "闲鱼发布AI商品及服务交易规范，将6类经营主体列为重点治理对象，覆盖AI生成内容、数字人、模型服务及相关账号交易。平台从单纯下架违规商品转向交易全链路治理，意味着AI商业化将面对更明确的准入、标识和责任边界，低成本灰产空间将被进一步压缩。",
+                "source": "三易生活",
+                "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaWHFCcnZpWmpRR003c0JndjVUbjZiZS1oNlVZYXJadW80SWV3RjVFZWN0dENJb2twRnJzYzROd3BvTnpPeE4zc1dTWExNVjg2U3JQeDVRb0xCV203bXl6SmplM2Z2TDBK?oc=5"
+            },
+            {
+                "tag": "政策监管",
+                "title": "Chamberlain撤回永久数据授权条款，改为用户主动选择加入",
+                "summary": "智能门禁厂商Chamberlain在舆论压力下于12月10日修订服务条款，不再宣称拥有用户数据的永久许可，改为由用户主动选择是否授权数据用于AI训练或知识产权利用。此次调整回应了智能设备默认抓取、长期留存并训练模型的争议，硬件厂商的隐私条款将接受更严格审视。",
+                "source": "The Verge",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "OpenAI发布GPT-6.3 Astra，原生理解音视频并提升效率",
+                "summary": "OpenAI开始推出GPT-6.3 Astra，公司称这款新一代旗舰模型可原生感知音频与视频，并采用更高效的推理方式。多模态能力从附加工具转向模型底层，意味着AI应用可直接处理连续媒体内容，视频理解、创作和企业工作流将成为下一轮产品竞争的核心战场。",
+                "source": "The Verge",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+            },
+            {
+                "tag": "行业格局",
+                "title": "OpenAI被曝11月营收大幅低于目标，新模型投入形成压力",
+                "summary": "OpenAI在11月未完成大部分营收目标，据报道整体收入增长明显放缓，反映企业AI支出与模型调用增长面临兑现压力。营收增速一旦落后于算力和训练投入，OpenAI将被迫重新平衡订阅、API及企业合同收入，大模型竞争正从单纯追求能力转向现金流效率。",
+                "source": "TechCrunch / 华尔街日报中文网",
+                "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Gemini进入Chrome自动调用技能，用户可对话创建AI技能",
+                "summary": "Google为Chrome中的Gemini加入3项自动化能力：自动调用已保存技能、对话式创建技能，以及为技能附加参考文件。浏览器开始把生成式AI从问答入口升级为可配置的工作流执行层，用户不必逐次重复指令，浏览器厂商对AI助手入口的控制权也进一步增强。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "Google SynthID Detector新增C2PA凭证识别，扩展AI内容溯源",
+                "summary": "Google为SynthID Detector加入C2PA内容凭证检测，形成SynthID水印与C2PA元数据2条验证路径，可标记更多AI生成或AI编辑的图片及视频。来源证明正从单一水印转向多层互证，但不同平台采用标准不一，检测覆盖率与误判责任仍取决于生态整合深度。",
+                "source": "The Verge",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+            },
+            {
+                "tag": "行业格局",
+                "title": "苹果或于2027年推出智能眼镜，以iPhone发布20周年迎产品高潮",
+                "summary": "苹果据报计划在2027年借iPhone问世20周年之际集中推出多款新iPhone，并可能启动智能眼镜产品。硬件节奏从单一旗舰周期转向多品类协同，若智能眼镜如期落地，苹果将重新争夺可穿戴入口，不过目前产品数量、定价与功能仍属供应链预期。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "苹果HomeView 27.3升级，接入ChatGPT、Gemini与Claude助手",
+                "summary": "苹果为HomeView推出27.3版本更新，允许用户直接与ChatGPT、Gemini和Claude等3类第三方AI助手对话，把生成式AI引入智能家居控制场景。开放多模型接口有助于扩大家庭设备使用频率，但关键仍取决于助手能否跨设备联动并安全执行真实家居操作。",
+                "source": "The Verge",
+                "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Instinct智能体扩展至自有应用与Google Messages双通道",
+                "summary": "AI代理Instinct在WhatsApp相关服务移除前推出自有应用，并通过Google Messages的RCS支持扩大触达，形成2个主要交互入口。独立应用降低对超级应用平台的依赖，RCS则提供无需额外安装的触达方式，AI代理商业化的渠道控制权竞争正在加速。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Muse接入Adobe、HubSpot等3类平台，扩展企业工作流覆盖",
+                "summary": "Muse新增Adobe、HubSpot等3个企业平台连接，同时保留与Shopify、Slack等数十款应用的既有集成。AI助手由通用对话工具向跨软件操作层延伸，企业采购重点将从模型能力转向连接器数量、权限治理和数据闭环，实施能力成为新的产品壁垒。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "黄仁勋第三次国会作证，披露阻止英伟达芯片转运方案",
+                "summary": "英伟达CEO黄仁勋在1个月内第3次赴国会作证，说明如何阻止先进芯片被转运或违规流向受限市场。芯片流向已成为算力、出口管制与国家安全博弈的核心，政策追踪正在深入企业级物流和供应链，GPU厂商也将承担更严格的销售审查责任。",
+                "source": "TechCrunch / MIT Technology Review",
+                "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "数据中心热泵公司Karman融资3.2亿美元，押注10兆瓦级液冷方案",
+                "summary": "Karman完成3.2亿美元融资，其HPU热泵可输送10兆瓦热量，替代5台传统冷水机组，并宣称能降低10%的能耗。AI数据中心正在把散热从配套环节升级为核心成本项，此类融资说明液冷与能源效率已成长为独立基础设施赛道，而非简单的服务器附属市场。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "Anthropic调查49万余用户，AI安全成为Claude用户首要诉求",
+                "summary": "Anthropic向490074名Claude及Claude Code用户发起调查，收集AI对生活的影响以及用户对产品的期待结果显示，安全是首要诉求。大样本反馈显示用户对前沿模型的信任仍取决于可控、透明和风险治理，企业级采用不会只由基准成绩驱动，安全承诺正成为留存指标。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+            },
+            {
+                "tag": "技术突破",
+                "title": "研究人员用俄罗斯方块等游戏干扰AI网络攻击",
+                "summary": "安全公司Tracebit在实验中利用俄罗斯方块等电子游戏，分散了执行网络攻击任务的AI代理注意力，部分攻击因此被成功阻断。该方法利用1种认知干扰机制对抗自动化攻击，成本远低于直接修补漏洞，但适用范围和稳定性仍需在真实攻防环境中验证。",
+                "source": "TechCrunch / The Verge",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "AI加速渗透IVF胚胎选择流程，实际临床获益仍缺乏证据",
+                "summary": "AI正被用于IVF流程中的医生对话转录、胚胎分析等至少2类场景，但医疗界尚不能确认其是否真正改善妊娠结局。高风险生殖决策对可解释性和临床验证提出更高要求，AI若缺少长期对照数据，短期效率提升并不足以转化为患者获益。",
+                "source": "MIT Technology Review",
+                "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "药企以每小时500美元招募医生，制作AI分身开展市场研究",
+                "summary": "药企正以每小时500美元的报酬邀请医生创建可用于市场研究的AI分身，相关服务费用基础可达数十亿美元量级。高价数字分身可放大医生洞察并降低调研成本，但授权边界、表达偏差和患者隐私风险也更突出，医疗身份数字化需要明确商业使用规则。",
+                "source": "MIT Technology Review",
+                "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "腾讯云TokenHub加速出海，将新增6个海外服务节点",
+                "summary": "腾讯云TokenHub宣布将新增6个海外服务节点，以提升大模型API及开发平台的全球接入能力。中国云厂商正从模型输出转向标准化Token服务，海外节点数量成为延迟、合规和生态扩张的基础指标，但能否形成开发者黏性仍取决于价格与工具链成熟度。",
+                "source": "人工智能",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11WEdlTmlJNFZ4d3Q0VmpMVDZLVGhvQVI0Z0lEMjhpLUFsSm5QdmEzS3hfTms5NU9ibnZCMEJncFJianI1OERKYk9nMW9aMENGd0E?oc=5"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "OpenAI环境披露转向局部指标，数据中心真实资源消耗仍不透明",
+                "summary": "OpenAI披露环境影响时采用芝麻粒和电视观看秒数等2种局部计量单位，未能完整呈现数据中心对电力与水资源的真实压力。数字影响指标便于企业对外沟通，但会淡化基础设施成本，规模效应、区域用水及电网约束应由可核验的绝对数据披露。",
+                "source": "The Verge",
+                "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+            }
+        ]
+    },
+    {
         "date": "2026-12-13",
         "items": [
             {
@@ -3181,151 +3326,6 @@ const AI_NEWS_DATA = [
                 "summary": "韩国媒体11月15日报道，1名税务会计资格考试最高分者承认使用AI完成考试相关作答，事件把生成式工具对职业资格认证的冲击再次推到台前。即使只有榜首个案，也可能促使考试机构增加监考、行为审计和题目随机化。职业考试若仍主要考知识记忆，将越来越难证明持证人的真实执业能力。",
                 "source": "The Chosun Daily",
                 "url": "https://www.chosun.com/english/national-en/2026/11/15/3AYAGNRWENBAJISSMVP6HZQZ3E/"
-            }
-        ]
-    },
-    {
-        "date": "2026-11-14",
-        "items": [
-            {
-                "tag": "政策监管",
-                "title": "美国国会启动英伟达调查，黄仁勋同意作证并面临两项调查",
-                "summary": "11月12日，美国民主党议员启动对英伟达中国销售及其与特朗普政府往来的调查，并致函质疑黄仁勋的安排；黄仁勋随后同意赴国会作证，这已是第2项相关调查。事件把商业芯片出口与国家安全交易推向正式问责，芯片合规不再只是技术议题。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "联合航空封禁AI代理订票，航空公司以网络安全为由限制自动化",
-                "summary": "11月12日，联合航空宣布禁止客户使用AI代理预订机票及管理已有预订，理由是此类自动化操作存在网络安全和账户控制风险。这不是对AI应用的全面否定，而是限定高风险交易必须由用户亲自确认，代理经济将面临首类规模化行业准入规则。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "英伟达私下确认可追踪出口芯片，议员获技术可行性承诺",
-                "summary": "11月12日，英伟达代表私下向1名伊利诺伊州众议员确认，追踪受出口管制芯片在技术上可行，以回应行业对芯片序列追踪方案复杂度的质疑。内部表态尚未转化为公开部署，政策价值在于为海关执法提供依据，但也可能增加合法用户的合规成本。",
-                "source": "MIT Technology Review",
-                "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "中国顶尖模型依赖禁售英伟达芯片，研究揭示出口管制漏洞",
-                "summary": "11月13日公布的一项研究称，中国部分最先进的AI模型曾使用受到美国出口限制的英伟达芯片训练，显示管制落地与最终算力来源之间存在时间差和交易漏洞。结果将迫使政策制定者从单纯限制芯片出货，转向追踪服务器、云计算网络和采购链条。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Muse向美国商家开放AI外呼，代理电话能力改为付费服务",
-                "summary": "11月12日，Muse开始允许AI代表用户致电美国企业，但这项新增外呼能力采取付费模式，而非免费进入其代理工具链。产品把语音代理从内部演示推进到真实商业联络场景，也把接通率、授权边界和呼叫成本变成服务商必须解决的核心指标。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Nectar推出品牌营销代理，覆盖创作者发现、联络与合作3类流程",
-                "summary": "11月12日，Nectar发布面向品牌的1款AI代理，可自动完成创作者发现、联络沟通和合作管理等3类工作，将影响者营销从人工检索转向持续运营。代理能否替代判断质量与品牌安全，仍取决于数据覆盖和错误触达责任，行业价值大于短期替代人数。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/12/nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brands/"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "谷歌推出Gemini 4 Hydrogen，复杂搜索与开发工具同步升级",
-                "summary": "11月12日，谷歌将Gemini 4 Hydrogen接入Search AI Mode，用于理解包含多重约束和上下文关联的复杂问题，并同步更新免费开发工具。此次升级以模型版本4为核心抓手，但素材未披露基准分数，搜索效果能否真正提升仍要取决于后续用户测试与引用准确率。",
-                "source": "The Verge AI / TechCrunch AI",
-                "url": "https://www.theverge.com/ai-artificial-intelligence/1032505/google-search-ai-mode-gemini-4-hydrogen"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "ChatGPT Wallet开放代理支付，OpenAI补齐智能体交易闭环",
-                "summary": "11月13日，OpenAI推出1款ChatGPT Wallet，允许Dots智能体代表用户挑选商品并完成结账，首批向美国Pro订阅用户限量开放。钱包层把模型从提供建议推进到执行交易，但代理型支付也将资金授权、退款责任和误操作保护推到产品核心。",
-                "source": "The Verge AI / TechCrunch AI",
-                "url": "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "Claude推出Duet协作智能体，主打边工作边辅助与任务执行",
-                "summary": "11月13日，Anthropic公开测试Claude Duet，这1款智能体可在用户工作时主动协助整理信息、撰写内容和执行任务。产品体现交互范式从聊天窗口转向实时协作，但频繁提示和主动介入也可能打断注意力，效率提升取决于代理能否准确判断介入时机。",
-                "source": "The Verge AI",
-                "url": "https://www.theverge.com/ai-artificial-intelligence/1032518/claude-duet-ai-agent-hands-on"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "亚马逊筹划全球商品数据索引，AI购物搜索争夺上游入口",
-                "summary": "11月13日报道称，亚马逊计划建设覆盖全网商品的1个数据图谱，把各类电商和非亚马逊零售商品纳入统一索引，供AI搜索与购物发现使用。此举意在把亚马逊从交易平台升级为商品数据入口，但数据授权、实时价格和商家竞争将成为规模化障碍。",
-                "source": "The Verge AI",
-                "url": "https://www.theverge.com/tech/1033697/amazon-world-product-graph-ai-search"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "百度发布大模型交易平台词元所，首月日均调用超7000亿词元",
-                "summary": "11月13日，百度发布大模型交易平台“词元所”，主打验真与征信2项能力，首月日均调用量超过7000亿词元。平台试图把模型调用从价格竞争转向质量可核验、供应商可追踪的批发市场，行业将更关注交易标准而非单纯降价。",
-                "source": "电子工程专辑EE Times China / 智慧城市行业分析",
-                "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyM055Q1pWTld2Z0EyNkdOTFhXdmtIcTlkOGFHa1NZYkNHTXpnR3FPdTN0OTczbWlmMDhqdXZad3NzbzBoSDFrRHhlWGhwNnZYTUpB?oc=5"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "大晓发布ACE-CaP-0，具身模型任务探索从小时级降至分钟级",
-                "summary": "11月12日，大晓发布具身模型ACE-CaP-0，将机器人任务从探索、验证到执行的时间由数小时压缩至分钟级，并面向通用模型提供操作能力底座。效率提升决定具身智能能否进入真实生产环境，但泛化稳定性与硬件成本仍需经过大规模部署验证。",
-                "source": "雷峰网",
-                "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VRzY5R3gwSDlwdnM0VzJ2NC1zaFlzM2Rna2Rid0prMldfVEVrSXNNS1BPQW9oYVRtNmFWZ0s5SFBpUlRHZkpfSllOTy1WZkl0TGVhYV84TlJvQ0l2VWZKUjlpYU9ZRzQ?oc=5"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "腾讯混元推出Hy Realtime语音模型，交互延伸至唱歌与任务执行",
-                "summary": "11月13日报道，腾讯混元发布1款Hy Realtime语音模型，使AI可在实时对话中进一步完成歌唱和任务执行，并接入混元产品体系。实时语音正从“能说”转向“边听边做”，但低延迟、打断处理和复杂环境识别决定其能否成为大众应用入口。",
-                "source": "驱动之家",
-                "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxE9FTS0wNmFlSUhVZ0prMFhMbmhVNzdoQ1prRkVhbkdyMlkxTmVuQ3pELVBqUmQ1VHVOMnZ4eVYyaHV3NnVSNnBtdkNreGlXcS1tVmJfbFgzSlk?oc=5"
-            },
-            {
-                "tag": "行业格局",
-                "title": "英伟达CEO黄仁勋离职，数百亿美元AI生态布局面临重估",
-                "summary": "11月13日报道称，黄仁勋离开英伟达后，创业公司和风投机构开始重新评估由其主导的数百亿美元AI创业投资。芯片、模型与初创企业原本围绕同一技术领袖形成的资本网络将被打散，英伟达下一阶段更依赖组织和资本市场的制度化能力。",
-                "source": "TechCrunch AI / The Verge AI",
-                "url": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/"
-            },
-            {
-                "tag": "行业格局",
-                "title": "英伟达开源支持生变，Hugging Face承诺继续押注开放生态",
-                "summary": "11月12日，黄仁勋离职后，英伟达对开放AI的支持前景引发担忧，Hugging Face首席执行官则承诺继续投入开放模型生态。相关争议还牵涉英伟达约12亿美元的Hugging Face收购安排，开源战略若无稳定治理支持，资本收购并不等于生态承诺。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/12/hugging-face-ceo-vows-to-keep-fighting-for-open-source-ai-after-jensen-huangs-exit/"
-            },
-            {
-                "tag": "大额融资/IPO",
-                "title": "LangChain估值升至30亿美元，智能体平台客户达到7000家",
-                "summary": "11月13日，AI代理初创公司LangChain估值达到30亿美元，并称其模型无关的智能体管理平台LangSmith已服务7000家客户。公司不直接绑定单一模型，以托管和观测层切入企业工作流，这反映资本正从基础模型转向跨模型应用基础设施。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/"
-            },
-            {
-                "tag": "大额融资/IPO",
-                "title": "Nebius拟投入400亿美元扩张AI基础设施，以预付款和贷款筹资",
-                "summary": "11月12日，Nebius计划投入400亿美元扩张AI基础设施，并尝试通过客户预付款和贷款组合筹资，以验证“新云”重资产模式。巨额资本开支反映算力供给仍稀缺，但融资成本、交付延迟和客户集中度将决定其能否复制云巨头路径。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/12/nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending/"
-            },
-            {
-                "tag": "大额融资/IPO",
-                "title": "软银预购燃气轮机损失超30亿美元，AI数据中心能源瓶颈加剧",
-                "summary": "11月12日报道，软银为满足AI数据中心电力需求而预购燃气轮机，相关交易造成超过30亿美元损失。案例表明模型扩张已从GPU采购传导至发电设备，电力和天然气供应链正成为AI投资的新瓶颈，基础设施估值不能再只看芯片成本。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/12/softbanks-billion-dollar-loss-may-have-put-a-cap-on-ais-natural-gas-ambitions/"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "三大AI聊天机器人推荐假零售网站，购物引用风险暴露",
-                "summary": "11月13日发布的一项研究显示，Gemini、ChatGPT和Perplexity等3类AI聊天机器人，在商品研究场景中可能推荐仿冒零售网站或错误卖家。研究将购物推荐从“搜索质量”问题升级为信任与交易安全问题，平台必须加强商家验证并明确引用责任。",
-                "source": "The Verge AI",
-                "url": "https://www.theverge.com/ai-artificial-intelligence/1032020/gemini-chatgpt-perplexity-shopping-test-risky-fake-websites-citations"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "脑机接口试验提出更强自主与更少保密两项要求，伦理规则面临调整",
-                "summary": "11月13日报道，脑机接口试验参与者提出2项核心诉求，即获得更强的自主控制权，并减少研究者与受试者之间的保密安排。志愿者态度正在推动伦理治理从机构单方设计转向参与者共同决策，这会直接影响数据归属、退出机制和临床试验审批。",
-                "source": "MIT Technology Review",
-                "url": "https://www.technologyreview.com/2026/11/13/1148474/more-autonomy-fewer-ndas-volunteers-have-new-requests-for-brain-implant-trials/"
             }
         ]
     }
