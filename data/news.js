@@ -2,6 +2,151 @@
 // 每天 20 条，按重要性排序：政策监管 > 应用落地 > 重要产品发布 > 行业格局变动 > 大额融资/IPO > 技术突破 > 研究报告
 const AI_NEWS_DATA = [
     {
+        "date": "2026-12-16",
+        "items": [
+            {
+                "tag": "政策监管",
+                "title": "英伟达暂停对华AI芯片出货，许可与市场限制矛盾加深",
+                "summary": "12月15日报道，英伟达据报暂停向中国出货多款AI芯片，尽管现有规则在技术上允许销售部分产品。暂停涉及公司最关键的对华AI业务，显示美国出口管制与市场需求正在形成新的现实摩擦。对芯片厂商而言，合规能力将直接决定收入可见度和客户扩张速度。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "英国CMA要求WhatsApp开放AI代理，平台排他权被叫停",
+                "summary": "英国竞争与市场管理局12月15日要求WhatsApp在调查期间向竞争对手的AI代理开放接入，此前平台曾屏蔽Instinct。CMA以1项临时措施限制Meta的排他行为，保护用户选择代理服务的权利。监管介入说明，AI代理入口之争已从产品竞争升级为平台治理问题。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "前OpenAI与Anthropic安全员工游说立法者约束前沿AI",
+                "summary": "12月12日报道，多名前OpenAI与Anthropic安全雇员正转向立法者，推动限制前沿AI开发，涉及2家头部实验室的前员工阵营。他们认为现有自律不足以控制高风险模型能力，倡议以外部规则减缓竞赛。安全人员从企业内部转向政策游说，意味着前沿AI治理可能加速从自愿承诺走向立法约束。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "Perplexity获英伟达参与融资，估值升至350亿美元",
+                "summary": "Perplexity于12月14日完成新一轮融资，投后估值达到350亿美元，英伟达参与交易。公司此前将重心转向企业级AI搜索，借此证明订阅与办公场景可以支撑更高估值。350亿美元估值将搜索、订阅与AI助手赛道的资本门槛再次抬高。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "OpenAI据报11月大幅未达收入目标，商业化增速承压",
+                "summary": "TechCrunch 12月12日报道，OpenAI据称在11月大幅未完成收入目标，显示其商业化增速正面临明显压力。消息未披露具体缺口，但以企业订阅、API和消费端助手为主的组合仍不足以稳定兑现预期。对行业而言，模型能力领先与收入确定性之间的鸿沟正在扩大。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "Anthropic调查49万名用户，AI安全成Claude首要诉求",
+                "summary": "Anthropic 12月13日公布对490,074名Claude及Claude Code用户的调查，AI安全成为用户最迫切的需求之一。该样本规模显著高于一般厂商调研，显示开发者群体关注点已从功能尝鲜转向可控性、可靠性与滥用防护，安全能力正成为影响续费和部署的关键变量。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "Oracle称AI扩建资金覆盖至2030年，资本开支仍待收入兑现",
+                "summary": "Oracle 12月14日表示，其AI基础设施扩建计划已获得充分资金，覆盖至2030年，因此无需依赖外部融资完成建设。公司同时披露剩余履约义务，揭示巨额资本开支与已确认收入之间仍有差距。对AI云竞争而言，长期资本实力决定谁能承受先建设、后变现的周期。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "谷歌推出Gemini新代理，首批覆盖4国市场并对标竞品",
+                "summary": "Google 12月14日推出新的Gemini代理，面向用户与Instinct、Muse等同类产品竞争，首批覆盖美国、加拿大、澳大利亚和韩国4个市场。此次发布把助手竞争推进到可执行任务的代理层，但区域限制和多代理竞争意味着模型效果之外，生态入口将成为决定采用率的关键。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "OpenAI发布Skydive，用语音驱动电脑执行复杂操作",
+                "summary": "OpenAI 12月14日发布Skydive，通过语音直接控制电脑并调用其模型，主打高速语音驱动的计算机操作。产品把多模态模型从聊天界面延伸至系统执行层，直接对标Claude等代理型工具。若延迟和误操作率可控，语音将成为AI代理进入办公软件的重要交互层。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Claude上线iOS与安卓小组件，移动端入口争夺加速",
+                "summary": "Anthropic 12月15日为Claude增加iOS与Android自建小组件功能，用户可创建运行在设备上的轻量应用。首期同时覆盖苹果与安卓两大平台，降低了移动端定制入口门槛。对AI助手厂商而言，掌握用户日常界面比单次回答质量更接近可持续分发，但组件权限与隐私治理仍需跟上。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "苹果暂缓Siri两项AI功能，Audio Intelligence继续调整",
+                "summary": "Apple 12月14日表示，Siri Recap与Live Rewind这2项功能不会随最新系统更新上线，公司仍在调整Audio Intelligence体验。与此同时，苹果继续在各类应用中推出新的Siri AI工具，显示其发布策略转向渐进迭代。延期可能影响市场对苹果AI兑现速度的判断，也压缩首批功能的实测窗口。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+            },
+            {
+                "tag": "技术突破",
+                "title": "AI从40万条Reddit帖子发现Ozempic潜在副作用",
+                "summary": "12月15日报道，研究人员借助AI分析约40万条Reddit帖子，发现奥格列平（Ozempic）的潜在副作用线索。数据规模达到40万条，但社交媒体内容不能替代临床试验，研究仍需药物记录和医学机构验证。AI正在缩短药物安全信号发现周期，却不能取代因果推断和监管审查。",
+                "source": "ScienceDaily",
+                "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm"
+            },
+            {
+                "tag": "技术突破",
+                "title": "俄罗斯方块可干扰AI网络攻击，游戏机制成为安全资源",
+                "summary": "研究人员12月13日发现，《俄罗斯方块》等视频游戏可干扰AI驱动的网络攻击，并提出1种不寻常的防御工具。其思路不是直接提升模型安全，而是利用特定认知或操作任务扰乱恶意代理的执行节奏。若验证有效，安全团队或可把游戏机制转化为对抗自动化攻击的廉价资源。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "LLM代理实测成功率仅68%，稳定性成为企业落地瓶颈",
+                "summary": "一项实测12月15日指出，LLM代理在部分任务中的成功率仅68%，且呈现“一次成功、再次失败”的不稳定状态。该数字揭示，企业部署代理时不能只看单次演示，还要持续评估失败率、恢复机制和成本。对采购方而言，可观测性与人工兜底仍是规模化落地的必要条件。",
+                "source": "Dumb Ideas",
+                "url": "https://dumbideas.xyz/posts/llm-agents-are-measurably-unreliable/"
+            },
+            {
+                "tag": "技术突破",
+                "title": "Neuralwatt称推理容量可翻倍，无需新增电厂扩容",
+                "summary": "Neuralwatt 12月15日称，其软件可让现有数据中心在不新增电厂的情况下将推理容量提升至原来的2倍。若结果能在真实负载中复现，电力与并网审批将成为AI扩张的关键约束，而软件调度有望缓解这一瓶颈。算力供给的竞争因此正从采购GPU转向优化每瓦产能。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Freebuff融资1500万美元，借广告补贴百万用户免费AI工具",
+                "summary": "Freebuff 12月15日完成1500万美元融资，试图以广告收入补贴免费AI工具。公司称已积累100万用户，年化经常性收入达到750万美元，形成“用户规模先于利润”的增长路径。对获客昂贵的AI应用而言，广告模式能否兼顾转化率与体验，将决定免费策略能否持续。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+            },
+            {
+                "tag": "大额融资/IPO",
+                "title": "Kara融资820万美元，以培育钻石破解AI芯片散热瓶颈",
+                "summary": "Kara 12月14日融资820万美元，用于以实验室培育钻石冷却AI芯片。高密度算力带来的散热瓶颈正成为数据中心扩张的硬约束，材料方案若能延长芯片寿命并降低电力开销，将直接影响单位token成本。芯片竞争正在从算力峰值延伸到热管理，散热供应链也进入核心位置。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "谷歌据报暂停与Mercor合作，数据标注合规风险升温",
+                "summary": "据TechCrunch 12月12日报道，Google可能已暂停与数据标注初创公司Mercor的合作，1项潜在中止尚未得到完整确认。报道称，双方合作消息与针对Mercor中国业务的指控并无直接关联，但数据供应商的跨境合规风险已影响头部实验室的采购节奏。训练数据治理正成为模型扩张之外的隐性瓶颈。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Servlet Cloud重构AI代理CI，15秒完成单次运行",
+                "summary": "Servlet Cloud 12月15日介绍面向AI编程代理重建的CI系统，将单次运行时间从数分钟压缩至15秒，成本降至每次1美分。该架构针对代理频繁触发测试、反馈循环密集的特点优化。对AI开发工具厂商而言，基础设施延迟正与模型能力同等重要，否则代理经济性难以成立。",
+                "source": "Servlet Cloud博客",
+                "url": "https://servletcloud.github.io/blog/2026/12/15/rebuilding-ci-for-ai-coding-agents.html"
+            },
+            {
+                "tag": "行业格局",
+                "title": "SpaceX数据中心建64英尺高墙，算力扩张遭遇社区阻力",
+                "summary": "SpaceX 12月11日被曝正在Colossus数据中心周围修建1堵64英尺高墙，以回应附近居民对噪声的诉讼与投诉。算力扩张带来的外部成本正从电力延伸到社区关系，物理隔离只能处理部分问题。对AI基础设施开发商而言，项目审批和社区许可可能成为算力落地的新瓶颈。",
+                "source": "TechCrunch AI",
+                "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+            }
+        ]
+    },
+    {
         "date": "2026-12-14",
         "items": [
             {
@@ -3181,151 +3326,6 @@ const AI_NEWS_DATA = [
                 "summary": "11月16日报道，Jordan Belfort创办AI语音销售初创公司Tone，宣称其智能体已能接近顶尖人类销售人员的成交表现，并计划以高强度营销方式扩张。产品把语音生成、销售话术与线索跟进整合为自动化系统，对企业具有直接降本价值。此类应用的关键壁垒并非语音逼真度，而是实际转化率、投诉率和客户数据能否持续形成复利。",
                 "source": "TechCrunch",
                 "url": "https://techcrunch.com/2026/11/16/jordan-belforts-new-ai-voice-startup-tone-wants-to-sell-like-the-wolf-of-wall-street/"
-            }
-        ]
-    },
-    {
-        "date": "2026-11-15",
-        "items": [
-            {
-                "tag": "行业格局",
-                "title": "英伟达CEO黄仁勋辞职引发AI权力链震荡：11.5万人联署促其回归",
-                "summary": "英伟达CEO黄仁勋因涉嫌与一名被指为中国间谍者有关系及第三段婚外情辞职，马斯克等科技高管发起联署，11月14日已有超过11.5万人要求其回归；事件同时牵动美国国会调查、亚洲芯片供应承诺及英伟达对初创企业的数百亿美元支持。对AI创业者而言，GPU巨头领导层的不确定性已从个人风波升级为融资、算力与开源政策的系统性风险。",
-                "source": "TechCrunch / Reuters / The Wall Street Journal",
-                "url": "https://techcrunch.com/2026/11/13/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "中国最强模型被曝依赖出口管制英伟达芯片：合规套利空间收窄",
-                "summary": "TechCrunch援引新研究称，中国最先进AI模型曾使用受美国出口管制的英伟达芯片训练，涉及至少1批被禁产品；这一证据把模型能力扩散、供应链追踪与芯片管制从政策文本推向可验证的训练基础设施。对国内算力企业和出海合规团队而言，采购来源审计将从加分项变成生存门槛，模型性能与芯片来源必须被同时验证。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/"
-            },
-            {
-                "tag": "政策监管",
-                "title": "EFF审查Medicare的AI试点：医疗算法进入核心流程引发权利争议",
-                "summary": "EFF在11月发布第3820篇DeepLinks评论，审视Medicare将AI实验引入医疗服务体系后产生的自动化决策、患者申诉与责任归属问题。文章以1项联邦医疗计划为切口，提醒模型准确率不能替代临床解释和人工复核；医疗机构若扩大部署，必须同步建立可追溯、可拒绝的AI使用边界，避免技术试验先行于权利保障。",
-                "source": "Electronic Frontier Foundation",
-                "url": "https://www.eff.org/deeplinks/2026/11/medicares-ai-experiment-effector-3820"
-            },
-            {
-                "tag": "政策监管",
-                "title": "FAA将AI空中交通建议扩至全美：拥堵调度进入算法辅助阶段",
-                "summary": "美国联邦航空管理局把1套AI空中交通建议机制扩展至全美领空，用于辅助处理日益严重的航班拥堵问题，范围从局部试点覆盖到全国空域。AI由单点识别工具进入实时运行建议环节，意味着错误预测可能同时影响多家航空公司和机场。监管者下一步必须公开建议系统的准确率、人工接管比例及安全责任边界。",
-                "source": "Ars Technica",
-                "url": "https://arstechnica.com/features/2026/11/faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace/"
-            },
-            {
-                "tag": "大额融资/IPO",
-                "title": "AI代理公司LangChain估值升至30亿美元：7000家客户押注平台化",
-                "summary": "AI代理基础设施公司LangChain估值升至30亿美元，并称其模型无关的代理管理与监控平台LangSmith已吸引7000家客户。客户规模表明，企业对LangChain的押注已从开发者实验转向生产环境中的代理部署、评测和运维。对AI工具厂商而言，能否掌握企业代理全生命周期，而非仅提供框架，将决定下一轮平台整合的归属。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/"
-            },
-            {
-                "tag": "大额融资/IPO",
-                "title": "Nebius计划投入400亿美元扩建AI云：客户预付款支撑重资产扩张",
-                "summary": "AI云服务商Nebius计划投入400亿美元扩大基础设施，并通过客户预付款和贷款缓解建设资金压力，尽管部分项目已经出现延期。该方案把AI算力生意推向类似传统云厂商的长期资本开支周期，也将客户订单转化为融资能力。对创业公司而言，算力供应虽在扩张，但长期合同背后的交付和融资风险也同步放大。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/12/nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending/"
-            },
-            {
-                "tag": "应用落地",
-                "title": "ChatGPT Wallet开放有限测试：AI代理可代用户下单付款",
-                "summary": "OpenAI开始有限开放ChatGPT Wallet，允许AI代用户发现商品、提交订单并完成结账，首批仅面向美国ChatGPT Pro订阅者，覆盖购物与结账2类核心动作。支付工具使ChatGPT从提供建议转向完成交易，但代理误判、授权边界和退款责任也随之进入消费场景；钱包的关键不只是支付能力，而是可撤销的代理权限设计。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "谷歌搜索接入Gemini 4 Hydrogen：复杂问答与链接呈现同步升级",
-                "summary": "谷歌在11月为Search AI Mode接入Gemini 4 Hydrogen，重点升级2类能力：理解包含多个约束条件的复杂问题，以及检索后呈现更相关的信息链接。此次调整显示搜索产品正从关键词答案框转向多步骤任务编排，但底层结果仍依赖开放网页质量。对内容平台和SEO团队而言，搜索入口变化意味着流量分配与引用权重的规则需要重新评估。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/12/googles-latest-search-upgrade-promises-better-answers-to-your-most-complicated-questions/"
-            },
-            {
-                "tag": "行业格局",
-                "title": "Anthropic收购一人AI生技公司：模型巨头借团队切入生物医药",
-                "summary": "据Nature在11月报道，Anthropic收购一家仅有1名员工的AI驱动生技公司，交易金额尚未披露。此次收购规模虽小，却显示基础模型公司正在通过外部团队补齐垂直行业能力，而非完全依赖内部招聘。AI生技的真正壁垒通常来自实验数据和工作流整合，模型厂商能否有效收购微型专家团队，将成为垂直化竞争的重要路径。",
-                "source": "Nature",
-                "url": "https://www.nature.com/articles/d41586-026-03640-9"
-            },
-            {
-                "tag": "技术突破",
-                "title": "微软申请闲置游戏GPU训练专利：玩家算力或换取训练奖励",
-                "summary": "微软一项专利申请提出，将玩家电脑中的闲置GPU容量转化为可用的AI训练算力，并通过奖励机制形成交换。方案把1台消费级设备从纯本地计算节点改造成分布式训练资源池，可扩大长尾算力供给。不过，安全隔离、任务调度和数据隐私将决定消费者是否愿意参与，分布式训练能否形成稳定供给仍待商业验证。",
-                "source": "PCMag / VideoCardz",
-                "url": "https://www.pcmag.com/news/microsoft-patent-describes-using-your-idle-gaming-pc-to-train-ai"
-            },
-            {
-                "tag": "技术突破",
-                "title": "DeepSeek新推理引擎被指令GPU价值提升3倍：国产算力效率成焦点",
-                "summary": "一段技术分析视频称，DeepSeek的新LLM推理引擎可使同等GPU产生约3倍价值，核心方向是提升模型部署后的计算利用率。该数字尚缺少统一基准、硬件配置和成本口径支持，因此不宜直接视为性能定论。若结果可复现，AI基础设施采购的衡量标准将从芯片数量转向每个有效token成本，算力效率的重要性将进一步上升。",
-                "source": "YouTube / Hacker News",
-                "url": "https://www.youtube.com/watch?v=2K_Rm8cho1I"
-            },
-            {
-                "tag": "应用落地",
-                "title": "Linux内核审视AI生成补丁洪峰：维护者开始讨论质量门槛",
-                "summary": "11月14日，Linux内核维护者Linus Torvalds开始质疑由AI辅助生成的大规模补丁是否已过峰值，焦点不是代码总量，而是低质量提交对审核工作的冲击。面对至少1名核心维护者提出的治理问题，社区需要建立重复贡献识别、自动测试覆盖和人工审查比例等门槛。AI若不能降低维护总成本，就可能把开发效率提升转化为审查负担。",
-                "source": "Slashdot",
-                "url": "https://linux.slashdot.org/story/26/11/14/0827227/linus-torvalds-wonders-if-linuxs-ai-prompted-patch-flood-has-peaked"
-            },
-            {
-                "tag": "应用落地",
-                "title": "AI生成作品迫使编程竞赛停办：教育评测首次正面撞车",
-                "summary": "至少1项面向学生的游戏开发竞赛因参赛作品完全由AI生成而被迫取消，暴露出传统编程评测与生成式工具之间的规则冲突。主办方原本希望检验学生亲手设计、实现并调试程序的能力，但现有提交机制无法区分人工创作与AI代办。教育机构若继续沿用旧赛制，AI时代的能力考核将需要过程记录、答辩或受控环境。",
-                "source": "PC Gamer",
-                "url": "https://www.pcgamer.com/software/ai/educational-game-dev-program-cancelled-because-students-were-submitting-games-made-entirely-with-ai/"
-            },
-            {
-                "tag": "研究/报告",
-                "title": "生成式AI竞争研究发布：消费者需求成为份额分水岭",
-                "summary": "美国国家经济研究局在11月发布工作论文w35953，以消费者需求证据研究生成式AI竞争，讨论用户选择如何反映不同模型产品的市场表现。论文把行业讨论从参数、估值和补贴拉回实际采用与需求迁移。对创业者而言，技术领先只有转化为留存、付费和可持续使用率，才能穿越资本热度退潮并形成真正壁垒。",
-                "source": "National Bureau of Economic Research",
-                "url": "https://www.nber.org/papers/w35953"
-            },
-            {
-                "tag": "技术突破",
-                "title": "《Joule》提出太空AI基础设施蓝图：算力扩容转向空间约束",
-                "summary": "《Joule》11月刊发1套面向太空、具有高扩展性的AI基础设施系统设计，把研究重点从地面数据中心的电力与散热瓶颈延伸至空间部署所需的能源、通信和持续运行约束。对产业而言，这仍是远期架构探索，而非近期可交付的算力方案；但它提示卫星、云边协同与航天AI可能被重新放进同一张基础设施版图。",
-                "source": "Joule / Cell Press",
-                "url": "https://www.cell.com/joule/fulltext/S2542-4351(26)00362-4"
-            },
-            {
-                "tag": "应用落地",
-                "title": "ElevenLabs推出会议纪要与听写新应用：语音模型切入企业协作入口",
-                "summary": "ElevenLabs于11月13日推出面向团队和企业的AI应用，将会议纪要与语音听写整合为2类核心工作流。该产品把其语音模型能力从内容生成延伸到实时会议入口，目标是争夺企业每天持续发生的高频交互。对AI办公套件而言，谁能稳定成为默认听写和记录入口，谁就更可能进一步获得摘要、决策和任务执行入口。",
-                "source": "TechCrunch AI",
-                "url": "https://techcrunch.com/2026/11/13/elevenlabs-new-app-combines-meeting-note-taking-and-dictation-for-teams/"
-            },
-            {
-                "tag": "行业格局",
-                "title": "首届AI音乐奖揭晓：生成式作品进入主流评价体系",
-                "summary": "Variety报道首届Sonic Intelligence Academy AI音乐奖于11月揭晓，由1届评选把生成式音乐从单次传播事件推向作品质量、制作流程和商业价值的公开检验。AI音乐能否获得类似传统音乐奖项的认可，不再只取决于像不像人，而要看版权归属与创作者贡献能否清楚说明；对音乐科技公司而言，奖项化也意味着新的合规与品牌门槛。",
-                "source": "Variety",
-                "url": "https://variety.com/2026/music/features/inside-first-ai-music-awards-sonic-intelligence-academy-1236947847/"
-            },
-            {
-                "tag": "重要产品发布",
-                "title": "开源工具上线：集中审计AI编码代理的文件与账号权限",
-                "summary": "GitHub项目AI Access Auditor上线，用1个工具集中展示并撤销AI编码代理可访问的文件、账号与服务授权，目标是把隐藏在代理配置和权限设置中的风险转化为可视化清单。对企业安全团队而言，这类控制层比单靠提示词约束更实用，也为代理进入代码库建立了最低限度的审计入口，但实际覆盖仍需持续验证。",
-                "source": "GitHub",
-                "url": "https://github.com/dirmedmr-alt/ai-access-auditor"
-            },
-            {
-                "tag": "技术突破",
-                "title": "ChatMate披露AI助手沙箱逃逸：远程提示注入可跨域执行",
-                "summary": "ChatMate以1个视频概念验证展示AI助手沙箱逃逸：攻击者借远程提示注入诱导代理突破隔离环境，并在沙箱之外执行命令。该案例未必代表主流产品普遍可被攻破，却明确暴露了工具调用、提示注入与沙箱边界组合后的系统性风险；企业部署代理时，隔离设计和命令白名单必须与模型评测同步推进。",
-                "source": "YouTube / Hacker News",
-                "url": "https://www.youtube.com/watch?v=MspRSCAb6uI"
-            },
-            {
-                "tag": "应用落地",
-                "title": "韩国税务会计考试最高分者承认AI作弊：职业资格评估再受冲击",
-                "summary": "韩国媒体11月15日报道，1名税务会计资格考试最高分者承认使用AI完成考试相关作答，事件把生成式工具对职业资格认证的冲击再次推到台前。即使只有榜首个案，也可能促使考试机构增加监考、行为审计和题目随机化。职业考试若仍主要考知识记忆，将越来越难证明持证人的真实执业能力。",
-                "source": "The Chosun Daily",
-                "url": "https://www.chosun.com/english/national-en/2026/11/15/3AYAGNRWENBAJISSMVP6HZQZ3E/"
             }
         ]
     }
