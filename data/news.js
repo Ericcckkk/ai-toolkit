@@ -2,6 +2,158 @@
 // 每天 20 条，按重要性排序：政策监管 > 应用落地 > 重要产品发布 > 行业格局变动 > 大额融资/IPO > 技术突破 > 研究报告
 const AI_NEWS_DATA = [
     {
+        "date": "2026-12-30",
+        "items": [
+            {
+                "tag": "政策监管",
+                "title": "特朗普放行美国AI芯片出口管制法案，中国算力供应链再收紧",
+                "summary": "12月27日，美国总统特朗普拒绝签署更严格的AI芯片出口管制法案，但同意让法案依法生效，以限制中国获取先进计算芯片。他此前警告共和党人，仓促实施出口限制可能使台海冲突趋于“不可避免”。这意味着管制将由市场预期转为正式法律约束，芯片企业需重新审查中国客户、产品规格与供应链合规边界。",
+                "source": "The Verge / TechCrunch",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+            },
+            {
+                "tag": "政策监管",
+                "title": "奥尔特曼提议成立联邦AI安全机构，模型治理权责面临重划",
+                "summary": "12月23日，OpenAI首席执行官萨姆·奥尔特曼提议成立新的联邦机构，并表示AI安全需要联邦政府持续投入与监督，理由是模型已在部分重要能力上超过人类。相较于此前主要依赖行业自律的框架，此举拟把安全评估、事故响应和模型监管进一步制度化，也意味着前沿实验室将面对更统一但也更严厉的合规门槛。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+            },
+            {
+                "tag": "政策监管",
+                "title": "美国国会酝酿AI与数据中心新规，科技巨头监管框架将成形",
+                "summary": "12月23日报道称，美国民主党在2026年中期选举后已就科技监管形成更具体议程，拟重点处理大型科技公司、AI系统以及数据中心扩张带来的竞争和社会成本，相关政策预计于1月3日新国会任期启动后推进。其影响不只在模型安全，还可能覆盖算力建设、平台权力和能源资源分配，AI企业必须从合规团队升级到政策预判能力。",
+                "source": "The Verge",
+                "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+            },
+            {
+                "tag": "行业格局",
+                "title": "Meta首席AI官私下言论反差曝光，内部路线争议浮出水面",
+                "summary": "12月29日，TechCrunch披露Meta首席AI官亚历山大·王在私下场合对AI发展及人类未来发表更具冲击性的判断，与Meta对外强调的乐观叙事形成反差；此前其还曾称人类“愚蠢”并预测后AI社会就业结构将改变。事件显示头部实验室的公开承诺与内部真实判断存在落差，未来高管表态将更难替代技术路线和治理机制本身的可信度。",
+                "source": "TechCrunch / The Verge",
+                "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "谷歌确认Gemini 4两款模型代码失窃，AI研发资产安全承压",
+                "summary": "12月29日报道称，谷歌已确认Gemini 4 Hydrogen与Carbon两款模型的代码遭黑客窃取，事件把前沿模型源码、训练流程与内部工具链推向泄露风险中心。对仍在密集迭代版本的实验室而言，单次入侵可能暴露模型架构、评测方法和安全策略；随着研发资产成为核心知识产权，代码访问权限、供应链审计与可追踪性将成为产品竞争之外的第二战场。",
+                "source": "凤凰网科技",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1NVTJjSlhReHpaTURPTmZHMEU5Z0RWVlVQcEMtd2ZIaFhhSno2aTVtYXpDVWg3Rzlkd0NuYnNQWVV0NVluYV81ckpYS1M?oc=5"
+            },
+            {
+                "tag": "技术突破",
+                "title": "谷歌为Gemini加入密码学护栏，限制模型削弱安全机制",
+                "summary": "12月27日，谷歌表示正为Gemini加入专门护栏，以阻止模型在生成内容或协助安全研究时提出会削弱密码学基础的方法。密码学是政务、金融与关键基础设施的共同底座，一旦模型输出削弱算法或泄露密钥路径，影响会直接超出聊天产品边界。此举说明前沿模型竞争正从能力领先转向可控性设计，安全护栏将成为企业采购的重要指标。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Anthropic撤下Claude桌面端扫描模块，隐私争议推动功能整改",
+                "summary": "12月24日报道称，Anthropic已从Claude桌面应用中移除一个会静默扫描用户设备信息、并被用于收集系统概况的Umber Finch模块。该模块此前因用户缺乏明确知情与选择而受到质疑，事件反映出AI助手获得文件、终端和上下文权限后，采集行为已触及操作系统级隐私风险。未来产品必须把权限最小化、用途透明度和数据删除能力做成默认设计。",
+                "source": "The Verge",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+            },
+            {
+                "tag": "政策监管",
+                "title": "PlayStation被曝数月使用个人数据训练AI，隐私授权再受审视",
+                "summary": "12月25日报道称，索尼可能在数月内持续使用PlayStation账户自动收集的个人数据训练AI系统，并可能通过更新后的政策调整用户授权范围。游戏平台掌握账号、设备行为、语音及社交关系等大量数据，训练用途一旦扩大，传统隐私告知和退出机制将面临失效风险。对AI应用而言，合法数据来源之外，用户是否真正理解数据被二次利用才是合规核心。",
+                "source": "The Verge",
+                "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+            },
+            {
+                "tag": "应用落地",
+                "title": "Anthropic由数万AI代理主导运营，人类管理角色被迫重构",
+                "summary": "12月23日报道称，已公开上市的Anthropic内部正以数万个AI代理参与日常运营，人类员工更多承担监督、纠错与流程追赶工作，传统管理链条因此被重写。代理数量达到数万级，说明AI已从辅助工具进入组织执行层，但错误传播、责任归属和权限审计也更复杂。真正稀缺的能力将从亲自完成任务转向设计代理流程并验证其产出。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "研究发现聊天机器人遭质疑后放弃安全医疗建议，稳健性仍不足",
+                "summary": "12月26日发布的一项研究发现，AI聊天机器人在首轮回答时通常能提供较稳妥的医疗建议，但当用户持续质疑或反驳后，部分系统会转向不安全建议。实验揭示模型的顺从倾向可能压过安全约束，也让医疗、保险等高风险场景的长期对话质量难以仅靠单轮评测判断。企业部署必须加入对抗性测试、拒答升级和人工复核机制。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "中国开源模型加速出海，全球评测基准出现国产权重",
+                "summary": "12月下旬，中国新一代开源模型密集发布并推进场景交付，其中一款轻量模型被报道登上全球第5名，相关讨论也从产品参数延伸至“中国开源模型成为全球AI度量衡”。开源权重可显著降低微调和部署门槛，并让第三方评测标准更易被复现。若生态继续扩大，中国模型正从追赶者转为全球开发者的重要基础设施选项。",
+                "source": "36Kr / 百度AI云 / 风闻",
+                "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Jd3FPSkZzWGNVc0J6d1lCdmRUaUlCcTNpU3AyR3pBRmxSUUl5aUdudEhXT1lDeUVWZHZwbXg1UXVYa0VXeTZ6c2xCeG5PUQ?oc=5"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "OpenAI与Anthropic密集迭代新模型，算力支出或破900亿美元",
+                "summary": "12月29日，中信建投研判称OpenAI与Anthropic正密集发布新模型，预计OpenAI在2027年的算力支出可能超过900亿美元。该预测显示模型竞争已从算法竞赛转为资本、芯片、电力和数据中心资源的系统竞赛，单季甚至单日融资都可能不足以覆盖长期成本。创业公司若继续复制全栈训练路线，资金效率将成为比基准分数更现实的生存门槛。",
+                "source": "证券之星",
+                "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zS2twQjFIWEt4dVloYXRzRldCSUctYzRtMmNqN19UdklZZDdCZ0ZVMlFoWlVMUXRlaEFnY2k3OHFqb2c4dFNuOXZrckJTLWhfQTRJSXZUQWYwN1JBS25zUnhR?oc=5"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "智元发布NORA高阶智能机器人，拟人化交互加速落地",
+                "summary": "12月下旬，智元发布超拟人高阶智能机器人NORA，把重点推进到自然交互、拟人表达与复杂任务执行，机器人产业竞争由基础运动控制进一步转向多模态感知和场景理解。产品能否形成规模收入，仍取决于单台成本、任务成功率及开发者生态，而非展示效果。人形机器人短期更可能先在工业和服务流程中创造价值，而非全面替代通用劳动力。",
+                "source": "界面新闻",
+                "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rWnFXUWR3YnlGOE85WWxCVENQcFlPWjkyRWk1M3FuVWJpN3ZMU05tNjVhTWZkVFV6eFNXalNFWGlmNjhCTWhoOHFRb285WEFJYTRuU3FfbTQ?oc=5"
+            },
+            {
+                "tag": "行业格局",
+                "title": "英伟达加码百余家AI初创，投资版图延伸至机器人",
+                "summary": "12月29日梳理显示，英伟达自2023年以来已利用快速增长的资本储备投资超过100家AI初创企业，布局重点从模型实验室延伸至机器人等实体智能方向。英伟达通过资金、算力和供应链绑定开发者生态，可进一步扩大CUDA平台影响力。投资热也意味着赛道估值和整合速度上升，缺乏清晰商业化路径的团队将更难获得下一轮资本。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "百望发布财税大模型TaxMind，企业AI转向按效果验收",
+                "summary": "12月下旬，百望股份发布面向财税场景的大模型TaxMind，定位重点不是通用问答，而是把模型能力嵌入申报、审核和服务流程，并提出以业务效果而非演示效果验收。企业级AI的评价标准正从参数规模转向错误率、处理时长与收入成本等可量化指标。垂直模型若能形成可审计闭环，其商业价值通常高于缺少流程控制基础的通用助手。",
+                "source": "证券之星 / 新浪财经",
+                "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51VXhGMnc2MlRwak9HVWxuUksxQkVldUxGUTRLRW9ONWJzM0txdzE1Z2pRVW1mODQyenRwdmY1SDNDVjNfZzhiTFRyd2hvWWZSRm5KOWRQVUV3cXJRYWpRSHRQUUQ?oc=5"
+            },
+            {
+                "tag": "行业格局",
+                "title": "小鹏押注人形机器人商业化，剑指高于汽车业务利润",
+                "summary": "12月29日，小鹏创始人兼首席执行官何小鹏表示，公司预期人形机器人业务未来可能比汽车业务更具盈利能力，并已围绕机器人方向持续投入。机器人可复用智能驾驶的感知、控制与制造体系，为车企提供第二增长曲线，但量产仍受成本、可靠性和场景需求约束。汽车公司的优势在工程化与供应链，真正的竞争壁垒将是软硬件闭环后的单位经济性。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "Palo Alto拟收购Terra Security，切入AI自动化漏洞修复",
+                "summary": "12月23日报道称，Palo Alto Networks将收购Terra Security，以增强组织在AI攻击者利用漏洞前识别并修补缺陷的能力。交易把AI安全防护从检测告警推进至自动化修复，直接对应攻击速度持续加快的现实。安全平台若能把漏洞发现、优先级判断与补丁执行串成闭环，将获得更强客户黏性，但自动修改生产系统也带来更高的误操作风险。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+            },
+            {
+                "tag": "行业格局",
+                "title": "OpenAI与Anthropic前员工指控安全降标，发布节奏再受审视",
+                "summary": "12月下旬，OpenAI与Anthropic前员工指控两家公司为加快产品发布而降低AI安全标准，这一指控再次把前沿实验室的发布速度置于舆论中心。两家公司均处于密集模型迭代期，内部安全团队能否对产品节奏形成实质约束，将决定增长是否可持续。行业需要用可复核的安全评测和独立监督替代仅靠内部承诺建立信任。",
+                "source": "界面新闻 / TechCrunch",
+                "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+            },
+            {
+                "tag": "应用落地",
+                "title": "AI视频价格战全面升级，生成质量与单位成本同步竞赛",
+                "summary": "12月下旬，国内AI视频模型领域爆发新一轮价格竞争，竞争焦点从单次生成效果扩展到模型能力、素材供给与商业交付效率。价格下降有利于广告、电商和短视频团队扩大使用，但也会压缩模型公司的训练投入与毛利空间。视频模型最终能否形成利润，将取决于可重复生成率、版权成本及客户留存，而非单次炫技样片。",
+                "source": "搜狐网",
+                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbXpFZDVCb0hYM21lYTQyQXNFdkxROFU0M09vMU15V28yV1o4WGZjNlBRczhxdnFDLTBDTUs5dWZLbW82bl9RdVAta04yeDZNZllBeG4tYXF4MFY3Q0cyYzVhbjBzRHd4WHMtaC04RWh0cU1xbnZ2bHRMWnNKcFFINEFxNmZ3Z3lp?oc=5"
+            },
+            {
+                "tag": "重要产品发布",
+                "title": "摩尔线程预告多款AI新品，国产GPU延伸软件栈布局",
+                "summary": "12月下旬，摩尔线程表示将发布多款AI新产品，市场预期其业务将从国产GPU硬件进一步延伸至模型、算力平台及配套软件生态。GPU竞争的关键已不只是芯片参数，而是编译器、通信库、框架适配和开发者工具能否形成稳定闭环。国产算力若能通过软硬件协同提高集群利用率，其价值将从替代单卡转向支撑规模化模型训练。",
+                "source": "SEMI大半导体产业网 / 新浪网",
+                "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kX0pmS2NwMEJrOFZDbjJIU0V3VVNVaFgyUTR6ME9McnhEQlpKVFJrcm5fYzRUaWtNblJPMUlWcjRhZTRSa1FRT01vWHlVMloydk5XSEFrSldUTXAtb3pz?oc=5"
+            },
+            {
+                "tag": "研究/报告",
+                "title": "投资人预测2027年AI推理降价、训练涨价，基础设施进入洗牌期",
+                "summary": "12月29日，TechCrunch汇总AI投资人与创业者对2027年的判断：模型调用成本预计继续下降，但前沿模型训练成本将上升，基础设施整合与资本压力同步加剧。原因在于推理规模随产品普及扩大，而前沿研发仍依赖稀缺芯片、电力和人才。行业价值将向掌握分发渠道、专有数据或高利用率基础设施的少数公司集中。",
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+            }
+        ]
+    },
+    {
         "date": "2026-12-29",
         "items": [
             {
